@@ -20,7 +20,7 @@ abstract class Parser
 {
 	const VERSION_MAJOR = 4;
 	const VERSION_MINOR = 18;
-	const VERSION_PATCH = 2;
+	const VERSION_PATCH = 3;
 
 	/**
 	 * @var integer - The maximum nesting level for language elements.
@@ -373,7 +373,7 @@ abstract class Parser
 			if ($line !== '' && rtrim($line) !== '') {
 			// Skip empty lines.
 				// Identify beginning of a block and parse the content.
-				list($block, $i) = $this->parseBlock($lines, $i);
+				[$block, $i] = $this->parseBlock($lines, $i);
 
 				if ($block !== false) {
 					$blocks[] = $block;
@@ -615,7 +615,7 @@ abstract class Parser
 					if (str_starts_with($text, $marker)) {
 						// Parse the marker.
 						array_unshift($this->context, $method);
-						list($output, $offset) = $this->$method($text, $preceding);
+						[$output, $offset] = $this->$method($text, $preceding);
 						array_shift($this->context);
 
 						$preceding .= substr($text, 0, $offset);
@@ -861,7 +861,7 @@ abstract class Parser
 				-1,
 				PREG_SPLIT_DELIM_CAPTURE
 			)
-			?: [$lines];
+			?: [$text];
 
 		foreach ($lines as $line) {
 			$output = '';
@@ -872,7 +872,7 @@ abstract class Parser
 					-1,
 					PREG_SPLIT_DELIM_CAPTURE
 				)
-				?: [$chunks];
+				?: [$line];
 
 			foreach ($chunks as $chunk) {
 				if ($chunk === "\t") {
@@ -916,7 +916,7 @@ abstract class Parser
 				-1,
 				PREG_SPLIT_DELIM_CAPTURE
 			)
-			?: [$lines];
+			?: [$text];
 
 		foreach ($lines as $line) {
 			$length = strlen(
