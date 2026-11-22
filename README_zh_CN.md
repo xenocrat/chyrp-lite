@@ -32,25 +32,25 @@ ARIA标签可确保您的博客可供使用辅助技术的访问者访问。
 
 ### 模块:
 * Cacher: 缓存您的博客页面以减少服务器负载。
-* Categorize: 为每个博客条目分配一个类别。
-* Content Security Policy: 为博客添加严格的 CSP 标头。
-* Tags: 将多个可搜索标签应用于您的博客条目。
-* Mentionable: 从链接到你的博客注册Webmentions。
-* Comments: 一个全面的博客评论系统。
-* Likes: 让您的访客表示喜欢。
-* Read More: 摘录博客索引中的长博客条目。
-* Rights: 设置来源和版权/留下您的作品。
 * Cascade: ajax支持无限滚动您的博客。
-* Lightbox: 带图像保护的页面图像查看器。
-* Sitemap: 在搜索引擎上索引您的博客。
-* MAPTCHA: 使用简单的算法来防止垃圾邮件。
-* Highlighter: 语法突出显示您的代码片段。
+* Categorize: 为每个博客条目分配一个类别。
+* Comments: 一个全面的博客评论系统。
+* Content Security Policy: 为博客添加严格的 CSP 标头。
 * Easy Embed: 在您的博客中嵌入内容的最简单方法。
-* Post Views: 维护您的博客条目的查看次数。
-* MathJax: JavaScript的数学显示引擎。
+* Highlighter: 语法突出显示您的代码片段。
 * Inject: 使用触发器和过滤器插入内容。
+* Lightbox: 带图像保护的页面图像查看器。
+* Likes: 让您的访客表示喜欢。
+* MAPTCHA: 使用简单的算法来防止垃圾邮件。
+* MathJax: JavaScript的数学显示引擎。
+* Mentionable: 从链接到你的博客注册Webmentions。
 * Notify: 事件结束后发送通知。
 * Password Protection: 阻止对用户账户的密码攻击。
+* Post Views: 维护您的博客条目的查看次数。
+* Read More: 摘录博客索引中的长博客条目。
+* Rights: 设置来源和版权/留下您的作品。
+* Sitemap: 在搜索引擎上索引您的博客。
+* Tagginator: 将多个可搜索标签应用于您的博客条目。
 
 ## 安装要求
 

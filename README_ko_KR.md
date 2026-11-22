@@ -39,25 +39,25 @@ Chyrp Lite를 사용하면 번거로움을 최소화하면서 자신의 웹 서�
 ### 모듈:
 
 * Cacher: 서버 부하를 줄이기 위해 블로그 페이지를 캐싱합니다.
-* Categorize: 각 블로그 항목에 범주를 지정합니다.
-* Content Security Policy: 블로그에 엄격한 CSP 헤더를 추가합니다.
-* Tags: 블로그 항목에 검색 가능한 여러 태그를 적용합니다.
-* Mentionable: 귀하의 블로그로 연결되는 블로그의 웹멘션을 등록합니다.
-* Comments: 블로그를 위한 포괄적인 댓글 시스템입니다.
-* Likes: 방문자가 감사를 표시할 수 있습니다.
-* Read More: 블로그 색인에서 긴 블로그 항목을 발췌합니다.
-* Rights: 출품작에 대한 속성 및 Copyright/left를 설정합니다.
 * Cascade: 블로그를 위한 ajax 기반 무한 스크롤.
-* Lightbox: 이미지 보호 기능이 있는 온페이지 이미지 뷰어.
-* Sitemap: 검색 엔진용 블로그 색인을 생성합니다.
-* MAPTCHA: 간단한 수학 문제를 사용하여 스팸을 방지합니다.
-* Highlighter: 코드 조각에 대한 구문 강조 표시.
+* Categorize: 각 블로그 항목에 범주를 지정합니다.
+* Comments: 블로그를 위한 포괄적인 댓글 시스템입니다.
+* Content Security Policy: 블로그에 엄격한 CSP 헤더를 추가합니다.
 * Easy Embed: 블로그에 콘텐츠를 삽입하는 가장 쉬운 방법입니다.
-* Post Views: 블로그 항목의 조회수를 유지합니다.
-* MathJax: 수학용 JavaScript 디스플레이 엔진.
+* Highlighter: 코드 조각에 대한 구문 강조 표시.
 * Inject: 트리거와 필터를 사용하여 콘텐츠를 삽입합니다.
+* Lightbox: 이미지 보호 기능이 있는 온페이지 이미지 뷰어.
+* Likes: 방문자가 감사를 표시할 수 있습니다.
+* MAPTCHA: 간단한 수학 문제를 사용하여 스팸을 방지합니다.
+* MathJax: 수학용 JavaScript 디스플레이 엔진.
+* Mentionable: 귀하의 블로그로 연결되는 블로그의 웹멘션을 등록합니다.
 * Notify: 이벤트 발생 후 알림을 보냅니다.
 * Password Protection: 사용자 계정에 대한 비밀번호 공격을 저해합니다.
+* Post Views: 블로그 항목의 조회수를 유지합니다.
+* Read More: 블로그 색인에서 긴 블로그 항목을 발췌합니다.
+* Rights: 출품작에 대한 속성 및 Copyright/left를 설정합니다.
+* Sitemap: 검색 엔진용 블로그 색인을 생성합니다.
+* Tagginator: 블로그 항목에 검색 가능한 여러 태그를 적용합니다.
 
 ## 요구 사항
 

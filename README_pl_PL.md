@@ -27,25 +27,25 @@ Dzięki elastycznemu systemowi Feathers i Pages możesz uczynić swoją stronę 
 
 ### Moduły:
 * Cacher: buforuje strony bloga, zmniejszając obciążenie serwera.
-* Categorize: przypisuj kategorie do wpisów.
-* Polityka bezpieczeństwa treści: Dodaje CSP ścisły nagłówek do bloga.
-* Tags: dodawaj wielokrotne, wyszukiwalne tagi do wpisów.
-* Mentionable: rejestruje webmentiony z blogów linkujących do Twojego.
-* Comments: rozbudowany system komentarzy.
-* Likes: pozwól odwiedzającym wyrażać uznanie.
-* Read More: skraca długie wpisy na stronie głównej.
-* Rights: ustawiaj przypisania i informacje o prawach autorskich dla wpisów.
 * Cascade: przewijanie nieskończone na stronie bloga (AJAX).
-* Lightbox: podgląd obrazów na stronie z opcją ochrony obrazów.
-* Sitemap: indeksuje bloga dla wyszukiwarek.
-* MAPTCHA: proste zadania matematyczne zapobiegające spamowi.
-* Highlighter: podświetlanie składni dla fragmentów kodu.
+* Categorize: przypisuj kategorie do wpisów.
+* Comments: rozbudowany system komentarzy.
 * Easy Embed: najprostszy sposób osadzania treści na blogu.
-* Post Views: zlicza wyświetlenia wpisów.
-* MathJax: silnik JavaScript do wyświetlania matematyki.
+* Highlighter: podświetlanie składni dla fragmentów kodu.
 * Inject: używaj triggerów i filtrów do wstrzykiwania treści.
+* Lightbox: podgląd obrazów na stronie z opcją ochrony obrazów.
+* Likes: pozwól odwiedzającym wyrażać uznanie.
+* MAPTCHA: proste zadania matematyczne zapobiegające spamowi.
+* MathJax: silnik JavaScript do wyświetlania matematyki.
+* Mentionable: rejestruje webmentiony z blogów linkujących do Twojego.
 * Notify: Wysyłaj powiadomienia po wydarzeniach.
 * Password Protection: Utrudniają ataki hasłem na konta użytkowników.
+* Polityka bezpieczeństwa treści: Dodaje CSP ścisły nagłówek do bloga.
+* Post Views: zlicza wyświetlenia wpisów.
+* Read More: skraca długie wpisy na stronie głównej.
+* Rights: ustawiaj przypisania i informacje o prawach autorskich dla wpisów.
+* Sitemap: indeksuje bloga dla wyszukiwarek.
+* Tagginator: dodawaj wielokrotne, wyszukiwalne tagi do wpisów.
 
 ## Wymagania
 

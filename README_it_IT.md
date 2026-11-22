@@ -39,25 +39,25 @@ giunti sul tuo sito.
 
 ### Moduli:
 * Cacher: Cache delle pagine web, riduce il carico del server.
+* Cascata: Aggiunge lo scorrimento infinito supportato da AJAX al tuo blog.
 * Categorizzazione: Categorizza i tuoi post.
-* Politica di Sicurezza dei Contenuti: Aggiunge un'intestazione rigorosa CSP al blog.
-* Tag: Aggiunge la funzionalità per taggare i post.
-* Mentionable: Registra gli avvisi dei blog che si collegano al tuo.
 * Commenti: Aggiunge funzionalità di commento ai tuoi post.
-* Like: Consenti agli utenti di aggiungere "like" a un post.
 * Continua a leggere: Estrae lunghi post dall'indice del blog.
 * Diritti di copyright: Aggiunge l'attribuzione dei diritti di proprietà intellettuale.
-* Cascata: Aggiunge lo scorrimento infinito supportato da AJAX al tuo blog.
-* Tavolo luminoso: Visione delle immagini con gestione dei diritti.
-* Sitemap: Indicizza il tuo blog per motori di ricerca.
-* MAPTCHA: Usa semplici operazioni di matematica per prevenire lo spam.
-* Highlighter: Aggiunge la colorazione della sintassi concatenata.
 * Facile Embed: Il modo più semplice per incorporare contenuti nel tuo blog.
-* Visualizzazioni dei post: Contatore per la visualizzazione dei tuoi post.
-* MathJax: Un motore di visualizzazione JavaScript per la matematica.
+* Highlighter: Aggiunge la colorazione della sintassi concatenata.
 * Inject: Utilizzare trigger e filtri per l'inserimento dei contenuti.
+* Like: Consenti agli utenti di aggiungere "like" a un post.
+* MAPTCHA: Usa semplici operazioni di matematica per prevenire lo spam.
+* MathJax: Un motore di visualizzazione JavaScript per la matematica.
+* Mentionable: Registra gli avvisi dei blog che si collegano al tuo.
 * Notifica: Invia notifiche dopo gli eventi.
+* Politica di Sicurezza dei Contenuti: Aggiunge un'intestazione rigorosa CSP al blog.
 * Protezione con password: Impedisce gli attacchi con password agli account utente.
+* Sitemap: Indicizza il tuo blog per motori di ricerca.
+* Tagginator: Aggiunge la funzionalità per taggare i post.
+* Tavolo luminoso: Visione delle immagini con gestione dei diritti.
+* Visualizzazioni dei post: Contatore per la visualizzazione dei tuoi post.
 
 ## Requisiti
 

@@ -27,25 +27,25 @@ Met een flexibel system van feathers en pagina's, kun je je website precies zó 
 * Uploader: upload meerdere bestanden tegelijk.
 
 ### Modules:
-* Cacher: cache je blogs voor een lagere serverbelasting.
-* Categoriseer: wijs je blogposts toe aan een categorie.
-* Inhoudsbeveiligingsbeleid: Voegt een strikte CSP kop toe aan de blog.
-* Tags: gebruik meerdere zoektags voor je blogposts.
 * Benoembaar: registreer webmentions van blogs die linken naar de jouwe.
-* Reacties: een uitgebreid reactiesysteem voor je blog.
-* Vind-ik-leuks: sta je bezoekers toe om hun waardering te tonen.
-* Lees Meer: breek lange blogposts af op je voorpagina.
-* Rechten: bepaal toewijzing en kopijrechten voor je creaties.
+* Cacher: cache je blogs voor een lagere serverbelasting.
 * Cascade: AJAX-powered oneindig scrollen voor je blog.
+* Categoriseer: wijs je blogposts toe aan een categorie.
+* Eenvoudig insluiten: de eenvoudigste manier om inhoud in uw blog in te sluiten.
+* Inhoudsbeveiligingsbeleid: Voegt een strikte CSP kop toe aan de blog.
+* Inject: Voeg inhoud in met behulp van triggers en filters.
+* Lees Meer: breek lange blogposts af op je voorpagina.
 * Lightbox: in-pagina afbeeldingsviewer met beschermingsoptie.
-* Sitemap: indexeer je blog voor zoekmachines.
 * MAPTCHA: gebruik eenvoudige rekensommen om spam te voorkomen.
 * Markeerder: syntax markering voor je code-knipsels.
-* Eenvoudig insluiten: de eenvoudigste manier om inhoud in uw blog in te sluiten.
-* Post Views: een teller die de aantallen keren dat je blogposts gelezen zijn weergeeft.
 * MathJax: een JavaScript weergave-machine voor Wiskundige inhoud.
-* Inject: Voeg inhoud in met behulp van triggers en filters.
 * Melding: Stuur meldingen na evenementen.
+* Post Views: een teller die de aantallen keren dat je blogposts gelezen zijn weergeeft.
+* Reacties: een uitgebreid reactiesysteem voor je blog.
+* Rechten: bepaal toewijzing en kopijrechten voor je creaties.
+* Sitemap: indexeer je blog voor zoekmachines.
+* Tagginator: gebruik meerdere zoektags voor je blogposts.
+* Vind-ik-leuks: sta je bezoekers toe om hun waardering te tonen.
 * Wachtwoord-beveiliging: Belemmert wachtwoordaanvallen op gebruikersaccounts.
 
 ## Benodigdheden

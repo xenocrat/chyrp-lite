@@ -36,25 +36,25 @@ visitors will see when they first arrive at your website.
 
 ### Modules:
 * Cacher: cache your blog pages for reduced server load.
-* Categorize: give each of your blog entries a category.
-* Content Security Policy: Adds a strict CSP header to the blog.
-* Tags: apply multiple searchable tags to your blog entries.
-* Mentionable: register webmentions from blogs that link to yours.
-* Comments: a comprehensive comments system for your blog.
-* Likes: allow your visitors to show their appreciation.
-* Read More: excerpt long blog entries on the blog index.
-* Rights: set attribution and copyright/left for your entries.
 * Cascade: ajax-powered infinite scrolling for your blog.
-* Lightbox: on-page image viewer with image protection.
-* Sitemap: index your blog for search engines.
-* MAPTCHA: use simple mathematics problems to prevent spam.
-* Highlighter: syntax highlighting for your code snippets.
+* Categorize: give each of your blog entries a category.
+* Comments: a comprehensive comments system for your blog.
+* Content Security Policy: Adds a strict CSP header to the blog.
 * Easy Embed: the easiest way to embed content in your blog.
-* Post Views: maintain a view count for your blog entries.
-* MathJax: a JavaScript display engine for mathematics.
+* Highlighter: syntax highlighting for your code snippets.
 * Inject: use triggers and filters for content injection.
+* Lightbox: on-page image viewer with image protection.
+* Likes: allow your visitors to show their appreciation.
+* MAPTCHA: use simple mathematics problems to prevent spam.
+* MathJax: a JavaScript display engine for mathematics.
+* Mentionable: register webmentions from blogs that link to yours.
 * Notify: send notifications after events.
 * Password Protection: Impedes password attacks on user accounts.
+* Post Views: maintain a view count for your blog entries.
+* Read More: excerpt long blog entries on the blog index.
+* Rights: set attribution and copyright/left for your entries.
+* Sitemap: index your blog for search engines.
+* Tagginator: apply multiple searchable tags to your blog entries.
 
 ## Requirements
 

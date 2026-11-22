@@ -28,26 +28,26 @@ Feathern ermöglichen verschiedene Sorten von Blog-Inhalten – Sie können sich
 * Uploader: Lade mehrere Dateien zugleich hoch.
 
 ### Modulen:
-* Cacher: Lasse Sie Ihre Blog-Seiten cachen, um die Serverlast zu reduzieren.
-* Kategorisieren: Geben Sie jedem Ihrer Blogposts eine Kategorie.
-* Inhaltsicherheitsrichtlinie: Fügt dem Blog einen strikten CSP Header hinzu.
-* Tags: Wenden Sie mehrere durchsuchbare Tags (Etiketten) auf Ihre Blogposts an.
-* Erwähnbar: Registrieren Sie Web-Erwähnungen von Blogs, die auf Ihr Blog verlinken.
-* Kommentare: ein umfassendes Kommentarsystem für Ihr Blog.
-* Likes: Ermögliche Ihren Besuchern, ihre Wertschätzung zu zeigen.
-* Weiterlesen: Auszug aus langen Blogposts im Blogindex.
-* Rechte: Legen Sie Namensnennung und Copyright/Links für Ihre Einträge fest.
-* Cascade: Ajax-gestütztes unendliches Scrollen für Ihr Blog.
-* Lightbox: On-Seite-Bildbetrachter mit Bildschutz.
-* Sitemap: Indizieren Sie Ihr Blog für Suchmaschinen.
-* MAPTCHA: Verwenden Sie einfache mathematische Aufgaben, um Spam zu verhindern.
-* Highlighter: Syntaxhervorhebung für Ihre Codefragmente.
-* Einfaches Einbetten: Der einfachste Weg, Inhalte in Ihr Blog einzubetten.
 * Beitragsaufrufe: Behalten Sie die Anzahl der Aufrufe für Ihre Blogeinträge bei.
-* MathJax: eine JavaScript-Anzeige-Engine für Mathematik.
-* Inject: Verwenden Sie Trigger und Filter für die Inhaltseinfügung.
 * Benachrichtigen: Senden Sie Benachrichtigungen nach Ereignissen.
+* Cacher: Lasse Sie Ihre Blog-Seiten cachen, um die Serverlast zu reduzieren.
+* Cascade: Ajax-gestütztes unendliches Scrollen für Ihr Blog.
+* Einfaches Einbetten: Der einfachste Weg, Inhalte in Ihr Blog einzubetten.
+* Erwähnbar: Registrieren Sie Web-Erwähnungen von Blogs, die auf Ihr Blog verlinken.
+* Highlighter: Syntaxhervorhebung für Ihre Codefragmente.
+* Inhaltsicherheitsrichtlinie: Fügt dem Blog einen strikten CSP Header hinzu.
+* Inject: Verwenden Sie Trigger und Filter für die Inhaltseinfügung.
+* Kategorisieren: Geben Sie jedem Ihrer Blogposts eine Kategorie.
+* Kommentare: ein umfassendes Kommentarsystem für Ihr Blog.
+* Lightbox: On-Seite-Bildbetrachter mit Bildschutz.
+* Likes: Ermögliche Ihren Besuchern, ihre Wertschätzung zu zeigen.
+* MAPTCHA: Verwenden Sie einfache mathematische Aufgaben, um Spam zu verhindern.
+* MathJax: eine JavaScript-Anzeige-Engine für Mathematik.
 * Passwortschutz: Erschwert Passwortangriffe auf Benutzerkonten.
+* Rechte: Legen Sie Namensnennung und Copyright/Links für Ihre Einträge fest.
+* Sitemap: Indizieren Sie Ihr Blog für Suchmaschinen.
+* Tagginator: Wenden Sie mehrere durchsuchbare Tags (Etiketten) auf Ihre Blogposts an.
+* Weiterlesen: Auszug aus langen Blogposts im Blogindex.
 
 ## Anforderungen
 
