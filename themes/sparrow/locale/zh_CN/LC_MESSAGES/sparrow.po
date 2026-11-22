@@ -40,7 +40,7 @@ msgstr "标签"
 msgid "Permanent link to &#8220;%s&#8221;"
 msgstr "永久链接至 &#8220;%s&#8221;"
 
-#: themes/sparrow/content/post.twig:17 themes/sparrow/layouts/default.twig:75
+#: themes/sparrow/content/post.twig:17 themes/sparrow/layouts/default.twig:80
 msgid "Draft"
 msgstr "草稿"
 
@@ -196,7 +196,7 @@ msgid "Speak"
 msgstr "说话"
 
 #: themes/sparrow/forms/user/controls.twig:5
-#: themes/sparrow/layouts/default.twig:80
+#: themes/sparrow/layouts/default.twig:85
 msgid "Controls"
 msgstr "操作"
 
@@ -206,7 +206,7 @@ msgstr "全名"
 
 #: themes/sparrow/forms/user/controls.twig:9
 #: themes/sparrow/forms/user/register.twig:13
-#: themes/sparrow/layouts/default.twig:56
+#: themes/sparrow/layouts/default.twig:61
 msgid "Email"
 msgstr "邮件"
 
@@ -215,22 +215,28 @@ msgid "Website"
 msgstr "站点"
 
 #: themes/sparrow/forms/user/controls.twig:13
+#: themes/sparrow/forms/user/login.twig:9
+#: themes/sparrow/forms/user/register.twig:9
+msgid "Password"
+msgstr "密码"
+
+#: themes/sparrow/forms/user/controls.twig:15
 #: themes/sparrow/forms/user/reset_password.twig:7
 msgid "New password?"
 msgstr "新密码？"
 
-#: themes/sparrow/forms/user/controls.twig:15
+#: themes/sparrow/forms/user/controls.twig:17
 #: themes/sparrow/forms/user/reset_password.twig:9
-msgid "Confirm"
-msgstr "确认密码"
+msgid "Confirm new password"
+msgstr "确认新密码"
 
-#: themes/sparrow/forms/user/controls.twig:20
+#: themes/sparrow/forms/user/controls.twig:22
 msgid "Update"
 msgstr "更新"
 
 #: themes/sparrow/forms/user/login.twig:5
 #: themes/sparrow/forms/user/login.twig:15
-#: themes/sparrow/layouts/default.twig:92
+#: themes/sparrow/layouts/default.twig:97
 msgid "Log in"
 msgstr "登陆"
 
@@ -239,12 +245,6 @@ msgstr "登陆"
 #: themes/sparrow/forms/user/register.twig:7
 msgid "Username"
 msgstr "用户名"
-
-#: themes/sparrow/forms/user/login.twig:9
-#: themes/sparrow/forms/user/register.twig:9
-#: themes/sparrow/forms/user/register.twig:11
-msgid "Password"
-msgstr "密码"
 
 #: themes/sparrow/forms/user/login.twig:16
 msgid "Help!"
@@ -261,13 +261,13 @@ msgstr "提交"
 
 #: themes/sparrow/forms/user/register.twig:5
 #: themes/sparrow/forms/user/register.twig:19
-#: themes/sparrow/layouts/default.twig:88
+#: themes/sparrow/layouts/default.twig:93
 msgid "Register"
 msgstr "注册"
 
 #: themes/sparrow/forms/user/register.twig:11
-msgid "(again)"
-msgstr "(再一次)"
+msgid "Confirm password"
+msgstr "确认密码"
 
 #: themes/sparrow/forms/user/reset_password.twig:5
 msgid "Reset password"
@@ -290,47 +290,51 @@ msgstr "第%d页"
 msgid "Links"
 msgstr "链接"
 
-#: themes/sparrow/layouts/default.twig:60
+#: themes/sparrow/layouts/default.twig:56
+msgid "Blog"
+msgstr "博客"
+
+#: themes/sparrow/layouts/default.twig:65
 msgid "Feed"
 msgstr "订阅"
 
-#: themes/sparrow/layouts/default.twig:63
+#: themes/sparrow/layouts/default.twig:68
 msgid "Archive"
 msgstr "档案"
 
-#: themes/sparrow/layouts/default.twig:67
+#: themes/sparrow/layouts/default.twig:72
 msgid "Admin"
 msgstr "管理"
 
-#: themes/sparrow/layouts/default.twig:71
+#: themes/sparrow/layouts/default.twig:76
 msgid "Write"
 msgstr "写作"
 
-#: themes/sparrow/layouts/default.twig:83
+#: themes/sparrow/layouts/default.twig:88
 msgid "Log out"
 msgstr "退出登陆"
 
-#: themes/sparrow/layouts/default.twig:97
+#: themes/sparrow/layouts/default.twig:102
 msgid "Search&hellip;"
 msgstr "搜索&hellip;"
 
-#: themes/sparrow/layouts/default.twig:97
+#: themes/sparrow/layouts/default.twig:102
 msgid "Search this blog"
 msgstr "搜索此博客"
 
-#: themes/sparrow/layouts/default.twig:98
+#: themes/sparrow/layouts/default.twig:103
 msgid "Search"
 msgstr "搜索"
 
-#: themes/sparrow/layouts/default.twig:104
+#: themes/sparrow/layouts/default.twig:109
 msgid "&larr; Newer posts"
 msgstr "&larr; 较新的帖子"
 
-#: themes/sparrow/layouts/default.twig:115
+#: themes/sparrow/layouts/default.twig:120
 msgid "Older posts &rarr;"
 msgstr "较旧的帖子 &rarr;"
 
-#: themes/sparrow/layouts/default.twig:125
+#: themes/sparrow/layouts/default.twig:130
 #, php-format
 msgid "Called from %s on line %d at %s seconds."
 msgstr "调用 %s 在行 %d 在 %s 秒."

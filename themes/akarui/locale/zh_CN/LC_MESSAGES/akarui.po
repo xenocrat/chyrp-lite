@@ -179,16 +179,22 @@ msgid "Website"
 msgstr "站点"
 
 #: themes/akarui/forms/user/controls.twig:12
+#: themes/akarui/forms/user/login.twig:8
+#: themes/akarui/forms/user/register.twig:8
+msgid "Password"
+msgstr "密码"
+
+#: themes/akarui/forms/user/controls.twig:14
 #: themes/akarui/forms/user/reset_password.twig:6
 msgid "New password?"
 msgstr "新密码？"
 
-#: themes/akarui/forms/user/controls.twig:14
+#: themes/akarui/forms/user/controls.twig:16
 #: themes/akarui/forms/user/reset_password.twig:8
-msgid "Confirm"
-msgstr "确认密码"
+msgid "Confirm new password"
+msgstr "确认新密码"
 
-#: themes/akarui/forms/user/controls.twig:19
+#: themes/akarui/forms/user/controls.twig:21
 msgid "Update"
 msgstr "更新"
 
@@ -202,12 +208,6 @@ msgstr "登陆"
 #: themes/akarui/forms/user/register.twig:6
 msgid "Username"
 msgstr "用户名"
-
-#: themes/akarui/forms/user/login.twig:8
-#: themes/akarui/forms/user/register.twig:8
-#: themes/akarui/forms/user/register.twig:10
-msgid "Password"
-msgstr "密码"
 
 #: themes/akarui/forms/user/login.twig:15
 msgid "Help!"
@@ -229,8 +229,8 @@ msgid "Register"
 msgstr "注册"
 
 #: themes/akarui/forms/user/register.twig:10
-msgid "(again)"
-msgstr "(再一次)"
+msgid "Confirm password"
+msgstr "确认密码"
 
 #: themes/akarui/forms/user/reset_password.twig:4
 msgid "Reset password"

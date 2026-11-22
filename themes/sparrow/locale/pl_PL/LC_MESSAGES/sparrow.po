@@ -41,7 +41,7 @@ msgstr "Tagi"
 msgid "Permanent link to &#8220;%s&#8221;"
 msgstr "Stały link do &#8222;%s&#8221;"
 
-#: themes/sparrow/content/post.twig:17 themes/sparrow/layouts/default.twig:75
+#: themes/sparrow/content/post.twig:17 themes/sparrow/layouts/default.twig:80
 msgid "Draft"
 msgstr "Szkic"
 
@@ -201,7 +201,7 @@ msgid "Speak"
 msgstr "Mów"
 
 #: themes/sparrow/forms/user/controls.twig:5
-#: themes/sparrow/layouts/default.twig:80
+#: themes/sparrow/layouts/default.twig:85
 msgid "Controls"
 msgstr "Profil"
 
@@ -211,7 +211,7 @@ msgstr "Pełne imię i nazwisko"
 
 #: themes/sparrow/forms/user/controls.twig:9
 #: themes/sparrow/forms/user/register.twig:13
-#: themes/sparrow/layouts/default.twig:56
+#: themes/sparrow/layouts/default.twig:61
 msgid "Email"
 msgstr "E‑mail"
 
@@ -220,22 +220,28 @@ msgid "Website"
 msgstr "Strona internetowa"
 
 #: themes/sparrow/forms/user/controls.twig:13
+#: themes/sparrow/forms/user/login.twig:9
+#: themes/sparrow/forms/user/register.twig:9
+msgid "Password"
+msgstr "Hasło"
+
+#: themes/sparrow/forms/user/controls.twig:15
 #: themes/sparrow/forms/user/reset_password.twig:7
 msgid "New password?"
 msgstr "Nowe hasło?"
 
-#: themes/sparrow/forms/user/controls.twig:15
+#: themes/sparrow/forms/user/controls.twig:17
 #: themes/sparrow/forms/user/reset_password.twig:9
-msgid "Confirm"
-msgstr "Potwierdź"
+msgid "Confirm new password"
+msgstr "Potwierdź nowe hasło"
 
-#: themes/sparrow/forms/user/controls.twig:20
+#: themes/sparrow/forms/user/controls.twig:22
 msgid "Update"
 msgstr "Aktualizuj"
 
 #: themes/sparrow/forms/user/login.twig:5
 #: themes/sparrow/forms/user/login.twig:15
-#: themes/sparrow/layouts/default.twig:92
+#: themes/sparrow/layouts/default.twig:97
 msgid "Log in"
 msgstr "Zaloguj się"
 
@@ -244,12 +250,6 @@ msgstr "Zaloguj się"
 #: themes/sparrow/forms/user/register.twig:7
 msgid "Username"
 msgstr "Nazwa użytkownika"
-
-#: themes/sparrow/forms/user/login.twig:9
-#: themes/sparrow/forms/user/register.twig:9
-#: themes/sparrow/forms/user/register.twig:11
-msgid "Password"
-msgstr "Hasło"
 
 #: themes/sparrow/forms/user/login.twig:16
 msgid "Help!"
@@ -266,13 +266,13 @@ msgstr "Wyślij"
 
 #: themes/sparrow/forms/user/register.twig:5
 #: themes/sparrow/forms/user/register.twig:19
-#: themes/sparrow/layouts/default.twig:88
+#: themes/sparrow/layouts/default.twig:93
 msgid "Register"
 msgstr "Zarejestruj się"
 
 #: themes/sparrow/forms/user/register.twig:11
-msgid "(again)"
-msgstr "(ponownie)"
+msgid "Confirm password"
+msgstr "Potwierdź hasło"
 
 #: themes/sparrow/forms/user/reset_password.twig:5
 msgid "Reset password"
@@ -295,47 +295,51 @@ msgstr "Strona %d"
 msgid "Links"
 msgstr "Linki"
 
-#: themes/sparrow/layouts/default.twig:60
+#: themes/sparrow/layouts/default.twig:56
+msgid "Blog"
+msgstr "Blog"
+
+#: themes/sparrow/layouts/default.twig:65
 msgid "Feed"
 msgstr "RSS"
 
-#: themes/sparrow/layouts/default.twig:63
+#: themes/sparrow/layouts/default.twig:68
 msgid "Archive"
 msgstr "Archiwum"
 
-#: themes/sparrow/layouts/default.twig:67
+#: themes/sparrow/layouts/default.twig:72
 msgid "Admin"
 msgstr "Administracja"
 
-#: themes/sparrow/layouts/default.twig:71
+#: themes/sparrow/layouts/default.twig:76
 msgid "Write"
 msgstr "Napisz"
 
-#: themes/sparrow/layouts/default.twig:83
+#: themes/sparrow/layouts/default.twig:88
 msgid "Log out"
 msgstr "Wyloguj się"
 
-#: themes/sparrow/layouts/default.twig:97
+#: themes/sparrow/layouts/default.twig:102
 msgid "Search&hellip;"
 msgstr "Szukaj&hellip;"
 
-#: themes/sparrow/layouts/default.twig:97
+#: themes/sparrow/layouts/default.twig:102
 msgid "Search this blog"
 msgstr "Szukaj w tym blogu"
 
-#: themes/sparrow/layouts/default.twig:98
+#: themes/sparrow/layouts/default.twig:103
 msgid "Search"
 msgstr "Szukaj"
 
-#: themes/sparrow/layouts/default.twig:104
+#: themes/sparrow/layouts/default.twig:109
 msgid "&larr; Newer posts"
-msgstr "← Nowsze wpisy"
+msgstr "&larr; Nowsze wpisy"
 
-#: themes/sparrow/layouts/default.twig:115
+#: themes/sparrow/layouts/default.twig:120
 msgid "Older posts &rarr;"
 msgstr "Starsze wpisy &rarr;"
 
-#: themes/sparrow/layouts/default.twig:125
+#: themes/sparrow/layouts/default.twig:130
 #, php-format
 msgid "Called from %s on line %d at %s seconds."
 msgstr "Wywołano z %s w linii %d po %s sekundach."
@@ -351,7 +355,7 @@ msgstr "Nie znaleziono."
 #: themes/sparrow/pages/archive.twig:10
 #, php-format
 msgid "&larr; Archive of %s"
-msgstr "← Archiwum %s"
+msgstr "&larr; Archiwum %s"
 
 #: themes/sparrow/pages/archive.twig:18
 msgid "F Y"
@@ -425,7 +429,7 @@ msgstr "Nie ma zaktualizowanych wpisów."
 
 #: themes/sparrow/pages/view.twig:6
 msgid "&larr; Next post"
-msgstr "← Następny wpis"
+msgstr "&larr; Następny wpis"
 
 #: themes/sparrow/pages/view.twig:12
 msgid "Previous post &rarr;"

@@ -178,16 +178,22 @@ msgid "Website"
 msgstr "Website"
 
 #: themes/akarui/forms/user/controls.twig:12
+#: themes/akarui/forms/user/login.twig:8
+#: themes/akarui/forms/user/register.twig:8
+msgid "Password"
+msgstr "Wachtwoord"
+
+#: themes/akarui/forms/user/controls.twig:14
 #: themes/akarui/forms/user/reset_password.twig:6
 msgid "New password?"
 msgstr "Nieuw wachtwoord?"
 
-#: themes/akarui/forms/user/controls.twig:14
+#: themes/akarui/forms/user/controls.twig:16
 #: themes/akarui/forms/user/reset_password.twig:8
-msgid "Confirm"
-msgstr "Bevestig"
+msgid "Confirm new password"
+msgstr "Bevestig nieuw wachtwoord"
 
-#: themes/akarui/forms/user/controls.twig:19
+#: themes/akarui/forms/user/controls.twig:21
 msgid "Update"
 msgstr "Bijwerken"
 
@@ -201,12 +207,6 @@ msgstr "Log in"
 #: themes/akarui/forms/user/register.twig:6
 msgid "Username"
 msgstr "Gebruikersnaam"
-
-#: themes/akarui/forms/user/login.twig:8
-#: themes/akarui/forms/user/register.twig:8
-#: themes/akarui/forms/user/register.twig:10
-msgid "Password"
-msgstr "Wachtwoord"
 
 #: themes/akarui/forms/user/login.twig:15
 msgid "Help!"
@@ -228,8 +228,8 @@ msgid "Register"
 msgstr "Registreer"
 
 #: themes/akarui/forms/user/register.twig:10
-msgid "(again)"
-msgstr "(opnieuw)"
+msgid "Confirm password"
+msgstr "Bevestig wachtwoord"
 
 #: themes/akarui/forms/user/reset_password.twig:4
 msgid "Reset password"

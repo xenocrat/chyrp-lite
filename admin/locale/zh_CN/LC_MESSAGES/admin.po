@@ -734,9 +734,9 @@ msgstr "组"
 msgid "New Password?"
 msgstr "新密码"
 
-#: admin/pages/edit_user.twig:37 admin/pages/new_user.twig:40
-msgid "Confirm"
-msgstr "确认密码"
+#: admin/pages/edit_user.twig:37
+msgid "Confirm New Password"
+msgstr "确认新密码"
 
 #: admin/pages/edit_user.twig:43 admin/pages/new_user.twig:46
 msgid "Full Name"
@@ -1146,6 +1146,10 @@ msgstr "增加用户"
 #: admin/pages/new_user.twig:35
 msgid "Password"
 msgstr "密码"
+
+#: admin/pages/new_user.twig:40
+msgid "Confirm Password"
+msgstr "确认密码"
 
 #: admin/pages/route_settings.twig:3 admin/pages/route_settings.twig:6
 msgid "Route Settings"

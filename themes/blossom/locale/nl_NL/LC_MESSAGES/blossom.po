@@ -298,16 +298,22 @@ msgid "Website"
 msgstr "Website"
 
 #: themes/blossom/forms/user/controls.twig:13
+#: themes/blossom/forms/user/login.twig:9
+#: themes/blossom/forms/user/register.twig:9
+msgid "Password"
+msgstr "Wachtwoord"
+
+#: themes/blossom/forms/user/controls.twig:15
 #: themes/blossom/forms/user/reset_password.twig:7
 msgid "New password?"
 msgstr "Nieuw wachtwoord?"
 
-#: themes/blossom/forms/user/controls.twig:15
+#: themes/blossom/forms/user/controls.twig:17
 #: themes/blossom/forms/user/reset_password.twig:9
-msgid "Confirm"
-msgstr "Bevestig"
+msgid "Confirm new password"
+msgstr "Bevestig nieuw wachtwoord"
 
-#: themes/blossom/forms/user/controls.twig:20
+#: themes/blossom/forms/user/controls.twig:22
 msgid "Update"
 msgstr "Bijwerken"
 
@@ -316,12 +322,6 @@ msgstr "Bijwerken"
 #: themes/blossom/forms/user/register.twig:7
 msgid "Username"
 msgstr "Gebruikersnaam"
-
-#: themes/blossom/forms/user/login.twig:9
-#: themes/blossom/forms/user/register.twig:9
-#: themes/blossom/forms/user/register.twig:11
-msgid "Password"
-msgstr "Wachtwoord"
 
 #: themes/blossom/forms/user/login.twig:16
 msgid "Help!"
@@ -337,8 +337,8 @@ msgid "Submit"
 msgstr "Bevestig"
 
 #: themes/blossom/forms/user/register.twig:11
-msgid "(again)"
-msgstr "(opnieuw)"
+msgid "Confirm password"
+msgstr "Bevestig wachtwoord"
 
 #: themes/blossom/forms/user/reset_password.twig:5
 msgid "Reset password"

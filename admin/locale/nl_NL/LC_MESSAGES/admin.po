@@ -753,9 +753,9 @@ msgstr "Groep"
 msgid "New Password?"
 msgstr "Nieuw wachtwoord?"
 
-#: admin/pages/edit_user.twig:37 admin/pages/new_user.twig:40
-msgid "Confirm"
-msgstr "Bevestig"
+#: admin/pages/edit_user.twig:37
+msgid "Confirm New Password"
+msgstr "Bevestig nieuw wachtwoord"
 
 #: admin/pages/edit_user.twig:43 admin/pages/new_user.twig:46
 msgid "Full Name"
@@ -1169,6 +1169,10 @@ msgstr "Voeg gebruiker toe"
 #: admin/pages/new_user.twig:35
 msgid "Password"
 msgstr "Wachtwoord"
+
+#: admin/pages/new_user.twig:40
+msgid "Confirm Password"
+msgstr "Bevestig wachtwoord"
 
 #: admin/pages/route_settings.twig:3 admin/pages/route_settings.twig:6
 msgid "Route Settings"

@@ -179,16 +179,22 @@ msgid "Website"
 msgstr ""
 
 #: themes/virgula/forms/user/controls.twig:12
+#: themes/virgula/forms/user/login.twig:8
+#: themes/virgula/forms/user/register.twig:8
+msgid "Password"
+msgstr ""
+
+#: themes/virgula/forms/user/controls.twig:14
 #: themes/virgula/forms/user/reset_password.twig:6
 msgid "New password?"
 msgstr ""
 
-#: themes/virgula/forms/user/controls.twig:14
+#: themes/virgula/forms/user/controls.twig:16
 #: themes/virgula/forms/user/reset_password.twig:8
-msgid "Confirm"
+msgid "Confirm new password"
 msgstr ""
 
-#: themes/virgula/forms/user/controls.twig:19
+#: themes/virgula/forms/user/controls.twig:21
 msgid "Update"
 msgstr ""
 
@@ -202,12 +208,6 @@ msgstr ""
 #: themes/virgula/forms/user/lost_password.twig:6
 #: themes/virgula/forms/user/register.twig:6
 msgid "Username"
-msgstr ""
-
-#: themes/virgula/forms/user/login.twig:8
-#: themes/virgula/forms/user/register.twig:8
-#: themes/virgula/forms/user/register.twig:10
-msgid "Password"
 msgstr ""
 
 #: themes/virgula/forms/user/login.twig:15
@@ -230,7 +230,7 @@ msgid "Register"
 msgstr ""
 
 #: themes/virgula/forms/user/register.twig:10
-msgid "(again)"
+msgid "Confirm password"
 msgstr ""
 
 #: themes/virgula/forms/user/reset_password.twig:4

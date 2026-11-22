@@ -301,16 +301,21 @@ msgid "Website"
 msgstr "Site"
 
 #: themes/topaz/forms/user/controls.twig:13
+#: themes/topaz/forms/user/login.twig:9 themes/topaz/forms/user/register.twig:9
+msgid "Password"
+msgstr "Mot de passe"
+
+#: themes/topaz/forms/user/controls.twig:15
 #: themes/topaz/forms/user/reset_password.twig:7
 msgid "New password?"
 msgstr "Nouveau mot de passe ?"
 
-#: themes/topaz/forms/user/controls.twig:15
+#: themes/topaz/forms/user/controls.twig:17
 #: themes/topaz/forms/user/reset_password.twig:9
-msgid "Confirm"
-msgstr "Confirmer"
+msgid "Confirm new password"
+msgstr "Confirmer le nouveau mot de passe"
 
-#: themes/topaz/forms/user/controls.twig:20
+#: themes/topaz/forms/user/controls.twig:22
 msgid "Update"
 msgstr "Mise à jour"
 
@@ -319,11 +324,6 @@ msgstr "Mise à jour"
 #: themes/topaz/forms/user/register.twig:7
 msgid "Username"
 msgstr "Nom d'utilisateur"
-
-#: themes/topaz/forms/user/login.twig:9 themes/topaz/forms/user/register.twig:9
-#: themes/topaz/forms/user/register.twig:11
-msgid "Password"
-msgstr "Mot de passe"
 
 #: themes/topaz/forms/user/login.twig:16
 msgid "Help!"
@@ -339,8 +339,8 @@ msgid "Submit"
 msgstr "Envoyer"
 
 #: themes/topaz/forms/user/register.twig:11
-msgid "(again)"
-msgstr "(encore)"
+msgid "Confirm password"
+msgstr "Confirmer le mot de passe"
 
 #: themes/topaz/forms/user/reset_password.twig:5
 msgid "Reset password"

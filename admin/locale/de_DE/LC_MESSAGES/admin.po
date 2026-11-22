@@ -758,11 +758,11 @@ msgstr "Gruppe"
 
 #: admin/pages/edit_user.twig:32
 msgid "New Password?"
-msgstr "Neues Kennwort?"
+msgstr "Neues passwort?"
 
-#: admin/pages/edit_user.twig:37 admin/pages/new_user.twig:40
-msgid "Confirm"
-msgstr "Bestätigen"
+#: admin/pages/edit_user.twig:37
+msgid "Confirm New Password"
+msgstr "Neues passwort bestätigen"
 
 #: admin/pages/edit_user.twig:43 admin/pages/new_user.twig:46
 msgid "Full Name"
@@ -1176,6 +1176,10 @@ msgstr "Benutzer hinfügen"
 #: admin/pages/new_user.twig:35
 msgid "Password"
 msgstr "Passwort"
+
+#: admin/pages/new_user.twig:40
+msgid "Confirm Password"
+msgstr "Passwort bestätigen"
 
 #: admin/pages/route_settings.twig:3 admin/pages/route_settings.twig:6
 msgid "Route Settings"

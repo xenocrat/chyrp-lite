@@ -299,16 +299,21 @@ msgid "Website"
 msgstr "站点"
 
 #: themes/topaz/forms/user/controls.twig:13
+#: themes/topaz/forms/user/login.twig:9 themes/topaz/forms/user/register.twig:9
+msgid "Password"
+msgstr "密码"
+
+#: themes/topaz/forms/user/controls.twig:15
 #: themes/topaz/forms/user/reset_password.twig:7
 msgid "New password?"
 msgstr "新密码？"
 
-#: themes/topaz/forms/user/controls.twig:15
+#: themes/topaz/forms/user/controls.twig:17
 #: themes/topaz/forms/user/reset_password.twig:9
-msgid "Confirm"
-msgstr "确认密码"
+msgid "Confirm new password"
+msgstr "确认新密码"
 
-#: themes/topaz/forms/user/controls.twig:20
+#: themes/topaz/forms/user/controls.twig:22
 msgid "Update"
 msgstr "更新"
 
@@ -317,11 +322,6 @@ msgstr "更新"
 #: themes/topaz/forms/user/register.twig:7
 msgid "Username"
 msgstr "用户名"
-
-#: themes/topaz/forms/user/login.twig:9 themes/topaz/forms/user/register.twig:9
-#: themes/topaz/forms/user/register.twig:11
-msgid "Password"
-msgstr "密码"
 
 #: themes/topaz/forms/user/login.twig:16
 msgid "Help!"
@@ -337,8 +337,8 @@ msgid "Submit"
 msgstr "提交"
 
 #: themes/topaz/forms/user/register.twig:11
-msgid "(again)"
-msgstr "(再一次)"
+msgid "Confirm password"
+msgstr "确认密码"
 
 #: themes/topaz/forms/user/reset_password.twig:5
 msgid "Reset password"

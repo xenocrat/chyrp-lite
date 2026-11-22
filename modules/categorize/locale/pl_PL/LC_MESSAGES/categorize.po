@@ -141,56 +141,56 @@ msgstr "Wpisy w kategorii &#8222;%s&#8221;"
 msgid "You do not have sufficient privileges to manage categories."
 msgstr "Nie masz wystarczających uprawnień do zarządzania kategoriami."
 
-#: modules/categorize/categorize.php:342 modules/categorize/categorize.php:354
+#: modules/categorize/categorize.php:343 modules/categorize/categorize.php:355
 msgid "You do not have sufficient privileges to add categories."
 msgstr "Nie masz wystarczających uprawnień do dodawania kategorii."
 
-#: modules/categorize/categorize.php:365 modules/categorize/categorize.php:439
+#: modules/categorize/categorize.php:366 modules/categorize/categorize.php:440
 msgid "No Name Specified"
 msgstr "Nie podano nazwy"
 
-#: modules/categorize/categorize.php:366
+#: modules/categorize/categorize.php:367
 msgid "A name is required to add a category."
 msgstr "Aby dodać kategorię, wymagane jest podanie nazwy."
 
-#: modules/categorize/categorize.php:386
+#: modules/categorize/categorize.php:387
 msgid "Category added."
 msgstr "Kategoria dodana."
 
-#: modules/categorize/categorize.php:397
+#: modules/categorize/categorize.php:398
 msgid "An ID is required to edit a category."
 msgstr "Do edycji kategorii wymagane jest ID."
 
-#: modules/categorize/categorize.php:406 modules/categorize/categorize.php:449
-#: modules/categorize/categorize.php:498 modules/categorize/categorize.php:538
+#: modules/categorize/categorize.php:407 modules/categorize/categorize.php:450
+#: modules/categorize/categorize.php:499 modules/categorize/categorize.php:539
 msgid "Category not found."
 msgstr "Kategoria nie została znaleziona."
 
-#: modules/categorize/categorize.php:412 modules/categorize/categorize.php:455
+#: modules/categorize/categorize.php:413 modules/categorize/categorize.php:456
 msgid "You do not have sufficient privileges to edit this category."
 msgstr "Nie masz wystarczających uprawnień, aby edytować tę kategorię."
 
-#: modules/categorize/categorize.php:433
+#: modules/categorize/categorize.php:434
 msgid "An ID is required to update a category."
 msgstr "Do aktualizacji kategorii wymagane jest ID."
 
-#: modules/categorize/categorize.php:440
+#: modules/categorize/categorize.php:441
 msgid "A name is required to update a category."
 msgstr "Do aktualizacji kategorii wymagana jest nazwa."
 
-#: modules/categorize/categorize.php:478
+#: modules/categorize/categorize.php:479
 msgid "Category updated."
 msgstr "Kategoria zaktualizowana."
 
-#: modules/categorize/categorize.php:489 modules/categorize/categorize.php:526
+#: modules/categorize/categorize.php:490 modules/categorize/categorize.php:527
 msgid "An ID is required to delete a category."
 msgstr "Do usunięcia kategorii wymagane jest ID."
 
-#: modules/categorize/categorize.php:504 modules/categorize/categorize.php:544
+#: modules/categorize/categorize.php:505 modules/categorize/categorize.php:545
 msgid "You do not have sufficient privileges to delete this category."
 msgstr "Nie masz wystarczających uprawnień, aby usunąć tę kategorię."
 
-#: modules/categorize/categorize.php:549
+#: modules/categorize/categorize.php:550
 msgid "Category deleted."
 msgstr "Kategoria usunięta."
 

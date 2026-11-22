@@ -753,8 +753,7 @@ msgid "New Password?"
 msgstr ""
 
 #: admin/pages/edit_user.twig:37
-#: admin/pages/new_user.twig:40
-msgid "Confirm"
+msgid "Confirm New Password"
 msgstr ""
 
 #: admin/pages/edit_user.twig:43
@@ -1216,6 +1215,10 @@ msgstr ""
 
 #: admin/pages/new_user.twig:35
 msgid "Password"
+msgstr ""
+
+#: admin/pages/new_user.twig:40
+msgid "Confirm Password"
 msgstr ""
 
 #: admin/pages/route_settings.twig:3

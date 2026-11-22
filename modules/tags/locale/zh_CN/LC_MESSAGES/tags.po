@@ -72,7 +72,7 @@ msgstr "编辑标签 &#8220;%s&#8221;"
 #: modules/tags/admin/pages/manage_tags.twig:16
 #: modules/tags/admin/pages/posts_tagged.twig:29 modules/tags/tags.php:186
 #: modules/tags/tags.php:266 modules/tags/tags.php:281
-#: modules/tags/tags.php:843
+#: modules/tags/tags.php:846
 msgid "Tags"
 msgstr "标签"
 
@@ -94,7 +94,7 @@ msgstr "帖子已标记"
 msgid "Sort results by:"
 msgstr "结果排序依据："
 
-#: modules/tags/admin/pages/posts_tagged.twig:18 modules/tags/tags.php:833
+#: modules/tags/admin/pages/posts_tagged.twig:18 modules/tags/tags.php:836
 #, php-format
 msgid "Posts tagged with &#8220;%s&#8221;"
 msgstr "&#8220;%s&#8221; 的帖子标签"
@@ -123,86 +123,86 @@ msgstr "（逗号分割）"
 msgid "You do not have sufficient privileges to manage tags."
 msgstr "您没有足够的权限来管理标签。"
 
-#: modules/tags/tags.php:394 modules/tags/tags.php:595
-#: modules/tags/tags.php:638 modules/tags/tags.php:685
-#: modules/tags/tags.php:723
+#: modules/tags/tags.php:395 modules/tags/tags.php:596
+#: modules/tags/tags.php:639 modules/tags/tags.php:686
+#: modules/tags/tags.php:726
 msgid "Tag not found."
 msgstr "标签未找到。"
 
-#: modules/tags/tags.php:506
+#: modules/tags/tags.php:507
 msgid "An ID is required to edit tags."
 msgstr "编辑标签需要ID。"
 
-#: modules/tags/tags.php:545
+#: modules/tags/tags.php:546
 msgid "An ID is required to update tags."
 msgstr "更新标签需要ID。"
 
-#: modules/tags/tags.php:569
+#: modules/tags/tags.php:570
 msgid "Tags updated."
 msgstr "标签已更新。"
 
-#: modules/tags/tags.php:580 modules/tags/tags.php:610
+#: modules/tags/tags.php:581 modules/tags/tags.php:611
 msgid "You do not have sufficient privileges to rename tags."
 msgstr "您没有足够的权限来重命名标签。"
 
-#: modules/tags/tags.php:585 modules/tags/tags.php:621
-#: modules/tags/tags.php:675 modules/tags/tags.php:710
+#: modules/tags/tags.php:586 modules/tags/tags.php:622
+#: modules/tags/tags.php:676 modules/tags/tags.php:713
 msgid "No Tag Specified"
 msgstr "未指定标签"
 
-#: modules/tags/tags.php:586 modules/tags/tags.php:622
+#: modules/tags/tags.php:587 modules/tags/tags.php:623
 msgid "Please specify the tag you want to rename."
 msgstr "请指定您要重命名的标签。"
 
-#: modules/tags/tags.php:629
+#: modules/tags/tags.php:630
 msgid "Name cannot be blank."
 msgstr "名字不能为空。"
 
-#: modules/tags/tags.php:659
+#: modules/tags/tags.php:660
 msgid "Tag renamed."
 msgstr "标签已重命名。"
 
-#: modules/tags/tags.php:670 modules/tags/tags.php:699
+#: modules/tags/tags.php:671 modules/tags/tags.php:702
 msgid "You do not have sufficient privileges to delete tags."
 msgstr "您没有足够的权限来删除标签。"
 
-#: modules/tags/tags.php:676 modules/tags/tags.php:711
+#: modules/tags/tags.php:677 modules/tags/tags.php:714
 msgid "Please specify the tag you want to delete."
 msgstr "请指定您要删除的标签。"
 
-#: modules/tags/tags.php:743
+#: modules/tags/tags.php:746
 msgid "Tag deleted."
 msgstr "标签已删除。"
 
-#: modules/tags/tags.php:754
+#: modules/tags/tags.php:757
 msgid "You do not have sufficient privileges to add tags."
 msgstr "您没有足够的权限来增加标签。"
 
-#: modules/tags/tags.php:765
+#: modules/tags/tags.php:768
 msgid "No posts selected."
 msgstr "没有选择帖子。"
 
-#: modules/tags/tags.php:771
+#: modules/tags/tags.php:774
 msgid "No tags specified."
 msgstr "没有指定标签。"
 
-#: modules/tags/tags.php:792
+#: modules/tags/tags.php:795
 msgid "Posts tagged."
 msgstr "帖子已标记。"
 
-#: modules/tags/tags.php:802
+#: modules/tags/tags.php:805
 msgid "You did not specify a tag."
 msgstr "你没有指定一个标签。"
 
-#: modules/tags/tags.php:811
+#: modules/tags/tags.php:814
 msgid "The tag you specified was not found."
 msgstr "没有找到您指定的标签。"
 
-#: modules/tags/tags.php:827
+#: modules/tags/tags.php:830
 msgid "There are no posts with the tag you specified."
 msgstr "没有您指定标签的帖子。"
 
-#: modules/tags/tags.php:972
+#: modules/tags/tags.php:975
 #, php-format
 msgid "%d post tagged with &#8220;%s&#8221;"
 msgid_plural "%d posts tagged with &#8220;%s&#8221;"

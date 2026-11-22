@@ -181,16 +181,22 @@ msgid "Website"
 msgstr "Website"
 
 #: themes/akarui/forms/user/controls.twig:12
+#: themes/akarui/forms/user/login.twig:8
+#: themes/akarui/forms/user/register.twig:8
+msgid "Password"
+msgstr "Passwort"
+
+#: themes/akarui/forms/user/controls.twig:14
 #: themes/akarui/forms/user/reset_password.twig:6
 msgid "New password?"
 msgstr "Neues Passwort?"
 
-#: themes/akarui/forms/user/controls.twig:14
+#: themes/akarui/forms/user/controls.twig:16
 #: themes/akarui/forms/user/reset_password.twig:8
-msgid "Confirm"
-msgstr "Bestätigen"
+msgid "Confirm new password"
+msgstr "Neues passwort bestätigen"
 
-#: themes/akarui/forms/user/controls.twig:19
+#: themes/akarui/forms/user/controls.twig:21
 msgid "Update"
 msgstr "Aktualisieren"
 
@@ -204,12 +210,6 @@ msgstr "Einloggen"
 #: themes/akarui/forms/user/register.twig:6
 msgid "Username"
 msgstr "Benutzername"
-
-#: themes/akarui/forms/user/login.twig:8
-#: themes/akarui/forms/user/register.twig:8
-#: themes/akarui/forms/user/register.twig:10
-msgid "Password"
-msgstr "Passwort"
 
 #: themes/akarui/forms/user/login.twig:15
 msgid "Help!"
@@ -231,8 +231,8 @@ msgid "Register"
 msgstr "Registrieren"
 
 #: themes/akarui/forms/user/register.twig:10
-msgid "(again)"
-msgstr "(wiederholen)"
+msgid "Confirm password"
+msgstr "Passwort bestätigen"
 
 #: themes/akarui/forms/user/reset_password.twig:4
 msgid "Reset password"

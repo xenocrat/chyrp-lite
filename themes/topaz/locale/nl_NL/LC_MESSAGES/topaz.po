@@ -301,16 +301,21 @@ msgid "Website"
 msgstr "Website"
 
 #: themes/topaz/forms/user/controls.twig:13
+#: themes/topaz/forms/user/login.twig:9 themes/topaz/forms/user/register.twig:9
+msgid "Password"
+msgstr "Wachtwoord"
+
+#: themes/topaz/forms/user/controls.twig:15
 #: themes/topaz/forms/user/reset_password.twig:7
 msgid "New password?"
 msgstr "Nieuw wachtwoord?"
 
-#: themes/topaz/forms/user/controls.twig:15
+#: themes/topaz/forms/user/controls.twig:17
 #: themes/topaz/forms/user/reset_password.twig:9
-msgid "Confirm"
-msgstr "Bevestig"
+msgid "Confirm new password"
+msgstr "Bevestig nieuw wachtwoord"
 
-#: themes/topaz/forms/user/controls.twig:20
+#: themes/topaz/forms/user/controls.twig:22
 msgid "Update"
 msgstr "Bijwerken"
 
@@ -319,11 +324,6 @@ msgstr "Bijwerken"
 #: themes/topaz/forms/user/register.twig:7
 msgid "Username"
 msgstr "Gebruikersnaam"
-
-#: themes/topaz/forms/user/login.twig:9 themes/topaz/forms/user/register.twig:9
-#: themes/topaz/forms/user/register.twig:11
-msgid "Password"
-msgstr "Wachtwoord"
 
 #: themes/topaz/forms/user/login.twig:16
 msgid "Help!"
@@ -339,8 +339,8 @@ msgid "Submit"
 msgstr "Bevestig"
 
 #: themes/topaz/forms/user/register.twig:11
-msgid "(again)"
-msgstr "(opnieuw)"
+msgid "Confirm password"
+msgstr "Bevestig wachtwoord"
 
 #: themes/topaz/forms/user/reset_password.twig:5
 msgid "Reset password"

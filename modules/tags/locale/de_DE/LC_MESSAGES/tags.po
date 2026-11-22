@@ -75,7 +75,7 @@ msgstr "Ändern von Tags für &#8220;%s&#8221;"
 #: modules/tags/admin/pages/manage_tags.twig:16
 #: modules/tags/admin/pages/posts_tagged.twig:29 modules/tags/tags.php:186
 #: modules/tags/tags.php:266 modules/tags/tags.php:281
-#: modules/tags/tags.php:843
+#: modules/tags/tags.php:846
 msgid "Tags"
 msgstr "Tags (Etiketten)"
 
@@ -97,7 +97,7 @@ msgstr "Blogpost getagged"
 msgid "Sort results by:"
 msgstr "Sortieren Sie die Ergebnisse nach:"
 
-#: modules/tags/admin/pages/posts_tagged.twig:18 modules/tags/tags.php:833
+#: modules/tags/admin/pages/posts_tagged.twig:18 modules/tags/tags.php:836
 #, php-format
 msgid "Posts tagged with &#8220;%s&#8221;"
 msgstr "Blogposts getagged mit &#8220;%s&#8221;"
@@ -127,90 +127,90 @@ msgid "You do not have sufficient privileges to manage tags."
 msgstr ""
 "Sie verfügen nicht über ausreichende Berechtigungen zum Bearbeiten von Tags."
 
-#: modules/tags/tags.php:394 modules/tags/tags.php:595
-#: modules/tags/tags.php:638 modules/tags/tags.php:685
-#: modules/tags/tags.php:723
+#: modules/tags/tags.php:395 modules/tags/tags.php:596
+#: modules/tags/tags.php:639 modules/tags/tags.php:686
+#: modules/tags/tags.php:726
 msgid "Tag not found."
 msgstr "Tag nicht gefunden."
 
-#: modules/tags/tags.php:506
+#: modules/tags/tags.php:507
 msgid "An ID is required to edit tags."
 msgstr "Zum Bearbeiten einer Tag ist eine ID erforderlich."
 
-#: modules/tags/tags.php:545
+#: modules/tags/tags.php:546
 msgid "An ID is required to update tags."
 msgstr "Zum Ändern einer Tag ist eine ID erforderlich."
 
-#: modules/tags/tags.php:569
+#: modules/tags/tags.php:570
 msgid "Tags updated."
 msgstr "Tag aktualisiert."
 
-#: modules/tags/tags.php:580 modules/tags/tags.php:610
+#: modules/tags/tags.php:581 modules/tags/tags.php:611
 msgid "You do not have sufficient privileges to rename tags."
 msgstr ""
 "Sie verfügen nicht über ausreichende Berechtigungen zum Ändern von Tags."
 
-#: modules/tags/tags.php:585 modules/tags/tags.php:621
-#: modules/tags/tags.php:675 modules/tags/tags.php:710
+#: modules/tags/tags.php:586 modules/tags/tags.php:622
+#: modules/tags/tags.php:676 modules/tags/tags.php:713
 msgid "No Tag Specified"
 msgstr "Kein Tag angegeben"
 
-#: modules/tags/tags.php:586 modules/tags/tags.php:622
+#: modules/tags/tags.php:587 modules/tags/tags.php:623
 msgid "Please specify the tag you want to rename."
 msgstr "Bitte gebe den Tag an von dem Sie die Name ändern möchten."
 
-#: modules/tags/tags.php:629
+#: modules/tags/tags.php:630
 msgid "Name cannot be blank."
 msgstr "Name darf nicht leer sein."
 
-#: modules/tags/tags.php:659
+#: modules/tags/tags.php:660
 msgid "Tag renamed."
 msgstr "Tag geändert."
 
-#: modules/tags/tags.php:670 modules/tags/tags.php:699
+#: modules/tags/tags.php:671 modules/tags/tags.php:702
 msgid "You do not have sufficient privileges to delete tags."
 msgstr ""
 "Sie verfügen nicht über ausreichende Berechtigungen zum Löschen von Tags."
 
-#: modules/tags/tags.php:676 modules/tags/tags.php:711
+#: modules/tags/tags.php:677 modules/tags/tags.php:714
 msgid "Please specify the tag you want to delete."
 msgstr "Bitte gebe den Tag an dem Sie löschen möchten."
 
-#: modules/tags/tags.php:743
+#: modules/tags/tags.php:746
 msgid "Tag deleted."
 msgstr "Tag gelöscht."
 
-#: modules/tags/tags.php:754
+#: modules/tags/tags.php:757
 msgid "You do not have sufficient privileges to add tags."
 msgstr ""
 "Sie verfügen nicht über ausreichende Berechtigungen um Tags hinfügen zu "
 "können."
 
-#: modules/tags/tags.php:765
+#: modules/tags/tags.php:768
 msgid "No posts selected."
 msgstr "Kein Blogposts spezifiziert."
 
-#: modules/tags/tags.php:771
+#: modules/tags/tags.php:774
 msgid "No tags specified."
 msgstr "Kein Tags spezifiziert."
 
-#: modules/tags/tags.php:792
+#: modules/tags/tags.php:795
 msgid "Posts tagged."
 msgstr "Blogposts getagged."
 
-#: modules/tags/tags.php:802
+#: modules/tags/tags.php:805
 msgid "You did not specify a tag."
 msgstr "Sie haben keinem Tag spezifiziert."
 
-#: modules/tags/tags.php:811
+#: modules/tags/tags.php:814
 msgid "The tag you specified was not found."
 msgstr "Die von Ihnen angegebene Tag wurde nicht gefunden."
 
-#: modules/tags/tags.php:827
+#: modules/tags/tags.php:830
 msgid "There are no posts with the tag you specified."
 msgstr "Es gibt keinen Blogposts mit dem spezifizierten Tag."
 
-#: modules/tags/tags.php:972
+#: modules/tags/tags.php:975
 #, php-format
 msgid "%d post tagged with &#8220;%s&#8221;"
 msgid_plural "%d posts tagged with &#8220;%s&#8221;"

@@ -40,7 +40,7 @@ msgstr "Tags"
 msgid "Permanent link to &#8220;%s&#8221;"
 msgstr "Permanentlink zu &#8220;%s&#8221;"
 
-#: themes/umbra/content/post.twig:17 themes/umbra/layouts/default.twig:75
+#: themes/umbra/content/post.twig:17 themes/umbra/layouts/default.twig:80
 msgid "Draft"
 msgstr "Entwurf"
 
@@ -172,7 +172,7 @@ msgstr "Benachrichtige mich, wenn andere kommentieren"
 msgid "Speak"
 msgstr "Sprich"
 
-#: themes/umbra/forms/user/controls.twig:5 themes/umbra/layouts/default.twig:80
+#: themes/umbra/forms/user/controls.twig:5 themes/umbra/layouts/default.twig:85
 msgid "Controls"
 msgstr "Details"
 
@@ -182,7 +182,7 @@ msgstr "Voller Name"
 
 #: themes/umbra/forms/user/controls.twig:9
 #: themes/umbra/forms/user/register.twig:13
-#: themes/umbra/layouts/default.twig:56
+#: themes/umbra/layouts/default.twig:61
 msgid "Email"
 msgstr "E-Mail"
 
@@ -191,21 +191,26 @@ msgid "Website"
 msgstr "Website"
 
 #: themes/umbra/forms/user/controls.twig:13
+#: themes/umbra/forms/user/login.twig:9 themes/umbra/forms/user/register.twig:9
+msgid "Password"
+msgstr "Passwort"
+
+#: themes/umbra/forms/user/controls.twig:15
 #: themes/umbra/forms/user/reset_password.twig:7
 msgid "New password?"
 msgstr "Neues Passwort?"
 
-#: themes/umbra/forms/user/controls.twig:15
+#: themes/umbra/forms/user/controls.twig:17
 #: themes/umbra/forms/user/reset_password.twig:9
-msgid "Confirm"
-msgstr "Bestätigen"
+msgid "Confirm new password"
+msgstr "Neues passwort bestätigen"
 
-#: themes/umbra/forms/user/controls.twig:20
+#: themes/umbra/forms/user/controls.twig:22
 msgid "Update"
 msgstr "Aktualisieren"
 
 #: themes/umbra/forms/user/login.twig:5 themes/umbra/forms/user/login.twig:15
-#: themes/umbra/layouts/default.twig:92
+#: themes/umbra/layouts/default.twig:97
 msgid "Log in"
 msgstr "Einloggen"
 
@@ -214,11 +219,6 @@ msgstr "Einloggen"
 #: themes/umbra/forms/user/register.twig:7
 msgid "Username"
 msgstr "Benutzername"
-
-#: themes/umbra/forms/user/login.twig:9 themes/umbra/forms/user/register.twig:9
-#: themes/umbra/forms/user/register.twig:11
-msgid "Password"
-msgstr "Passwort"
 
 #: themes/umbra/forms/user/login.twig:16
 msgid "Help!"
@@ -235,13 +235,13 @@ msgstr "Absenden"
 
 #: themes/umbra/forms/user/register.twig:5
 #: themes/umbra/forms/user/register.twig:19
-#: themes/umbra/layouts/default.twig:88
+#: themes/umbra/layouts/default.twig:93
 msgid "Register"
 msgstr "Registrieren"
 
 #: themes/umbra/forms/user/register.twig:11
-msgid "(again)"
-msgstr "(wiederholen)"
+msgid "Confirm password"
+msgstr "Passwort bestätigen"
 
 #: themes/umbra/forms/user/reset_password.twig:5
 msgid "Reset password"
@@ -255,7 +255,7 @@ msgstr "Umbra"
 msgid "A dark tumbleblog theme for Chyrp Lite."
 msgstr "Ein dunkler Tumbleblog thema für Chyrp Lite."
 
-#: themes/umbra/layouts/default.twig:7 themes/umbra/layouts/default.twig:109
+#: themes/umbra/layouts/default.twig:7 themes/umbra/layouts/default.twig:114
 #, php-format
 msgid "Page %d"
 msgstr "Seite %d"
@@ -264,39 +264,43 @@ msgstr "Seite %d"
 msgid "Links"
 msgstr "Links"
 
-#: themes/umbra/layouts/default.twig:60
+#: themes/umbra/layouts/default.twig:56
+msgid "Blog"
+msgstr "Blog"
+
+#: themes/umbra/layouts/default.twig:65
 msgid "Feed"
 msgstr "Feed"
 
-#: themes/umbra/layouts/default.twig:63
+#: themes/umbra/layouts/default.twig:68
 msgid "Archive"
 msgstr "Archiv"
 
-#: themes/umbra/layouts/default.twig:67
+#: themes/umbra/layouts/default.twig:72
 msgid "Admin"
 msgstr "Administration"
 
-#: themes/umbra/layouts/default.twig:71
+#: themes/umbra/layouts/default.twig:76
 msgid "Write"
 msgstr "Schreiben"
 
-#: themes/umbra/layouts/default.twig:83
+#: themes/umbra/layouts/default.twig:88
 msgid "Log out"
 msgstr "Ausloggen"
 
-#: themes/umbra/layouts/default.twig:97
+#: themes/umbra/layouts/default.twig:102
 msgid "Search&hellip;"
 msgstr "Suchen&hellip;"
 
-#: themes/umbra/layouts/default.twig:97
+#: themes/umbra/layouts/default.twig:102
 msgid "Search this blog"
 msgstr "Durchsuchen Sie diesen Blog"
 
-#: themes/umbra/layouts/default.twig:98
+#: themes/umbra/layouts/default.twig:103
 msgid "Search"
 msgstr "Suchen"
 
-#: themes/umbra/layouts/default.twig:119
+#: themes/umbra/layouts/default.twig:124
 #, php-format
 msgid "Called from %s on line %d at %s seconds."
 msgstr "Aufgerufen von %s in Zeile %d in %s Sekunden."
