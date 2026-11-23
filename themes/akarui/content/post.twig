@@ -21,17 +21,17 @@
 {{- "Filed in %s." | translate | format(category_link) -}}
 </span>
 {% endif %}
-{% if (module_enabled("tags") and post.tags_link is not empty) %}
-<span class="tags">
-{{- "Tagged with %s." | translate | format(post.tags_link | join(" ")) -}}
-</span>
-{% endif %}
 {% if module_enabled("likes") %}
 {{ post.like_link }}
 {% endif %}
 </header>
 {% block content %}{% endblock %}
 <footer>
+{% if (module_enabled("tags") and post.tags_link is not empty) %}
+<div class="tags">
+{{ "Tagged with %s." | translate | format(post.tags_link | join(" ")) }}
+</div>
+{% endif %}
 {% if post.editable() or post.deletable() %}
 <div class="doaction admin">
 {{ post.edit_link() }} {{ post.delete_link() }}
