@@ -3,7 +3,7 @@
      * Class: Session
      * Handles visitor sessions.
      */
-    class Session implements SessionHandlerInterface {
+    class Session implements SessionHandlerInterface, SessionIdInterface {
         # Variable: $data
         # Caches session data.
         private $data = null;
@@ -135,6 +135,24 @@
             );
 
             return true;
+        }
+
+        /**
+         * Function: create_sid
+         * Creates a new unique session ID.
+         */
+        public function create_sid(
+        ): string {
+            do {
+                $id = random(40);
+            } while (
+                SQL::current()->count(
+                    tables:"sessions",
+                    conds:array("id" => $id)
+                )
+            );
+
+            return $id;
         }
 
         /**
