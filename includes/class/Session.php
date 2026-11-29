@@ -3,7 +3,11 @@
      * Class: Session
      * Handles visitor sessions.
      */
-    class Session implements SessionHandlerInterface, SessionIdInterface {
+    class Session implements
+        SessionHandlerInterface,
+        SessionIdInterface,
+        SessionUpdateTimestampHandlerInterface
+    {
         # Variable: $data
         # Caches session data.
         private $data = null;
@@ -146,13 +150,36 @@
             do {
                 $id = random(40);
             } while (
-                SQL::current()->count(
-                    tables:"sessions",
-                    conds:array("id" => $id)
-                )
+                $this->validateId($id)
             );
 
             return $id;
+        }
+
+        /**
+         * Function: validateId
+         * Returns whether a session ID is stored in the database.
+         */
+        public function validateId(
+            $id
+        ): bool {
+            $count = SQL::current()->count(
+                tables:"sessions",
+                conds:array("id" => $id)
+            );
+
+            return $count ? true : false ;
+        }
+
+        /**
+         * Function: updateTimestamp
+         * Updates the session data and timestamp stored in the database.
+         */
+        public function updateTimestamp(
+            $id,
+            $data
+        ): bool {
+            return $this->write($id, $data);
         }
 
         /**
