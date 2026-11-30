@@ -3,11 +3,7 @@
      * Class: Session
      * Handles visitor sessions.
      */
-    class Session implements
-        SessionHandlerInterface,
-        SessionIdInterface,
-        SessionUpdateTimestampHandlerInterface
-    {
+    class Session implements SessionHandlerInterface {
         # Variable: $data
         # Caches session data.
         private $data = null;
@@ -158,7 +154,7 @@
 
         /**
          * Function: validateId
-         * Returns whether a session ID is stored in the database.
+         * Returns whether a session ID is in the database.
          */
         public function validateId(
             $id
@@ -169,17 +165,6 @@
             );
 
             return $count ? true : false ;
-        }
-
-        /**
-         * Function: updateTimestamp
-         * Updates the session data and timestamp stored in the database.
-         */
-        public function updateTimestamp(
-            $id,
-            $data
-        ): bool {
-            return $this->write($id, $data);
         }
 
         /**
