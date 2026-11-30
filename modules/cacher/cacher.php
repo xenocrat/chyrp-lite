@@ -113,7 +113,7 @@
                 header_remove("Set-Cookie");
 
                 if ($this->is_public_cacheable())
-                    Session::discard(true);
+                    Session::set_discard(true);
             }
         }
 
