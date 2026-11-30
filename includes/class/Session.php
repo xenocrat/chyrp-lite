@@ -168,19 +168,25 @@
         }
 
         /**
-         * Function: discard
+         * Function: get_discard
          * Will the session data be written to the database or discarded?
+         */
+        public static function get_discard(
+        ): bool {
+            return self::$discard;
+        }
+
+        /**
+         * Function: set_discard
+         * Whether to write the session data to the database or discard it.
          *
          * Parameters:
-         *     $discard - Whether to discard the session data (optional).
+         *     $discard - Discard the session data?
          */
-        public static function discard(
-            $discard = null
+        public static function set_discard(
+            $discard = false
         ): bool {
-            if (isset($discard))
-                self::$discard = (bool) $discard;
-
-            return self::$discard;
+            return self::$discard = (bool) $discard;
         }
 
         /**
