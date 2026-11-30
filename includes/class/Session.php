@@ -3,7 +3,7 @@
      * Class: Session
      * Handles visitor sessions.
      */
-    class Session implements SessionHandlerInterface {
+    class Session implements SessionHandlerInterface, SessionIdInterface {
         # Variable: $data
         # Caches session data.
         private $data = null;
