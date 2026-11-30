@@ -33,7 +33,7 @@
 
         $handler = new Session();
         Session::$instance = $handler;
-        Session::discard(SESSION_DENY_BOT and BOT_UA);
+        Session::set_discard(SESSION_DENY_BOT and BOT_UA);
         session_set_save_handler($handler, true);
 
         $parsed = parse_url(Config::current()->url);
