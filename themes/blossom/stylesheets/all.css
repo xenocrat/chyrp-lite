@@ -133,9 +133,6 @@
     h3.archive {
         font-size: 1.33em;
     }
-    * + h3.article_label {
-        margin-top: 2rem;
-    }
     h4, h5, h6 {
         font-size: 1em;
         font-weight: bold;
