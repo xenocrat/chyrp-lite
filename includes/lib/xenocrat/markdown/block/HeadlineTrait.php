@@ -37,7 +37,7 @@ trait HeadlineTrait
 	protected function identifyAtxHeadline(
 		$line
 	): bool {
-		return (preg_match('/^( {0,3}(\#{1,6}))([ \t]|$)/', $line));
+		return preg_match('/^( {0,3}(\#{1,6}))([ \t]|$)/', $line);
 	}
 
 	/**

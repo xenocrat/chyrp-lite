@@ -50,7 +50,10 @@ trait TocTrait
 		$lines,
 		$current
 	): bool {
-		return preg_match('/^ {0,3}(\[(\[_)?TOC(_\])?\])([ \t]|$)/', $line);
+		return preg_match(
+			'/^ {0,3}(\[(\[_)?TOC(_\])?\])([ \t]|$)/',
+			$line
+		);
 	}
 
 	/**

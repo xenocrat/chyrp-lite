@@ -19,8 +19,8 @@ use RuntimeException;
 abstract class Parser
 {
 	const VERSION_MAJOR = 4;
-	const VERSION_MINOR = 18;
-	const VERSION_PATCH = 3;
+	const VERSION_MINOR = 19;
+	const VERSION_PATCH = 0;
 
 	/**
 	 * @var integer - The maximum nesting level for language elements.
@@ -181,7 +181,7 @@ abstract class Parser
 		$string
 	): string {
 		$id = str_replace(
-			['&', '<', '>', '"', ' '],
+			['&', '<', '>', '"', '\'', ' ', "\0", "\f", "\n", "\r", "\t"],
 			'',
 			strval($string)
 		);
@@ -797,15 +797,20 @@ abstract class Parser
 	}
 
 	/**
-	 * Count the length of a UTF-8 encoded string.
+	 * Count the atomic length of a UTF-8 encoded string.
 	 *
 	 * @param string $text - The string to be counted.
 	 * @return int
 	 * @see https://datatracker.ietf.org/doc/html/rfc3629
+	 * @see https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundaries
 	 */
-	protected function utf8Strlen(
+	protected function utf8StrAtomicLength(
 		$text
 	): int {
+		if (function_exists('grapheme_strlen')) {
+			return grapheme_strlen($text) ?: 0;
+		}
+
 		if (function_exists('mb_strlen')) {
 			return mb_strlen($text, 'UTF-8');
 		}
@@ -876,7 +881,7 @@ abstract class Parser
 
 			foreach ($chunks as $chunk) {
 				if ($chunk === "\t") {
-					$length = $this->utf8Strlen($output);
+					$length = $this->utf8StrAtomicLength($output);
 					$output .= str_repeat(
 						$chr,
 						4 - ($length % 4)

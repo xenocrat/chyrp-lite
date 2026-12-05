@@ -326,7 +326,7 @@ trait FootnoteTrait
 					mb_convert_case($matches[1], MB_CASE_FOLD, 'UTF-8') :
 					strtolower($matches[1]);
 
-				$mw = strlen($matches[0]);
+				$mw = $this->utf8StrAtomicLength($matches[0]);
 				$line = $this->collapseTabs(
 					substr($line, strlen($matches[0])),
 					$pad
@@ -399,6 +399,10 @@ trait FootnoteTrait
 
 	abstract protected function renderText(
 		$block
+	);
+
+	abstract protected function utf8StrAtomicLength(
+		$text
 	);
 
 	abstract public function getContextId(

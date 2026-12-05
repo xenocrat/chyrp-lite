@@ -34,7 +34,11 @@ trait ListTrait
 		$line
 	): bool {
 		return (
-			preg_match('/^ {0,3}(\d{1,9})[\.\)]([ \t]|$)/', $line, $matches)
+			preg_match(
+				'/^ {0,3}(\d{1,9})[\.\)]([ \t]|$)/',
+				$line,
+				$matches
+			)
 			&& (
 				$matches[1] === '1'
 				|| reset($this->context) !== 'consumeParagraph'

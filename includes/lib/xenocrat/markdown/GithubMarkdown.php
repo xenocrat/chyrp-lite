@@ -146,9 +146,16 @@ class GithubMarkdown extends Markdown
 		$markup
 	): string {
 		if ($this->disallowedRawHTML) {
-			$patterns = implode('|', $this->disallowedRawHTMLElements);
+			$patterns = implode(
+				'|',
+				$this->disallowedRawHTMLElements
+			);
 			$markup =
-				preg_replace("/<($patterns)(\s|>|\/>)/i", "&lt;$1$2", $markup)
+				preg_replace(
+					"/<($patterns)(\s|>|\/>)/i",
+					"&lt;$1$2",
+					$markup
+				)
 				?? $markup;
 		}
 
