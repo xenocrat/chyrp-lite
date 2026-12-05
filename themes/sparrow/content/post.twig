@@ -24,38 +24,38 @@
 {% endif %}
 </a>
 {% if module_enabled("categorize") and post.category is defined %}
-&bull;
+<span class="metadata_divider">&bull;</span>
 <a class="category category_{{ post.category.id }}" href="{{ post.category.url() }}" rel="tag">
 {{- post.category.name | oneof("[Untitled]" | translate) -}}
 </a>
 {% endif %}
 {% if module_enabled("likes") %}
-{{ post.like_link ? "&bull; " ~ post.like_link : "" }}
+{{ post.like_link ? '<span class="metadata_divider">&bull;</span> ' ~ post.like_link : "" }}
 {% endif %}
 {% if module_enabled("pingable") and post.pingback_count is defined %}
-&bull;
+<span class="metadata_divider">&bull;</span>
 <a href="{{ post.url() }}#pingbacks" rel="bookmark" title="{{ 'View webmentions' | translate }}">
 {{- "%s webmention" | translate_plural("%s webmentions", post.pingback_count) | format(post.pingback_count) -}}
 </a>
 {% endif %}
 {% if module_enabled("comments") and post.comment_status is defined %}
+<span class="metadata_divider">&bull;</span>
 {% if post.comment_status == "closed" %}
-&bull; {{ "Comments closed" | translate }}
+{{ "Comments closed" | translate }}
 {% else %}
-&bull;
 <a href="{{ post.url() }}#comments" rel="bookmark" title="{{ 'View comments' | translate }}">
 {{- "%s comment" | translate_plural("%s comments", post.comment_count) | format(post.comment_count) -}}
 </a>
 {% endif %}
 {% endif %}
 {% if module_enabled("rights") %}
-&bull;
+<span class="metadata_divider">&bull;</span>
 {% if post.rights_holder is defined and post.rights_holder is not empty %}
 {{ copyright_notice(post.rights_holder) }}
 {% else %}
 {{ copyright_notice(post.author.name, post.created_at, post.updated_at) }}
 {% endif %}
-&bull;
+<span class="metadata_divider">&bull;</span>
 {{ post.licence_link }}
 {% endif %}
 </div>
