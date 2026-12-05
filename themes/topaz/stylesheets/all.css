@@ -128,9 +128,6 @@
         padding-bottom: 0.5em;
         border-bottom: 1px solid var(--topaz-border-grey);
     }
-    * + h3.article_label {
-        margin-top: 2rem;
-    }
     h4, h5, h6 {
         font-size: 1em;
         font-weight: bold;
