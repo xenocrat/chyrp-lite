@@ -284,6 +284,20 @@
         gap: 2rem;
         margin: 2rem 0rem 0rem 0rem;
     }
+    ul.tags {
+        display: flex;
+        flex-flow: row wrap;
+        column-gap: 0.5em;
+        align-items: baseline;
+        justify-content: flex-start;
+        margin: 0rem;
+        padding: 0rem;
+        list-style: none;
+    }
+    ul.tags > li {
+        margin: 0rem;
+        padding: 0rem;
+    }
     ol.comments {
         list-style: none;
         padding: 0em;
@@ -541,9 +555,22 @@
         border-radius: 0.25rem;
         background-color: var(--umbra-deep-grey);
     }
+    div.metadata > ul {
+        display: inline;
+        margin: 0rem;
+        padding: 0rem;
+        list-style: none;
+    }
+    div.metadata > ul > li {
+        margin: 0rem;
+        padding: 0rem;
+        display: inline list-item;
+    }
+    div.metadata > ul > li + li::marker {
+        content: "\2022";
+    }
     div.tags {
         margin: 1rem 0rem 0rem 0rem;
-        font-size: 0.75em;
     }
     div.tag_cloud {
         display: flex;
@@ -691,6 +718,11 @@
     div.footnotes {
         font-size: 0.75em;
     }
+    a.tag {
+        display: inline-block;
+        padding: 0.25em 0.5em;
+        background-color: var(--umbra-deep-grey);
+    }
     a.tag-size-0 {
         font-size: 100%;
     }
@@ -708,16 +740,6 @@
     }
     a.tag-size-5 {
         font-size: 250%;
-    }
-    div.metadata a.category {
-        display: inline-block;
-        position: absolute;
-        top: -2rem;
-        inset-inline-end: 2rem;
-        padding: 0.25em 0.75em;
-        margin: 0em;
-        border: 1px solid var(--umbra-medium-grey);
-        border-top: none;
     }
     div.doaction a, button {
         display: inline-block;

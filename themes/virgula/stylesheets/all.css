@@ -253,11 +253,14 @@
         list-style-type: virgula;
     }
     ul.tags {
-        list-style: none;
         display: inline;
+        margin: 0rem;
+        padding: 0rem;
+        list-style: none;
     }
     ul.tags > li {
         margin: 0rem;
+        padding: 0rem;
         display: inline list-item;
     }
     ul.tags > li + li {
@@ -472,6 +475,9 @@
         font-size: 1em;
         margin: 0rem;
         padding: 0rem;
+    }
+    div.tags {
+        margin: 1rem 0rem;
     }
     div.doaction {
         margin: 2rem 0rem;

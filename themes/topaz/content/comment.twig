@@ -12,11 +12,8 @@
 {% endif %}
 </section>
 {% if comment.editable() or comment.deletable() %}
-<div class="doaction">
+<div class="doaction admin">
 {{ comment.edit_link() }} {{ comment.delete_link() }}
 </div>
 {% endif %}
-<div class="metadata">
-{{- comment.created_at | time -}}
-</div>
 </li>

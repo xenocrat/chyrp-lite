@@ -322,6 +322,20 @@
     ul.archive > li {
         margin: 0em;
     }
+    ul.tags {
+        display: flex;
+        flex-flow: row wrap;
+        column-gap: 0.5em;
+        align-items: baseline;
+        justify-content: flex-start;
+        margin: 0rem;
+        padding: 0rem;
+        list-style: none;
+    }
+    ul.tags > li {
+        margin: 0rem;
+        padding: 0rem;
+    }
     ol.pingbacks {
         list-style: none;
         padding: 2rem;
@@ -337,7 +351,7 @@
         display: block;
         width: 100%;
         margin: 0em;
-        padding: 2rem 2rem 0rem 2rem;
+        padding: 2rem;
         border-bottom: 1px solid var(--blossom-border-grey);
     }
     ol.comments > li:last-child {
@@ -625,6 +639,20 @@
         border-bottom-left-radius: 0.5rem;
         border-bottom-right-radius: 0.5rem;
     }
+    div.metadata > ul {
+        display: inline;
+        margin: 0rem;
+        padding: 0rem;
+        list-style: none;
+    }
+    div.metadata > ul > li {
+        margin: 0rem;
+        padding: 0rem;
+        display: inline list-item;
+    }
+    div.metadata > ul > li + li::marker {
+        content: "\2022";
+    }
     article.post.pinned div.metadata {
         background-color: var(--blossom-light-yellow);
     }
@@ -634,12 +662,6 @@
     }
     div.tags {
         margin: 1rem 0rem 0rem 0rem;
-        font-size: 0.75rem;
-        display: flex;
-        flex-flow: row wrap;
-        column-gap: 0.5em;
-        align-items: baseline;
-        justify-content: flex-start;
     }
     div.tag_cloud {
         display: flex;
@@ -808,7 +830,6 @@
     a.tag {
         display: inline-block;
         padding: 0.25em 0.5em;
-        margin: 0.125em 0em;
         border-radius: 0.25em;
         color: var(--blossom-pure-white);
         text-decoration: none;

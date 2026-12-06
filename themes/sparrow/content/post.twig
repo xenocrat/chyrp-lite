@@ -3,7 +3,12 @@
 <footer>
 {% if (module_enabled("tags") and post.tags_link is not empty) %}
 <div role="note" class="tags">
-<a href="{{ url('tags') }}">{{ "Tags" | translate }}:</a> {{ post.tags_link | join(" ") }}
+<h3><a href="{{ url('tags') }}">{{ "Tagged with:" | translate }}</a></h3>
+<ul class="tags">
+<li>
+{{ post.tags_link | join("\n</li>\n<li>\n") }}
+</li>
+</ul>
 </div>
 {% endif %}
 {% if post.editable() or post.deletable() %}
@@ -12,6 +17,8 @@
 </div>
 {% endif %}
 <div role="note" class="metadata">
+<ul>
+<li>
 <a href="{{ post.url() }}" rel="bookmark" title="{{ 'Permanent link to &#8220;%s&#8221;' | translate | format(post.title() | oneof(post.slug) | striptags | normalize | fix(true)) }}">
 {% if post.status == "draft" %}
 {{- "Draft" | translate -}}
@@ -23,23 +30,28 @@
 {{- post.created_at | time -}}
 {% endif %}
 </a>
+</li>
 {% if module_enabled("categorize") and post.category is defined %}
-<span class="metadata_divider">&bull;</span>
+<li>
 <a class="category category_{{ post.category.id }}" href="{{ post.category.url() }}" rel="tag">
 {{- post.category.name | oneof("[Untitled]" | translate) -}}
 </a>
+</li>
 {% endif %}
 {% if module_enabled("likes") %}
-{{ post.like_link ? '<span class="metadata_divider">&bull;</span> ' ~ post.like_link : "" }}
+<li>
+{{ post.like_link ? post.like_link : "" }}
+</li>
 {% endif %}
 {% if module_enabled("pingable") and post.pingback_count is defined %}
-<span class="metadata_divider">&bull;</span>
+<li>
 <a href="{{ post.url() }}#pingbacks" rel="bookmark" title="{{ 'View webmentions' | translate }}">
 {{- "%s webmention" | translate_plural("%s webmentions", post.pingback_count) | format(post.pingback_count) -}}
 </a>
+</li>
 {% endif %}
 {% if module_enabled("comments") and post.comment_status is defined %}
-<span class="metadata_divider">&bull;</span>
+<li>
 {% if post.comment_status == "closed" %}
 {{ "Comments closed" | translate }}
 {% else %}
@@ -47,17 +59,21 @@
 {{- "%s comment" | translate_plural("%s comments", post.comment_count) | format(post.comment_count) -}}
 </a>
 {% endif %}
+</li>
 {% endif %}
 {% if module_enabled("rights") %}
-<span class="metadata_divider">&bull;</span>
+<li>
 {% if post.rights_holder is defined and post.rights_holder is not empty %}
 {{ copyright_notice(post.rights_holder) }}
 {% else %}
 {{ copyright_notice(post.author.name, post.created_at, post.updated_at) }}
 {% endif %}
-<span class="metadata_divider">&bull;</span>
+</li>
+<li>
 {{ post.licence_link }}
+</li>
 {% endif %}
+</ul>
 </div>
 </footer>
 </article>
