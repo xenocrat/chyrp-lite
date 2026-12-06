@@ -569,6 +569,10 @@
         color: var(--akarui-black);
         background-color: var(--akarui-medium);
     }
+    svg.icon {
+        fill: currentColor;
+        vertical-align: middle;
+    }
     img {
         border-style: none;
         margin: 0em;

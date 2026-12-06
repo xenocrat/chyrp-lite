@@ -1,6 +1,11 @@
 <li id="comment_{{ comment.id }}">
 <section class="comment" dir="auto">
-<h4>{{ comment.author_link }}</h4>
+<h4>
+<a href="{{ comment.url() }}" rel="bookmark" title="{{ 'Permanent link to this comment' | translate }}">
+{{- icon_svg("link.svg", null, "icon permalink") -}}
+</a>
+{{ comment.author_link }}
+</h4>
 {% if comment.status == "denied" %}
 <em>{{ "This comment is awaiting moderation." | translate }}</em>
 {% else %}
