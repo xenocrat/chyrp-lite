@@ -3854,8 +3854,17 @@
         $alt_text = "",
         $class = null
     ): string {
-        $url = Config::current()->chyrp_url.
-               "/admin/images/icons/".$filename;
+        $base = (ADMIN) ?
+            Config::current()->chyrp_url."admin" :
+            THEME_URL ;
+
+        $filename = str_replace(
+            array(DIR, "/"),
+            "",
+            $filename
+        );
+
+        $url = $base."/images/icons/".$filename;
 
         $img = '<img src="'.fix($url, true).
                '" alt="'.fix($alt_text, true);
@@ -3882,9 +3891,18 @@
         $label = null,
         $class = null
     ): string {
-        $filename = str_replace(array(DIR, "/"), "", $filename);
-        $id = serialize(array($filename, $label, $class));
-        $path = MAIN_DIR.DIR."admin".DIR."images".DIR."icons";
+        $base = (ADMIN) ?
+            MAIN_DIR.DIR."admin" :
+            THEME_DIR ;
+
+        $filename = str_replace(
+            array(DIR, "/"),
+            "",
+            $filename
+        );
+
+        $id = serialize(array($base, $filename, $label, $class));
+        $path = $base.DIR."images".DIR."icons";
         $attrs = "";
 
         static $cache = array();
