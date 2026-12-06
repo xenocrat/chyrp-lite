@@ -6,7 +6,7 @@
 <ul>
 {% for tag in tag_cloud %}
 <li>
-<a href="{{ tag.url }}" title="{{ tag.title }}">{{ tag.name }}</a>
+<a class="tag" href="{{ tag.url }}" title="{{ tag.title }}">{{ tag.name }}</a>
 </li>
 {% endfor %}
 </ul>
