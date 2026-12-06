@@ -252,6 +252,17 @@
     ul.navigation > li + li {
         list-style-type: virgula;
     }
+    ul.tags {
+        list-style: none;
+        display: inline;
+    }
+    ul.tags > li {
+        margin: 0rem;
+        display: inline list-item;
+    }
+    ul.tags > li + li {
+        list-style-type: virgula;
+    }
     li {
         margin: 0.5rem 2rem;
     }
@@ -451,7 +462,7 @@
         clear: both;
     }
     header {
-        font-size: 0.7rem;
+        font-size: 1rem;
         margin: 0rem;
         padding: 0.3rem 0rem;
         border-top: 4px solid var(--virgula-pure-black);
@@ -554,9 +565,6 @@
     svg.icon {
         fill: currentColor;
         vertical-align: middle;
-    }
-    header svg.icon {
-        vertical-align: text-bottom;
     }
     img {
         border-style: none;

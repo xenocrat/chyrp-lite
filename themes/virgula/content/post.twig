@@ -30,9 +30,12 @@
 {% block content %}{% endblock %}
 <footer>
 {% if (module_enabled("tags") and post.tags_link is not empty) %}
-<div class="tags">
-{{ "Tagged with %s." | translate | format(post.tags_link | join(" ")) }}
-</div>
+<h3>{{ "Tags" | translate }}</h3>
+<ul class="tags">
+<li>
+{{ post.tags_link | join("\n</li>\n<li>\n") }}
+</li>
+</ul>
 {% endif %}
 {% if post.editable() or post.deletable() %}
 <div class="doaction admin">
