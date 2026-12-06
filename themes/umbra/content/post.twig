@@ -5,9 +5,11 @@
 <div role="note" class="tags">
 <h3><a href="{{ url('tags') }}">{{ "Tagged with:" | translate }}</a></h3>
 <ul class="tags">
+{% for tags_link in post.tags_link %}
 <li>
-{{ post.tags_link | join("\n</li>\n<li>\n") }}
+{{ tags_link }}
 </li>
+{% endfor %}
 </ul>
 </div>
 {% endif %}
