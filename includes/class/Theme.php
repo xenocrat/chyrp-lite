@@ -287,7 +287,7 @@
 
             if (ADMIN) {
                 $stylesheets[] = $config->chyrp_url.
-                                 "/admin/stylesheets/all.css";
+                                 "/admin/stylesheets/admin.css";
 
                 # Ask extensions to provide additional admin stylesheets.
                 $trigger->filter($stylesheets, "admin_stylesheets");
