@@ -1,7 +1,9 @@
 <article class="post {{ post.feather }}{{ post.pinned ? ' pinned' : '' }}" id="post_{{ post.id }}">
 <header>
 <span class="permalink">
-<a href="{{ post.url() }}" rel="bookmark" title="{{ 'Permanent link to &#8220;%s&#8221;' | translate | format(post.title | striptags | normalize | fix(true)) }}">&dagger;</a>
+<a href="{{ post.url() }}" rel="bookmark" title="{{ 'Permanent link to &#8220;%s&#8221;' | translate | format(post.title | striptags | normalize | fix(true)) }}">
+{{- icon_svg("link.svg", null, "icon permalink") -}}
+</a>
 </span>
 <span class="time">
 {% if post.status == "draft" %}

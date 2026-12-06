@@ -492,9 +492,8 @@
         inset-inline-end: 0px;
         bottom: 0px;
         padding: 0rem;
-        color: transparent;
-        background: var(--virgula-pure-white) url(../images/search.svg) center no-repeat;
-        background-size: 1rem;
+        color: var(--virgula-inky-black);
+        background-color: var(--virgula-pure-white);
         border: none;
         border-bottom: 2px solid var(--virgula-border-grey);
     }
@@ -551,6 +550,13 @@
     div.doaction a:active,
     button:active {
         background-color: var(--virgula-pure-black);
+    }
+    svg.icon {
+        fill: currentColor;
+        vertical-align: middle;
+    }
+    header svg.icon {
+        vertical-align: text-bottom;
     }
     img {
         border-style: none;

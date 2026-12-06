@@ -4,7 +4,9 @@
 <article id="page_{{ page.id }}" class="page">
 <header>
 <span class="permalink">
-<a href="{{ page.url() }}" rel="bookmark" title="{{ 'Permanent link to &#8220;%s&#8221;' | translate | format(page.title | striptags | normalize | fix(true)) }}">&dagger;</a>
+<a href="{{ page.url() }}" rel="bookmark" title="{{ 'Permanent link to &#8220;%s&#8221;' | translate | format(page.title | striptags | normalize | fix(true)) }}">
+{{- icon_svg("link.svg", null, "icon permalink") -}}
+</a>
 </span>
 <span class="time">
 {% if page.updated %}

@@ -86,7 +86,9 @@
 {% endfor %}
 <form class="search_box" action="{{ url('search') }}" method="post" accept-charset="UTF-8" role="search">
 <input type="text" id="search_field" name="query" value="" placeholder="{{ 'Search this blog' | translate }}" aria-label="{{ 'Search this blog' | translate }}">
-<button type="submit" id="search_submit">{{ "Find" | translate }}</button>
+<button type="submit" id="search_submit">
+{{- icon_svg("search.svg", ("Find" | translate), "icon search") -}}
+</button>
 </form>
 <!-- Content -->
 <main>
