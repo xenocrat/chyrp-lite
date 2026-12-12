@@ -135,13 +135,14 @@
 
             $main = MainController::current();
             $sql = SQL::current();
-            $feathers = Post::feathers();
-            $statuses = Post::statuses();
 
             $results = $sql->select(
                 tables:"posts",
                 fields:array("created_at"),
-                conds:array($feathers, $statuses),
+                conds:array(
+                    Post::feathers(),
+                    Post::statuses()
+                ),
                 order:"created_at DESC"
             )->fetchAll();
 
