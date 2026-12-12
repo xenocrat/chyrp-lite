@@ -519,25 +519,32 @@
             $post
         ): bool {
             $visitor = Visitor::current();
-            
-            if (!$visitor->group->can("add_comment"))
+
+            if ($post->no_results)
                 return false;
 
-            # Assume allowed comments by default.
-            return (
-                empty($post->comment_status) or
-                !(
-                    $post->comment_status == self::OPTION_CLOSED or
+            if (
+                $visitor->group->can("add_comment_private") and
+                $post->comment_status == self::OPTION_PRIVATE
+            ) {
+                return true;
+            }
+
+            if ($visitor->group->can("add_comment")) {
+                return (
                     (
-                        $post->comment_status == self::OPTION_REG_ONLY and
-                        !logged_in()
+                        # Assume allowed comments by default.
+                        empty($post->comment_status) or
+                        $post->comment_status == self::OPTION_OPEN
                     ) or
                     (
-                        $post->comment_status == self::OPTION_PRIVATE and
-                        !$visitor->group->can("add_comment_private")
+                        $post->comment_status == self::OPTION_REG_ONLY and
+                        logged_in()
                     )
-                )
-            );
+                );
+            }
+
+            return false;
         }
 
         /**
