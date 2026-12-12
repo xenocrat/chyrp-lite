@@ -127,8 +127,16 @@
             });
 
             $main->display(
-                array("pages".DIR."most_comments", "pages".DIR."index"),
-                array("posts" => new Paginator($posts, $main->post_limit)),
+                array(
+                    "pages".DIR."most_comments",
+                    "pages".DIR."index"
+                ),
+                array(
+                    "posts" => new Paginator(
+                        $posts,
+                        $main->post_limit
+                    )
+                ),
                 __("Most commented on posts", "comments")
             );
         }
@@ -170,7 +178,8 @@
                 );
 
             $post = new Post(
-                $_POST['post_id'], array("drafts" => true)
+                $_POST['post_id'],
+                array("drafts" => true)
             );
 
             if ($post->no_results)
@@ -609,6 +618,8 @@
 
         public function admin_bulk_comments(
         ): never {
+            fallback($_SESSION['admin_redirect_to'], "manage_comments");
+
             if (!isset($_POST['hash']) or !Session::check_token($_POST['hash']))
                 show_403(
                     __("Access Denied"),
@@ -618,7 +629,7 @@
             if (!isset($_POST['comment']))
                 Flash::warning(
                     __("No comments selected."),
-                    "manage_comments"
+                    $_SESSION['admin_redirect_to']
                 );
 
             $visitor = Visitor::current();
@@ -772,7 +783,7 @@
             if (!empty($false_negatives))
                 $trigger->call("comments_false_negatives", $false_negatives);
 
-            redirect(fallback($_SESSION['admin_redirect_to'], "manage_comments"));
+            redirect($_SESSION['admin_redirect_to']);
         }
 
         public function admin_comment_settings(
@@ -887,12 +898,18 @@
 
             $navs["manage_comments"] = array(
                 "title" => _f("Comments (%d)", $comment_count, "comments"),
-                "selected" => array("edit_comment", "delete_comment")
+                "selected" => array(
+                    "edit_comment",
+                    "delete_comment"
+                )
             );
 
             $navs["manage_spam"] = array(
                 "title" => _f("Spam (%d)", $spam_count, "comments"),
-                "selected" => array("edit_comment", "delete_comment")
+                "selected" => array(
+                    "edit_comment",
+                    "delete_comment"
+                )
             );
 
             return $navs;
@@ -942,7 +959,8 @@
                 );
 
             $post = new Post(
-                $_POST['post_id'], array("drafts" => true)
+                $_POST['post_id'],
+                array("drafts" => true)
             );
 
             if ($post->no_results)
@@ -979,7 +997,10 @@
 
             json_response(
                 $text,
-                array("comment_ids" => $ids, "last_comment" => $last)
+                array(
+                    "comment_ids" => $ids,
+                    "last_comment" => $last
+                )
             );
         }
 
