@@ -334,7 +334,10 @@
 
             $post = new Post(
                 $_GET['id'],
-                array("drafts" => true, "filter" => false)
+                array(
+                    "drafts" => true,
+                    "filter" => false
+                )
             );
 
             if ($post->no_results)
@@ -481,7 +484,10 @@
             if (!isset($_POST['destroy']) or $_POST['destroy'] != "indubitably")
                 redirect($_SESSION['admin_redirect_to']);
 
-            $post = new Post($_POST['id'], array("drafts" => true));
+            $post = new Post(
+                $_POST['id'],
+                array("drafts" => true)
+            );
 
             if ($post->no_results)
                 show_404(
@@ -2657,7 +2663,9 @@
                             "drafts" => true,
                             "where" => array("id" => $ids),
                             "order" => "id ASC"),
-                        array("filter" => false)
+                        array(
+                            "filter" => false
+                        )
                     );
                 } else {
                     $posts = array();
