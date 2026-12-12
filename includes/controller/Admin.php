@@ -2660,9 +2660,10 @@
                 if (!empty($ids)) {
                     $posts = Post::find(
                         array(
-                            "drafts" => true,
+                            "skip_where" => true,
                             "where" => array("id" => $ids),
-                            "order" => "id ASC"),
+                            "order" => "id ASC"
+                        ),
                         array(
                             "filter" => false
                         )
