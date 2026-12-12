@@ -11,7 +11,7 @@
 <label for="body">
 {{ "Body" | translate("comments") }}
 </label>
-<span id="body_toolbar" class="options_toolbar text_block_toolbar">
+<span id="body_toolbar" class="options_toolbar text_block_toolbar" role="toolbar" focusgroup="toolbar">
 {% if site.enable_markdown %}
 <a href="{{ url('help/id/markdown') }}" target="_blank" class="help emblem markdown">
 {{- icon_svg("markdown.svg", "Markdown" | translate) -}}
