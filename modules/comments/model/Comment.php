@@ -546,26 +546,28 @@
          */
         public static function redactions(
         ): string {
-            $user_id = (int) Visitor::current()->id;
-            $id_list = "(0)";
+            $redactions = "(".
+                          "status != '".self::STATUS_SPAM."'".
+                          " AND ".
+                          "status != '".self::STATUS_DENIED."'".
+                          ")";
 
-            if (!logged_in() and !empty($_SESSION['comments']))
-                $id_list = QueryBuilder::build_list(
+            if (
+                logged_in()
+            ) {
+                $user_id = (int) Visitor::current()->id;
+                $redactions.= " OR user_id = ".$user_id;
+            } elseif (
+                !empty($_SESSION['comments'])
+            ) {
+                $ids = QueryBuilder::build_list(
                     SQL::current(),
                     $_SESSION['comments']
                 );
+                $redactions.= " OR id IN ".$ids;
+            }
 
-            return "(".
-                   "status != '".self::STATUS_SPAM."'".
-                   " AND ".
-                   "status != '".self::STATUS_DENIED."'".
-                   ")".
-                   " OR ".
-                   "(".
-                   "(user_id != 0 AND user_id = ".$user_id.")".
-                   " OR ".
-                   "(id IN ".$id_list.")".
-                   ")";
+            return $redactions;
         }
 
         /**
