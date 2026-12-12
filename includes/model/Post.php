@@ -1097,11 +1097,11 @@
                 )
                 :
                 array(
-                    "id"      => 0,
-                    "name"    => __("[Guest]"),
-                    "website" => "",
-                    "email"   => "",
-                    "joined"  => $this->created_at
+                    "id"        => 0,
+                    "name"      => __("[Guest]"),
+                    "website"   => "",
+                    "email"     => "",
+                    "joined"    => $this->created_at
                 )
                 ;
 
