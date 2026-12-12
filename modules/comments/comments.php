@@ -1000,6 +1000,12 @@
                     __("Comment not found.", "comments")
                 );
 
+            if ($comment->post->no_results)
+                show_404(
+                    __("Not Found"),
+                    __("Comment not found.", "comments")
+                );
+
             $main = MainController::current();
             $main->display(
                 "content".DIR."comment",
