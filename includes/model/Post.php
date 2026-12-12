@@ -58,22 +58,15 @@
             if (!is_array($options["where"]))
                 $options["where"] = array($options["where"]);
 
-            $has_status = false;
             $skip_where = (
                 isset($options["skip_where"]) and $options["skip_where"]
             );
-
-            foreach ($options["where"] as $key => $val) {
-                if ($key == "status") {
-                    $has_status = true;
-                }
-            }
 
             # Construct SQL query "chunks" for enabled feathers and user privileges.
             if (!$skip_where) {
                 $options["where"][] = self::feathers();
 
-                if (!$has_status) {
+                if (!isset($options["where"]["status"])) {
                     $visitor = Visitor::current();
 
                     $private = (
@@ -162,22 +155,15 @@
             if (!is_array($options["where"]))
                 $options["where"] = array($options["where"]);
 
-            $has_status = false;
             $skip_where = (
                 isset($options["skip_where"]) and $options["skip_where"]
             );
-
-            foreach ($options["where"] as $key => $val) {
-                if ($key === "status") {
-                    $has_status = true;
-                }
-            }
 
             # Construct SQL query "chunks" for enabled feathers and user privileges.
             if (!$skip_where) {
                 $options["where"][] = self::feathers();
 
-                if (!$has_status) {
+                if (!isset($options["where"]["status"])) {
                     $visitor = Visitor::current();
 
                     $private = (
