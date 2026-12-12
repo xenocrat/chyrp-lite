@@ -54,7 +54,7 @@
             if ($this->no_results)
                 return;
 
-            $this->filtered = !isset($options["filter"]) or $options["filter"];
+            $this->filtered = (!isset($options["filter"]) or $options["filter"]);
 
             Trigger::current()->filter($this, "comment");
 
