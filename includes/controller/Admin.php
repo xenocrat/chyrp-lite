@@ -2646,7 +2646,7 @@
                 $results = Post::find(
                     array(
                         "placeholders" => true,
-                        "drafts" => true,
+                        "skip_where" => true,
                         "where" => $where,
                         "params" => $params
                     )
