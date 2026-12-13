@@ -20,9 +20,6 @@
             $options = array()
         ) {
             parent::grab($this, $view_id, $options);
-
-            if ($this->no_results)
-                return;
         }
 
         /**
