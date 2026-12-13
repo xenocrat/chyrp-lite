@@ -69,7 +69,7 @@
                 if (!isset($options["where"]["status"])) {
                     $visitor = Visitor::current();
 
-                    $private = (
+                    $redactions = (
                         isset($options["drafts"]) and
                         $options["drafts"] and
                         $visitor->group->can("view_draft")
@@ -82,14 +82,14 @@
                         $options["drafts"] and
                         $visitor->group->can("view_own_draft")
                     ) {
-                        $private.= " OR (status = '".
+                        $redactions.= " OR (status = '".
                                    self::STATUS_DRAFT.
                                    "' AND user_id = :visitor_id)";
 
                         $options["params"][":visitor_id"] = $visitor->id;
                     }
 
-                    $options["where"][] = $private;
+                    $options["where"][] = $redactions;
                 }
             }
 
@@ -166,7 +166,7 @@
                 if (!isset($options["where"]["status"])) {
                     $visitor = Visitor::current();
 
-                    $private = (
+                    $redactions = (
                         isset($options["drafts"]) and
                         $options["drafts"] and
                         $visitor->group->can("view_draft")
@@ -179,14 +179,14 @@
                         $options["drafts"] and
                         $visitor->group->can("view_own_draft")
                     ) {
-                        $private.= " OR (status = '".
+                        $redactions.= " OR (status = '".
                                    self::STATUS_DRAFT.
                                    "' AND user_id = :visitor_id)";
 
                         $options["params"][":visitor_id"] = $visitor->id;
                     }
 
-                    $options["where"][] = $private;
+                    $options["where"][] = $redactions;
                 }
             }
 
