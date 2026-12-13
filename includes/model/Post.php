@@ -60,12 +60,10 @@
             if (!is_array($options["where"]))
                 $options["where"] = array($options["where"]);
 
-            $skip_where = (
-                isset($options["skip_where"]) and $options["skip_where"]
-            );
+            fallback($options["redact"], true);
 
             # Construct SQL query "chunks" for enabled feathers and user privileges.
-            if (!$skip_where) {
+            if ($options["redact"]) {
                 $options["where"][] = self::feathers();
 
                 if (!isset($options["where"]["status"])) {
@@ -157,12 +155,10 @@
             if (!is_array($options["where"]))
                 $options["where"] = array($options["where"]);
 
-            $skip_where = (
-                isset($options["skip_where"]) and $options["skip_where"]
-            );
+            fallback($options["redact"], true);
 
             # Construct SQL query "chunks" for enabled feathers and user privileges.
-            if (!$skip_where) {
+            if ($options["redact"]) {
                 $options["where"][] = self::feathers();
 
                 if (!isset($options["where"]["status"])) {
@@ -304,7 +300,7 @@
                     )
                 );
 
-            $post = new self($id, array("skip_where" => true));
+            $post = new self($id, array("redact" => false));
 
             # Notify URLs discovered in the structured feed content.
             if (
@@ -470,7 +466,7 @@
             parent::destroy(
                 self::class,
                 $id,
-                array("skip_where" => true)
+                array("redact" => false)
             );
 
             SQL::current()->delete(
@@ -757,7 +753,7 @@
             # if the current instantiation is not filtered, make one that is.
             $post = ($this->filtered) ?
                 $this :
-                new self($this->id, array("skip_where" => true)) ;
+                new self($this->id, array("redact" => false)) ;
 
             $excerpt = $post->excerpt();
             Trigger::current()->filter($excerpt, "title_from_excerpt");
@@ -782,7 +778,7 @@
             # if the current instantiation is not filtered, make one that is.
             $post = ($this->filtered) ?
                 $this :
-                new self($this->id, array("skip_where" => true)) ;
+                new self($this->id, array("redact" => false)) ;
 
             $title = Feathers::$instances[$this->feather]->title($post);
             return Trigger::current()->filter($title, "title", $post);
@@ -801,7 +797,7 @@
             # if the current instantiation is not filtered, make one that is.
             $post = ($this->filtered) ?
                 $this :
-                new self($this->id, array("skip_where" => true)) ;
+                new self($this->id, array("redact" => false)) ;
 
             $excerpt = Feathers::$instances[$this->feather]->excerpt($post);
             return Trigger::current()->filter($excerpt, "excerpt", $post);
@@ -820,7 +816,7 @@
             # if the current instantiation is not filtered, make one that is.
             $post = ($this->filtered) ?
                 $this :
-                new self($this->id, array("skip_where" => true)) ;
+                new self($this->id, array("redact" => false)) ;
 
             $feed_content = Feathers::$instances[$this->feather]->feed_content($post);
             return Trigger::current()->filter($feed_content, "feed_content", $post);
@@ -1140,7 +1136,7 @@
                 $post = new self(
                     $id,
                     array(
-                        "skip_where" => true,
+                        "redact" => false,
                         "filter" => false
                     )
                 );
