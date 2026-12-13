@@ -28,10 +28,10 @@ msgid "This comment is awaiting moderation."
 msgstr "Ce commentaire est en attente de modération."
 
 #: themes/sparrow/content/post.twig:6
-msgid "Tags"
-msgstr "Étiquettes"
+msgid "Tagged with:"
+msgstr "Marqué avec:"
 
-#: themes/sparrow/content/post.twig:15 themes/sparrow/feathers/audio.twig:6
+#: themes/sparrow/content/post.twig:24 themes/sparrow/feathers/audio.twig:6
 #: themes/sparrow/feathers/photo.twig:6 themes/sparrow/feathers/quote.twig:6
 #: themes/sparrow/feathers/text.twig:6 themes/sparrow/feathers/uploader.twig:6
 #: themes/sparrow/feathers/video.twig:6 themes/sparrow/pages/archive.twig:36
@@ -40,42 +40,42 @@ msgstr "Étiquettes"
 msgid "Permanent link to &#8220;%s&#8221;"
 msgstr "Lien permanent vers &#8220;%s&#8221;"
 
-#: themes/sparrow/content/post.twig:17 themes/sparrow/layouts/default.twig:80
+#: themes/sparrow/content/post.twig:26 themes/sparrow/layouts/default.twig:80
 msgid "Draft"
 msgstr "Brouillon"
 
-#: themes/sparrow/content/post.twig:19
+#: themes/sparrow/content/post.twig:28
 msgid "Scheduled"
 msgstr "Programmé"
 
-#: themes/sparrow/content/post.twig:21
+#: themes/sparrow/content/post.twig:30
 msgid "Pinned"
 msgstr "Épinglé"
 
-#: themes/sparrow/content/post.twig:29 themes/sparrow/pages/view.twig:20
+#: themes/sparrow/content/post.twig:39 themes/sparrow/pages/view.twig:20
 msgid "[Untitled]"
 msgstr "[Sans titre]"
 
-#: themes/sparrow/content/post.twig:37
+#: themes/sparrow/content/post.twig:50
 msgid "View webmentions"
 msgstr "Voir les webmentions"
 
-#: themes/sparrow/content/post.twig:38
+#: themes/sparrow/content/post.twig:51
 #, php-format
 msgid "%s webmention"
 msgid_plural "%s webmentions"
 msgstr[0] "%s webmention"
 msgstr[1] "%s webmentions"
 
-#: themes/sparrow/content/post.twig:43
+#: themes/sparrow/content/post.twig:58
 msgid "Comments closed"
 msgstr "Commentaires fermés"
 
-#: themes/sparrow/content/post.twig:46
+#: themes/sparrow/content/post.twig:60
 msgid "View comments"
 msgstr "Voir les commentaires"
 
-#: themes/sparrow/content/post.twig:47
+#: themes/sparrow/content/post.twig:61
 #, php-format
 msgid "%s comment"
 msgid_plural "%s comments"

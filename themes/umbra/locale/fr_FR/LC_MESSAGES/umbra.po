@@ -28,10 +28,10 @@ msgid "This comment is awaiting moderation."
 msgstr "Ce commentaire est en attente de modération."
 
 #: themes/umbra/content/post.twig:6
-msgid "Tags"
-msgstr "Étiquettes"
+msgid "Tagged with:"
+msgstr "Marqué avec:"
 
-#: themes/umbra/content/post.twig:15 themes/umbra/feathers/audio.twig:6
+#: themes/umbra/content/post.twig:24 themes/umbra/feathers/audio.twig:6
 #: themes/umbra/feathers/photo.twig:6 themes/umbra/feathers/quote.twig:6
 #: themes/umbra/feathers/text.twig:6 themes/umbra/feathers/uploader.twig:6
 #: themes/umbra/feathers/video.twig:6 themes/umbra/pages/archive.twig:29
@@ -40,19 +40,19 @@ msgstr "Étiquettes"
 msgid "Permanent link to &#8220;%s&#8221;"
 msgstr "Lien permanent vers &#8220;%s&#8221;"
 
-#: themes/umbra/content/post.twig:17 themes/umbra/layouts/default.twig:80
+#: themes/umbra/content/post.twig:26 themes/umbra/layouts/default.twig:80
 msgid "Draft"
 msgstr "Brouillon"
 
-#: themes/umbra/content/post.twig:19
+#: themes/umbra/content/post.twig:28
 msgid "Scheduled"
 msgstr "Programmé"
 
-#: themes/umbra/content/post.twig:21
+#: themes/umbra/content/post.twig:30
 msgid "Pinned"
 msgstr "Épinglé"
 
-#: themes/umbra/content/post.twig:28 themes/umbra/pages/view.twig:10
+#: themes/umbra/content/post.twig:39 themes/umbra/pages/view.twig:10
 msgid "[Untitled]"
 msgstr "[Sans titre]"
 

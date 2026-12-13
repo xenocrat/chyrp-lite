@@ -71,30 +71,30 @@ msgid "Route was initiated with an invalid Controller."
 msgstr "Il percorso è stato avviato con un Controller non valido."
 
 #: includes/class/Route.php:80 includes/class/Route.php:128
-#: includes/controller/Admin.php:290 includes/controller/Admin.php:674
-#: includes/controller/Admin.php:681 includes/controller/Admin.php:815
-#: includes/controller/Admin.php:822 includes/controller/Admin.php:1075
-#: includes/controller/Admin.php:1084 includes/controller/Admin.php:1093
-#: includes/controller/Admin.php:1100 includes/controller/Admin.php:1107
-#: includes/controller/Admin.php:1119 includes/controller/Admin.php:1126
-#: includes/controller/Admin.php:1133 includes/controller/Admin.php:1156
-#: includes/controller/Admin.php:1281 includes/controller/Admin.php:1290
-#: includes/controller/Admin.php:1304 includes/controller/Admin.php:1333
-#: includes/controller/Admin.php:1341 includes/controller/Admin.php:1356
-#: includes/controller/Admin.php:1363 includes/controller/Admin.php:1370
-#: includes/controller/Admin.php:1393 includes/controller/Admin.php:1694
-#: includes/controller/Admin.php:1703 includes/controller/Admin.php:1716
-#: includes/controller/Admin.php:1795 includes/controller/Admin.php:1804
-#: includes/controller/Admin.php:1820 includes/controller/Admin.php:1957
-#: includes/controller/Admin.php:1981 includes/controller/Admin.php:2003
-#: includes/controller/Admin.php:2025 includes/controller/Admin.php:2122
-#: includes/controller/Admin.php:2178 includes/controller/Admin.php:2188
-#: includes/controller/Admin.php:2213 includes/controller/Admin.php:2238
-#: includes/controller/Admin.php:2264 includes/controller/Admin.php:2348
-#: includes/controller/Admin.php:2454 includes/controller/Admin.php:2512
-#: includes/controller/Admin.php:3486 includes/controller/Admin.php:3580
-#: includes/controller/Admin.php:3728 includes/controller/Admin.php:3735
-#: includes/controller/Admin.php:3742 includes/controller/Admin.php:4131
+#: includes/controller/Admin.php:290 includes/controller/Admin.php:680
+#: includes/controller/Admin.php:687 includes/controller/Admin.php:821
+#: includes/controller/Admin.php:828 includes/controller/Admin.php:1081
+#: includes/controller/Admin.php:1090 includes/controller/Admin.php:1099
+#: includes/controller/Admin.php:1106 includes/controller/Admin.php:1113
+#: includes/controller/Admin.php:1125 includes/controller/Admin.php:1132
+#: includes/controller/Admin.php:1139 includes/controller/Admin.php:1162
+#: includes/controller/Admin.php:1287 includes/controller/Admin.php:1296
+#: includes/controller/Admin.php:1310 includes/controller/Admin.php:1339
+#: includes/controller/Admin.php:1347 includes/controller/Admin.php:1362
+#: includes/controller/Admin.php:1369 includes/controller/Admin.php:1376
+#: includes/controller/Admin.php:1399 includes/controller/Admin.php:1700
+#: includes/controller/Admin.php:1709 includes/controller/Admin.php:1722
+#: includes/controller/Admin.php:1801 includes/controller/Admin.php:1810
+#: includes/controller/Admin.php:1826 includes/controller/Admin.php:1963
+#: includes/controller/Admin.php:1987 includes/controller/Admin.php:2009
+#: includes/controller/Admin.php:2031 includes/controller/Admin.php:2128
+#: includes/controller/Admin.php:2184 includes/controller/Admin.php:2194
+#: includes/controller/Admin.php:2219 includes/controller/Admin.php:2244
+#: includes/controller/Admin.php:2270 includes/controller/Admin.php:2354
+#: includes/controller/Admin.php:2460 includes/controller/Admin.php:2518
+#: includes/controller/Admin.php:3495 includes/controller/Admin.php:3589
+#: includes/controller/Admin.php:3737 includes/controller/Admin.php:3744
+#: includes/controller/Admin.php:3751 includes/controller/Admin.php:4140
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
 #: includes/controller/Ajax.php:298 includes/controller/Main.php:1391
@@ -131,46 +131,46 @@ msgstr "Azione non valida."
 
 #: includes/class/Route.php:141 includes/controller/Admin.php:195
 #: includes/controller/Admin.php:225 includes/controller/Admin.php:278
-#: includes/controller/Admin.php:284 includes/controller/Admin.php:348
-#: includes/controller/Admin.php:378 includes/controller/Admin.php:405
-#: includes/controller/Admin.php:450 includes/controller/Admin.php:470
-#: includes/controller/Admin.php:494 includes/controller/Admin.php:514
-#: includes/controller/Admin.php:642 includes/controller/Admin.php:662
-#: includes/controller/Admin.php:668 includes/controller/Admin.php:745
-#: includes/controller/Admin.php:793 includes/controller/Admin.php:799
-#: includes/controller/Admin.php:885 includes/controller/Admin.php:920
-#: includes/controller/Admin.php:926 includes/controller/Admin.php:981
-#: includes/controller/Admin.php:1028 includes/controller/Admin.php:1063
-#: includes/controller/Admin.php:1069 includes/controller/Admin.php:1147
-#: includes/controller/Admin.php:1209 includes/controller/Admin.php:1230
-#: includes/controller/Admin.php:1262 includes/controller/Admin.php:1268
-#: includes/controller/Admin.php:1319 includes/controller/Admin.php:1384
-#: includes/controller/Admin.php:1448 includes/controller/Admin.php:1469
-#: includes/controller/Admin.php:1506 includes/controller/Admin.php:1512
-#: includes/controller/Admin.php:1536 includes/controller/Admin.php:1613
-#: includes/controller/Admin.php:1664 includes/controller/Admin.php:1682
-#: includes/controller/Admin.php:1688 includes/controller/Admin.php:1740
-#: includes/controller/Admin.php:1776 includes/controller/Admin.php:1782
-#: includes/controller/Admin.php:1854 includes/controller/Admin.php:1906
-#: includes/controller/Admin.php:1912 includes/controller/Admin.php:2066
-#: includes/controller/Admin.php:2116 includes/controller/Admin.php:2166
-#: includes/controller/Admin.php:2172 includes/controller/Admin.php:2232
-#: includes/controller/Admin.php:2258 includes/controller/Admin.php:2333
-#: includes/controller/Admin.php:2339 includes/controller/Admin.php:2394
-#: includes/controller/Admin.php:2448 includes/controller/Admin.php:2497
-#: includes/controller/Admin.php:2503 includes/controller/Admin.php:2576
-#: includes/controller/Admin.php:2614 includes/controller/Admin.php:2625
-#: includes/controller/Admin.php:2975 includes/controller/Admin.php:2986
-#: includes/controller/Admin.php:3257 includes/controller/Admin.php:3352
-#: includes/controller/Admin.php:3397 includes/controller/Admin.php:3439
-#: includes/controller/Admin.php:3445 includes/controller/Admin.php:3530
-#: includes/controller/Admin.php:3536 includes/controller/Admin.php:3617
-#: includes/controller/Admin.php:3623 includes/controller/Admin.php:3661
-#: includes/controller/Admin.php:3679 includes/controller/Admin.php:3704
-#: includes/controller/Admin.php:3722 includes/controller/Admin.php:3790
-#: includes/controller/Admin.php:3866 includes/controller/Admin.php:3926
-#: includes/controller/Admin.php:3941 includes/controller/Admin.php:4004
-#: includes/controller/Admin.php:4018 includes/controller/Admin.php:4080
+#: includes/controller/Admin.php:284 includes/controller/Admin.php:351
+#: includes/controller/Admin.php:381 includes/controller/Admin.php:408
+#: includes/controller/Admin.php:453 includes/controller/Admin.php:473
+#: includes/controller/Admin.php:500 includes/controller/Admin.php:520
+#: includes/controller/Admin.php:648 includes/controller/Admin.php:668
+#: includes/controller/Admin.php:674 includes/controller/Admin.php:751
+#: includes/controller/Admin.php:799 includes/controller/Admin.php:805
+#: includes/controller/Admin.php:891 includes/controller/Admin.php:926
+#: includes/controller/Admin.php:932 includes/controller/Admin.php:987
+#: includes/controller/Admin.php:1034 includes/controller/Admin.php:1069
+#: includes/controller/Admin.php:1075 includes/controller/Admin.php:1153
+#: includes/controller/Admin.php:1215 includes/controller/Admin.php:1236
+#: includes/controller/Admin.php:1268 includes/controller/Admin.php:1274
+#: includes/controller/Admin.php:1325 includes/controller/Admin.php:1390
+#: includes/controller/Admin.php:1454 includes/controller/Admin.php:1475
+#: includes/controller/Admin.php:1512 includes/controller/Admin.php:1518
+#: includes/controller/Admin.php:1542 includes/controller/Admin.php:1619
+#: includes/controller/Admin.php:1670 includes/controller/Admin.php:1688
+#: includes/controller/Admin.php:1694 includes/controller/Admin.php:1746
+#: includes/controller/Admin.php:1782 includes/controller/Admin.php:1788
+#: includes/controller/Admin.php:1860 includes/controller/Admin.php:1912
+#: includes/controller/Admin.php:1918 includes/controller/Admin.php:2072
+#: includes/controller/Admin.php:2122 includes/controller/Admin.php:2172
+#: includes/controller/Admin.php:2178 includes/controller/Admin.php:2238
+#: includes/controller/Admin.php:2264 includes/controller/Admin.php:2339
+#: includes/controller/Admin.php:2345 includes/controller/Admin.php:2400
+#: includes/controller/Admin.php:2454 includes/controller/Admin.php:2503
+#: includes/controller/Admin.php:2509 includes/controller/Admin.php:2582
+#: includes/controller/Admin.php:2620 includes/controller/Admin.php:2631
+#: includes/controller/Admin.php:2984 includes/controller/Admin.php:2995
+#: includes/controller/Admin.php:3266 includes/controller/Admin.php:3361
+#: includes/controller/Admin.php:3406 includes/controller/Admin.php:3448
+#: includes/controller/Admin.php:3454 includes/controller/Admin.php:3539
+#: includes/controller/Admin.php:3545 includes/controller/Admin.php:3626
+#: includes/controller/Admin.php:3632 includes/controller/Admin.php:3670
+#: includes/controller/Admin.php:3688 includes/controller/Admin.php:3713
+#: includes/controller/Admin.php:3731 includes/controller/Admin.php:3799
+#: includes/controller/Admin.php:3875 includes/controller/Admin.php:3935
+#: includes/controller/Admin.php:3950 includes/controller/Admin.php:4013
+#: includes/controller/Admin.php:4027 includes/controller/Admin.php:4089
 #: includes/controller/Ajax.php:64 includes/controller/Ajax.php:87
 #: includes/controller/Ajax.php:103 includes/controller/Ajax.php:109
 #: includes/controller/Ajax.php:140 includes/controller/Ajax.php:155
@@ -229,23 +229,23 @@ msgid "You must enable at least one feather in order to write a post."
 msgstr "Per poter scrivere un post, devi abilitare almeno una Feather."
 
 #: includes/controller/Admin.php:247 includes/controller/Admin.php:297
-#: includes/controller/Admin.php:342 includes/controller/Admin.php:399
-#: includes/controller/Admin.php:444 includes/controller/Admin.php:488
-#: includes/controller/Admin.php:763 includes/controller/Admin.php:831
-#: includes/controller/Admin.php:900 includes/controller/Admin.php:944
-#: includes/controller/Admin.php:1165 includes/controller/Admin.php:1224
-#: includes/controller/Admin.php:1313 includes/controller/Admin.php:1402
-#: includes/controller/Admin.php:1463 includes/controller/Admin.php:1530
-#: includes/controller/Admin.php:1755 includes/controller/Admin.php:1829
-#: includes/controller/Admin.php:1869 includes/controller/Admin.php:1930
-#: includes/controller/Admin.php:2135 includes/controller/Admin.php:2143
-#: includes/controller/Admin.php:2201 includes/controller/Admin.php:2224
-#: includes/controller/Admin.php:2277 includes/controller/Admin.php:2285
-#: includes/controller/Admin.php:2361 includes/controller/Admin.php:2369
-#: includes/controller/Admin.php:2467 includes/controller/Admin.php:2475
-#: includes/controller/Admin.php:2525 includes/controller/Admin.php:2533
-#: includes/controller/Admin.php:3471 includes/controller/Admin.php:3493
-#: includes/controller/Admin.php:3564 includes/controller/Admin.php:3587
+#: includes/controller/Admin.php:345 includes/controller/Admin.php:402
+#: includes/controller/Admin.php:447 includes/controller/Admin.php:494
+#: includes/controller/Admin.php:769 includes/controller/Admin.php:837
+#: includes/controller/Admin.php:906 includes/controller/Admin.php:950
+#: includes/controller/Admin.php:1171 includes/controller/Admin.php:1230
+#: includes/controller/Admin.php:1319 includes/controller/Admin.php:1408
+#: includes/controller/Admin.php:1469 includes/controller/Admin.php:1536
+#: includes/controller/Admin.php:1761 includes/controller/Admin.php:1835
+#: includes/controller/Admin.php:1875 includes/controller/Admin.php:1936
+#: includes/controller/Admin.php:2141 includes/controller/Admin.php:2149
+#: includes/controller/Admin.php:2207 includes/controller/Admin.php:2230
+#: includes/controller/Admin.php:2283 includes/controller/Admin.php:2291
+#: includes/controller/Admin.php:2367 includes/controller/Admin.php:2375
+#: includes/controller/Admin.php:2473 includes/controller/Admin.php:2481
+#: includes/controller/Admin.php:2531 includes/controller/Admin.php:2539
+#: includes/controller/Admin.php:3480 includes/controller/Admin.php:3502
+#: includes/controller/Admin.php:3573 includes/controller/Admin.php:3596
 #: includes/controller/Ajax.php:81 includes/controller/Ajax.php:124
 #: includes/controller/Ajax.php:193 includes/controller/Main.php:310
 #: includes/download.php:27 includes/download.php:35 includes/helpers.php:231
@@ -258,19 +258,19 @@ msgstr "Non trovato"
 msgid "Feather not found."
 msgstr "Feather non trovata."
 
-#: includes/controller/Admin.php:285 includes/controller/Admin.php:379
-#: includes/controller/Admin.php:471 includes/controller/Admin.php:669
-#: includes/controller/Admin.php:800 includes/controller/Admin.php:927
-#: includes/controller/Admin.php:1070 includes/controller/Admin.php:1269
-#: includes/controller/Admin.php:1513 includes/controller/Admin.php:1689
-#: includes/controller/Admin.php:1783 includes/controller/Admin.php:1913
-#: includes/controller/Admin.php:2173 includes/controller/Admin.php:2340
-#: includes/controller/Admin.php:2504 includes/controller/Admin.php:2626
-#: includes/controller/Admin.php:2987 includes/controller/Admin.php:3446
-#: includes/controller/Admin.php:3537 includes/controller/Admin.php:3624
-#: includes/controller/Admin.php:3680 includes/controller/Admin.php:3723
-#: includes/controller/Admin.php:3867 includes/controller/Admin.php:3942
-#: includes/controller/Admin.php:4019 includes/controller/Ajax.php:65
+#: includes/controller/Admin.php:285 includes/controller/Admin.php:382
+#: includes/controller/Admin.php:474 includes/controller/Admin.php:675
+#: includes/controller/Admin.php:806 includes/controller/Admin.php:933
+#: includes/controller/Admin.php:1076 includes/controller/Admin.php:1275
+#: includes/controller/Admin.php:1519 includes/controller/Admin.php:1695
+#: includes/controller/Admin.php:1789 includes/controller/Admin.php:1919
+#: includes/controller/Admin.php:2179 includes/controller/Admin.php:2346
+#: includes/controller/Admin.php:2510 includes/controller/Admin.php:2632
+#: includes/controller/Admin.php:2996 includes/controller/Admin.php:3455
+#: includes/controller/Admin.php:3546 includes/controller/Admin.php:3633
+#: includes/controller/Admin.php:3689 includes/controller/Admin.php:3732
+#: includes/controller/Admin.php:3876 includes/controller/Admin.php:3951
+#: includes/controller/Admin.php:4028 includes/controller/Ajax.php:65
 #: includes/controller/Ajax.php:110 includes/controller/Ajax.php:141
 #: includes/controller/Ajax.php:237 includes/controller/Ajax.php:287
 #: includes/controller/Ajax.php:381 includes/controller/Main.php:855
@@ -279,10 +279,10 @@ msgstr "Feather non trovata."
 msgid "Invalid authentication token."
 msgstr "Token di autenticazione non valido."
 
-#: includes/controller/Admin.php:291 includes/controller/Admin.php:2123
-#: includes/controller/Admin.php:2179 includes/controller/Admin.php:2265
-#: includes/controller/Admin.php:2349 includes/controller/Admin.php:2455
-#: includes/controller/Admin.php:2513 includes/controller/Admin.php:4132
+#: includes/controller/Admin.php:291 includes/controller/Admin.php:2129
+#: includes/controller/Admin.php:2185 includes/controller/Admin.php:2271
+#: includes/controller/Admin.php:2355 includes/controller/Admin.php:2461
+#: includes/controller/Admin.php:2519 includes/controller/Admin.php:4141
 #: includes/controller/Ajax.php:39 includes/controller/Ajax.php:166
 #: includes/controller/Ajax.php:187 includes/controller/Ajax.php:252
 #: includes/controller/Ajax.php:299 includes/download.php:15
@@ -294,19 +294,19 @@ msgstr "Argomento mancante."
 msgid "Post created!"
 msgstr "Post creato!"
 
-#: includes/controller/Admin.php:315 includes/controller/Admin.php:419
-#: includes/controller/Admin.php:2306
+#: includes/controller/Admin.php:315 includes/controller/Admin.php:422
+#: includes/controller/Admin.php:2312
 msgid "View post!"
 msgstr "Visualizza il post!"
 
-#: includes/controller/Admin.php:330 includes/controller/Admin.php:387
-#: includes/controller/Admin.php:432 includes/controller/Admin.php:476
-#: includes/controller/Admin.php:751 includes/controller/Admin.php:808
-#: includes/controller/Admin.php:891 includes/controller/Admin.php:932
-#: includes/controller/Admin.php:1215 includes/controller/Admin.php:1274
-#: includes/controller/Admin.php:1454 includes/controller/Admin.php:1518
-#: includes/controller/Admin.php:1746 includes/controller/Admin.php:1788
-#: includes/controller/Admin.php:1860 includes/controller/Admin.php:1918
+#: includes/controller/Admin.php:330 includes/controller/Admin.php:390
+#: includes/controller/Admin.php:435 includes/controller/Admin.php:479
+#: includes/controller/Admin.php:757 includes/controller/Admin.php:814
+#: includes/controller/Admin.php:897 includes/controller/Admin.php:938
+#: includes/controller/Admin.php:1221 includes/controller/Admin.php:1280
+#: includes/controller/Admin.php:1460 includes/controller/Admin.php:1524
+#: includes/controller/Admin.php:1752 includes/controller/Admin.php:1794
+#: includes/controller/Admin.php:1866 includes/controller/Admin.php:1924
 #: includes/controller/Ajax.php:70 includes/controller/Ajax.php:115
 msgid "No ID Specified"
 msgstr "Nessun ID specificato"
@@ -315,633 +315,633 @@ msgstr "Nessun ID specificato"
 msgid "An ID is required to edit a post."
 msgstr "Per modificare un post è necessario un ID."
 
-#: includes/controller/Admin.php:343 includes/controller/Admin.php:400
-#: includes/controller/Admin.php:445 includes/controller/Admin.php:489
+#: includes/controller/Admin.php:346 includes/controller/Admin.php:403
+#: includes/controller/Admin.php:448 includes/controller/Admin.php:495
 #: includes/controller/Ajax.php:82
 msgid "Post not found."
 msgstr "Post non trovato."
 
-#: includes/controller/Admin.php:349 includes/controller/Admin.php:406
+#: includes/controller/Admin.php:352 includes/controller/Admin.php:409
 msgid "You do not have sufficient privileges to edit this post."
 msgstr "Non si dispone di privilegi sufficienti per modificare questo post."
 
-#: includes/controller/Admin.php:388
+#: includes/controller/Admin.php:391
 msgid "An ID is required to update a post."
 msgstr "È necessario un ID per aggiornare un post."
 
-#: includes/controller/Admin.php:418
+#: includes/controller/Admin.php:421
 msgid "Post updated."
 msgstr "Post aggiornato."
 
-#: includes/controller/Admin.php:433 includes/controller/Admin.php:477
+#: includes/controller/Admin.php:436 includes/controller/Admin.php:480
 #: includes/controller/Ajax.php:71
 msgid "An ID is required to delete a post."
 msgstr "È necessario un ID per eliminare un post."
 
-#: includes/controller/Admin.php:451 includes/controller/Admin.php:495
+#: includes/controller/Admin.php:454 includes/controller/Admin.php:501
 #: includes/controller/Ajax.php:88
 msgid "You do not have sufficient privileges to delete this post."
 msgstr "Non si dispone di privilegi sufficienti per eliminare questo post."
 
-#: includes/controller/Admin.php:501 includes/controller/Ajax.php:92
+#: includes/controller/Admin.php:507 includes/controller/Ajax.php:92
 msgid "Post deleted."
 msgstr "Post cancellato."
 
-#: includes/controller/Admin.php:515
+#: includes/controller/Admin.php:521
 msgid "You do not have sufficient privileges to manage any posts."
 msgstr "Non si dispone di privilegi sufficienti per gestire i post."
 
-#: includes/controller/Admin.php:643 includes/controller/Admin.php:663
+#: includes/controller/Admin.php:649 includes/controller/Admin.php:669
 msgid "You do not have sufficient privileges to add pages."
 msgstr "Non si dispone di privilegi sufficienti per aggiungere pagine."
 
-#: includes/controller/Admin.php:675 includes/controller/Admin.php:816
+#: includes/controller/Admin.php:681 includes/controller/Admin.php:822
 msgid "Title cannot be blank."
 msgstr "Il titolo non può essere vuoto."
 
-#: includes/controller/Admin.php:682 includes/controller/Admin.php:823
+#: includes/controller/Admin.php:688 includes/controller/Admin.php:829
 msgid "Body cannot be blank."
 msgstr "Il testo non può essere vuoto."
 
-#: includes/controller/Admin.php:731
+#: includes/controller/Admin.php:737
 msgid "Page created!"
 msgstr "Pagina creata!"
 
-#: includes/controller/Admin.php:732 includes/controller/Admin.php:872
-#: includes/controller/Admin.php:2314 includes/controller/Admin.php:4041
+#: includes/controller/Admin.php:738 includes/controller/Admin.php:878
+#: includes/controller/Admin.php:2320 includes/controller/Admin.php:4050
 msgid "View page!"
 msgstr "Visualizza la pagina!"
 
-#: includes/controller/Admin.php:746
+#: includes/controller/Admin.php:752
 msgid "You do not have sufficient privileges to edit this page."
 msgstr "Non si dispone di privilegi sufficienti per modificare questa pagina."
 
-#: includes/controller/Admin.php:752 includes/controller/Admin.php:809
+#: includes/controller/Admin.php:758 includes/controller/Admin.php:815
 msgid "An ID is required to edit a page."
 msgstr "Per modificare una pagina è necessario un ID."
 
-#: includes/controller/Admin.php:764 includes/controller/Admin.php:832
-#: includes/controller/Admin.php:901 includes/controller/Admin.php:945
+#: includes/controller/Admin.php:770 includes/controller/Admin.php:838
+#: includes/controller/Admin.php:907 includes/controller/Admin.php:951
 #: includes/controller/Ajax.php:125
 msgid "Page not found."
 msgstr "Pagina non trovata."
 
-#: includes/controller/Admin.php:794
+#: includes/controller/Admin.php:800
 msgid "You do not have sufficient privileges to edit pages."
 msgstr "Non si dispone di privilegi sufficienti per modificare le pagine."
 
-#: includes/controller/Admin.php:871
+#: includes/controller/Admin.php:877
 msgid "Page updated."
 msgstr "Pagina aggiornata."
 
-#: includes/controller/Admin.php:886 includes/controller/Admin.php:921
+#: includes/controller/Admin.php:892 includes/controller/Admin.php:927
 #: includes/controller/Ajax.php:104
 msgid "You do not have sufficient privileges to delete pages."
 msgstr "Non si dispone di privilegi sufficienti per eliminare le pagine."
 
-#: includes/controller/Admin.php:892 includes/controller/Admin.php:933
+#: includes/controller/Admin.php:898 includes/controller/Admin.php:939
 #: includes/controller/Ajax.php:116
 msgid "An ID is required to delete a page."
 msgstr "Per eliminare una pagina è necessario un ID."
 
-#: includes/controller/Admin.php:966 includes/controller/Ajax.php:129
+#: includes/controller/Admin.php:972 includes/controller/Ajax.php:129
 msgid "Page deleted."
 msgstr "Pagina eliminata."
 
-#: includes/controller/Admin.php:982
+#: includes/controller/Admin.php:988
 msgid "You do not have sufficient privileges to manage pages."
 msgstr "Non si dispone di privilegi sufficienti per gestire le pagine."
 
-#: includes/controller/Admin.php:1029 includes/controller/Admin.php:1064
+#: includes/controller/Admin.php:1035 includes/controller/Admin.php:1070
 msgid "You do not have sufficient privileges to add users."
 msgstr "Non si dispone di privilegi sufficienti per aggiungere utenti."
 
-#: includes/controller/Admin.php:1076 includes/controller/Admin.php:1282
+#: includes/controller/Admin.php:1082 includes/controller/Admin.php:1288
 msgid "Please enter a username for the account."
 msgstr "Inserisci un nome utente per l'account."
 
-#: includes/controller/Admin.php:1085 includes/controller/Admin.php:1291
+#: includes/controller/Admin.php:1091 includes/controller/Admin.php:1297
 #: includes/controller/Main.php:872 install.php:891
 msgid "Invalid username."
 msgstr "Nome utente non valido."
 
-#: includes/controller/Admin.php:1094 includes/controller/Admin.php:1305
+#: includes/controller/Admin.php:1100 includes/controller/Admin.php:1311
 #: includes/controller/Main.php:881
 msgid "That username is already in use."
 msgstr "Il nome utente è già in uso."
 
-#: includes/controller/Admin.php:1101 includes/controller/Main.php:886
+#: includes/controller/Admin.php:1107 includes/controller/Main.php:886
 #: includes/controller/Main.php:1341 install.php:894
 msgid "Passwords cannot be blank."
 msgstr "La casella della Password non puó essere vuota."
 
-#: includes/controller/Admin.php:1108 includes/controller/Admin.php:1342
+#: includes/controller/Admin.php:1114 includes/controller/Admin.php:1348
 #: includes/controller/Main.php:890 includes/controller/Main.php:1168
 #: includes/controller/Main.php:1345 install.php:811 install.php:896
 msgid "Passwords do not match."
 msgstr "Le Password non corrispondono."
 
-#: includes/controller/Admin.php:1114 includes/controller/Admin.php:1349
+#: includes/controller/Admin.php:1120 includes/controller/Admin.php:1355
 msgid "Please consider setting a stronger password for this user."
 msgstr ""
 "Si prega di considerare l'impostazione di una password più sicura per questo "
 "utente."
 
-#: includes/controller/Admin.php:1120 includes/controller/Admin.php:1357
-#: includes/controller/Admin.php:3729 includes/controller/Main.php:896
+#: includes/controller/Admin.php:1126 includes/controller/Admin.php:1363
+#: includes/controller/Admin.php:3738 includes/controller/Main.php:896
 #: includes/controller/Main.php:1175 install.php:899
 msgid "Email address cannot be blank."
 msgstr "La casella dell'indirizzo email non può essere vuota."
 
-#: includes/controller/Admin.php:1127 includes/controller/Admin.php:1364
-#: includes/controller/Admin.php:3736 includes/controller/Main.php:900
+#: includes/controller/Admin.php:1133 includes/controller/Admin.php:1370
+#: includes/controller/Admin.php:3745 includes/controller/Main.php:900
 #: includes/controller/Main.php:1179 install.php:901
 msgid "Invalid email address."
 msgstr "Indirizzo email non valido."
 
-#: includes/controller/Admin.php:1134 includes/controller/Admin.php:1371
+#: includes/controller/Admin.php:1140 includes/controller/Admin.php:1377
 #: includes/controller/Main.php:907 includes/controller/Main.php:1186
 msgid "Invalid website URL."
 msgstr "URL del sito web non valido."
 
-#: includes/controller/Admin.php:1148 includes/controller/Admin.php:1385
+#: includes/controller/Admin.php:1154 includes/controller/Admin.php:1391
 msgid "You cannot specify the group of a user."
 msgstr "Non puoi specificare il gruppo di un utente."
 
-#: includes/controller/Admin.php:1157 includes/controller/Admin.php:1394
+#: includes/controller/Admin.php:1163 includes/controller/Admin.php:1400
 msgid "User group must be specified."
 msgstr "Deve essere specificato il gruppo di utenti."
 
-#: includes/controller/Admin.php:1166 includes/controller/Admin.php:1403
-#: includes/controller/Admin.php:1756 includes/controller/Admin.php:1830
-#: includes/controller/Admin.php:1870 includes/controller/Admin.php:1931
+#: includes/controller/Admin.php:1172 includes/controller/Admin.php:1409
+#: includes/controller/Admin.php:1762 includes/controller/Admin.php:1836
+#: includes/controller/Admin.php:1876 includes/controller/Admin.php:1937
 msgid "Group not found."
 msgstr "Gruppo non trovato."
 
-#: includes/controller/Admin.php:1196
+#: includes/controller/Admin.php:1202
 msgid "User added."
 msgstr "Utente aggiunto."
 
-#: includes/controller/Admin.php:1210 includes/controller/Admin.php:1263
+#: includes/controller/Admin.php:1216 includes/controller/Admin.php:1269
 msgid "You do not have sufficient privileges to edit users."
 msgstr "Non si dispone di privilegi sufficienti per modificare gli utenti."
 
-#: includes/controller/Admin.php:1216 includes/controller/Admin.php:1275
+#: includes/controller/Admin.php:1222 includes/controller/Admin.php:1281
 msgid "An ID is required to edit a user."
 msgstr "Per modificare un utente è necessario un ID."
 
-#: includes/controller/Admin.php:1225 includes/controller/Admin.php:1314
-#: includes/controller/Admin.php:1464 includes/controller/Admin.php:1531
+#: includes/controller/Admin.php:1231 includes/controller/Admin.php:1320
+#: includes/controller/Admin.php:1470 includes/controller/Admin.php:1537
 #: includes/controller/Main.php:311
 msgid "User not found."
 msgstr "Utente non trovato."
 
-#: includes/controller/Admin.php:1231 includes/controller/Admin.php:1320
+#: includes/controller/Admin.php:1237 includes/controller/Admin.php:1326
 msgid "You do not have sufficient privileges to edit this user."
 msgstr "Non si dispone di privilegi sufficienti per modificare questo utente."
 
-#: includes/controller/Admin.php:1334 includes/controller/Main.php:1162
+#: includes/controller/Admin.php:1340 includes/controller/Main.php:1162
 msgid "Password not confirmed."
 msgstr "Password non confermata."
 
-#: includes/controller/Admin.php:1433
+#: includes/controller/Admin.php:1439
 msgid "User updated."
 msgstr "Utente aggiornato."
 
-#: includes/controller/Admin.php:1449 includes/controller/Admin.php:1507
+#: includes/controller/Admin.php:1455 includes/controller/Admin.php:1513
 msgid "You do not have sufficient privileges to delete users."
 msgstr "Non si dispone di privilegi sufficienti per eliminare gli utenti."
 
-#: includes/controller/Admin.php:1455 includes/controller/Admin.php:1519
+#: includes/controller/Admin.php:1461 includes/controller/Admin.php:1525
 msgid "An ID is required to delete a user."
 msgstr "È necessario un ID per eliminare un utente."
 
-#: includes/controller/Admin.php:1470 includes/controller/Admin.php:1537
+#: includes/controller/Admin.php:1476 includes/controller/Admin.php:1543
 msgid "You do not have sufficient privileges to delete this user."
 msgstr "Non si dispone di privilegi sufficienti per eliminare questo untente."
 
-#: includes/controller/Admin.php:1476 includes/controller/Admin.php:1543
+#: includes/controller/Admin.php:1482 includes/controller/Admin.php:1549
 msgid "You cannot delete your own account."
 msgstr "Non è possibile eliminare il proprio account."
 
-#: includes/controller/Admin.php:1555 includes/controller/Admin.php:1578
-#: includes/controller/Admin.php:1947 includes/controller/Admin.php:1973
-#: includes/controller/Admin.php:1995 includes/controller/Admin.php:2017
-#: includes/controller/Admin.php:3954 includes/controller/Admin.php:3963
-#: includes/controller/Admin.php:3972
+#: includes/controller/Admin.php:1561 includes/controller/Admin.php:1584
+#: includes/controller/Admin.php:1953 includes/controller/Admin.php:1979
+#: includes/controller/Admin.php:2001 includes/controller/Admin.php:2023
+#: includes/controller/Admin.php:3963 includes/controller/Admin.php:3972
+#: includes/controller/Admin.php:3981
 msgid "Gone"
 msgstr "Gone"
 
-#: includes/controller/Admin.php:1556
+#: includes/controller/Admin.php:1562
 msgid "New owner for posts does not exist."
 msgstr "Il nuovo proprietario per i post non esiste."
 
-#: includes/controller/Admin.php:1579
+#: includes/controller/Admin.php:1585
 msgid "New owner for pages does not exist."
 msgstr "Il nuovo proprietario per le pagine non esiste."
 
-#: includes/controller/Admin.php:1598
+#: includes/controller/Admin.php:1604
 msgid "User deleted."
 msgstr "Conto utente eliminato."
 
-#: includes/controller/Admin.php:1614
+#: includes/controller/Admin.php:1620
 msgid "You do not have sufficient privileges to manage users."
 msgstr "Non si dispone di privilegi sufficienti per gestire gli utenti."
 
-#: includes/controller/Admin.php:1665 includes/controller/Admin.php:1683
+#: includes/controller/Admin.php:1671 includes/controller/Admin.php:1689
 msgid "You do not have sufficient privileges to add groups."
 msgstr "Non si dispone di privilegi sufficienti per aggiungere gruppi."
 
-#: includes/controller/Admin.php:1695 includes/controller/Admin.php:1796
+#: includes/controller/Admin.php:1701 includes/controller/Admin.php:1802
 msgid "Please enter a name for the group."
 msgstr "Si prega di inserire un nome per il gruppo."
 
-#: includes/controller/Admin.php:1704 includes/controller/Admin.php:1805
+#: includes/controller/Admin.php:1710 includes/controller/Admin.php:1811
 msgid "Invalid group name."
 msgstr "Nome del gruppo non valido."
 
-#: includes/controller/Admin.php:1717 includes/controller/Admin.php:1821
+#: includes/controller/Admin.php:1723 includes/controller/Admin.php:1827
 msgid "That group name is already in use."
 msgstr "Il nome del gruppo è già in uso."
 
-#: includes/controller/Admin.php:1727
+#: includes/controller/Admin.php:1733
 msgid "Group added."
 msgstr "Gruppo aggiunto."
 
-#: includes/controller/Admin.php:1741 includes/controller/Admin.php:1777
+#: includes/controller/Admin.php:1747 includes/controller/Admin.php:1783
 msgid "You do not have sufficient privileges to edit groups."
 msgstr "Non si dispone di privilegi sufficienti per modificare gruppi."
 
-#: includes/controller/Admin.php:1747 includes/controller/Admin.php:1789
+#: includes/controller/Admin.php:1753 includes/controller/Admin.php:1795
 msgid "An ID is required to edit a group."
 msgstr "Per modificare un gruppo è necessario un ID."
 
-#: includes/controller/Admin.php:1839
+#: includes/controller/Admin.php:1845
 msgid "Group updated."
 msgstr "Gruppo aggiornato."
 
-#: includes/controller/Admin.php:1855 includes/controller/Admin.php:1907
+#: includes/controller/Admin.php:1861 includes/controller/Admin.php:1913
 msgid "You do not have sufficient privileges to delete groups."
 msgstr "Non si dispone di privilegi sufficienti per eliminare gruppi."
 
-#: includes/controller/Admin.php:1861 includes/controller/Admin.php:1919
+#: includes/controller/Admin.php:1867 includes/controller/Admin.php:1925
 msgid "An ID is required to delete a group."
 msgstr "È necessario un ID per eliminare un gruppo."
 
-#: includes/controller/Admin.php:1875 includes/controller/Admin.php:1936
+#: includes/controller/Admin.php:1881 includes/controller/Admin.php:1942
 msgid "You cannot delete your own group."
 msgstr "Non è possibile eliminare il proprio gruppo."
 
-#: includes/controller/Admin.php:1948
+#: includes/controller/Admin.php:1954
 msgid "New member group does not exist."
 msgstr "Il nuovo gruppo per gli utenti selezionati non esiste."
 
-#: includes/controller/Admin.php:1958
+#: includes/controller/Admin.php:1964
 msgid "New member group must be specified."
 msgstr "È necessario specificare un nuovo gruppo per gli utenti selezionati."
 
-#: includes/controller/Admin.php:1974 includes/controller/Admin.php:3955
+#: includes/controller/Admin.php:1980 includes/controller/Admin.php:3964
 msgid "New administrator group does not exist."
 msgstr "Nuovo gruppo d'amministratori non esiste."
 
-#: includes/controller/Admin.php:1982
+#: includes/controller/Admin.php:1988
 msgid "New administrator group must be specified."
 msgstr "È necessario specificare un nuovo gruppo d'amministratori."
 
-#: includes/controller/Admin.php:1996 includes/controller/Admin.php:3964
+#: includes/controller/Admin.php:2002 includes/controller/Admin.php:3973
 msgid "New default group does not exist."
 msgstr "Nuovo gruppo predefinito non esiste."
 
-#: includes/controller/Admin.php:2004
+#: includes/controller/Admin.php:2010
 msgid "New default group must be specified."
 msgstr "È necessario specificare un nuovo gruppo predefinito."
 
-#: includes/controller/Admin.php:2018 includes/controller/Admin.php:3973
+#: includes/controller/Admin.php:2024 includes/controller/Admin.php:3982
 msgid "New guest group does not exist."
 msgstr "Il nuovo gruppo Ospite non esiste."
 
-#: includes/controller/Admin.php:2026
+#: includes/controller/Admin.php:2032
 msgid "New guest group must be specified."
 msgstr "È necessario specificare un nuovo gruppo Ospite."
 
-#: includes/controller/Admin.php:2051
+#: includes/controller/Admin.php:2057
 msgid "Group deleted."
 msgstr "Gruppo eliminato."
 
-#: includes/controller/Admin.php:2067
+#: includes/controller/Admin.php:2073
 msgid "You do not have sufficient privileges to manage groups."
 msgstr "Non si dispone di privilegi sufficienti per gestire gruppi."
 
-#: includes/controller/Admin.php:2117 includes/controller/Admin.php:2167
+#: includes/controller/Admin.php:2123 includes/controller/Admin.php:2173
 msgid "You do not have sufficient privileges to edit uploads."
 msgstr "Non disponi di privilegi sufficienti per modificare i caricamenti."
 
-#: includes/controller/Admin.php:2136 includes/controller/Admin.php:2144
-#: includes/controller/Admin.php:2202 includes/controller/Admin.php:2225
-#: includes/controller/Admin.php:2278 includes/controller/Admin.php:2286
-#: includes/controller/Admin.php:2362 includes/controller/Admin.php:2370
+#: includes/controller/Admin.php:2142 includes/controller/Admin.php:2150
+#: includes/controller/Admin.php:2208 includes/controller/Admin.php:2231
+#: includes/controller/Admin.php:2284 includes/controller/Admin.php:2292
+#: includes/controller/Admin.php:2368 includes/controller/Admin.php:2376
 #: includes/download.php:28 includes/download.php:36 includes/thumbnail.php:29
 #: includes/thumbnail.php:40
 msgid "File not found."
 msgstr "File non trovato."
 
-#: includes/controller/Admin.php:2189
+#: includes/controller/Admin.php:2195
 msgid "You did not select anything to upload."
 msgstr "Non hai selezionato nulla da caricare."
 
-#: includes/controller/Admin.php:2214 includes/helpers.php:3065
+#: includes/controller/Admin.php:2220 includes/helpers.php:3065
 msgid "Uploaded file is of an unsupported type."
 msgstr "Il file caricato è di tipo non supportato."
 
-#: includes/controller/Admin.php:2233 includes/helpers.php:3072
+#: includes/controller/Admin.php:2239 includes/helpers.php:3072
 msgid "Only uploaded files are accepted."
 msgstr "Vengono accettati solo file giá caricati."
 
-#: includes/controller/Admin.php:2239 includes/helpers.php:3090
+#: includes/controller/Admin.php:2245 includes/helpers.php:3090
 #: includes/helpers.php:3143 includes/helpers.php:3333
 msgid "Failed to write file to disk."
 msgstr "Impossibile scrivere il file su disco."
 
-#: includes/controller/Admin.php:2243
+#: includes/controller/Admin.php:2249
 msgid "Upload updated."
 msgstr "Caricamento aggiornato."
 
-#: includes/controller/Admin.php:2259 includes/controller/Admin.php:2334
+#: includes/controller/Admin.php:2265 includes/controller/Admin.php:2340
 msgid "You do not have sufficient privileges to delete uploads."
 msgstr "Non si dispone di privilegi sufficienti per eliminare i caricamenti."
 
-#: includes/controller/Admin.php:2303
+#: includes/controller/Admin.php:2309
 #, php-format
 msgid "A post is using this upload."
 msgid_plural "Posts are using this upload."
 msgstr[0] "Un post utilizza questo caricamento."
 msgstr[1] "I post utilizzano questo caricamento."
 
-#: includes/controller/Admin.php:2311
+#: includes/controller/Admin.php:2317
 #, php-format
 msgid "A page is using this upload."
 msgid_plural "Pages are using this upload."
 msgstr[0] "Una pagina utilizza questo caricamento."
 msgstr[1] "Le pagine utilizza questo caricamento."
 
-#: includes/controller/Admin.php:2375
+#: includes/controller/Admin.php:2381
 msgid "Upload deleted."
 msgstr "Carica eliminato."
 
-#: includes/controller/Admin.php:2380
+#: includes/controller/Admin.php:2386
 msgid "Failed to delete upload."
 msgstr "Impossibile eliminare il caricamento."
 
-#: includes/controller/Admin.php:2395
+#: includes/controller/Admin.php:2401
 msgid "You do not have sufficient privileges to manage uploads."
 msgstr "Non si dispone di privilegi sufficienti per gestire i caricamenti."
 
-#: includes/controller/Admin.php:2449 includes/controller/Admin.php:2498
-#: includes/controller/Admin.php:2577
+#: includes/controller/Admin.php:2455 includes/controller/Admin.php:2504
+#: includes/controller/Admin.php:2583
 msgid "You do not have sufficient privileges to manage caches."
 msgstr "Non si dispone di privilegi sufficienti per gestire le cache."
 
-#: includes/controller/Admin.php:2468 includes/controller/Admin.php:2476
-#: includes/controller/Admin.php:2526 includes/controller/Admin.php:2534
+#: includes/controller/Admin.php:2474 includes/controller/Admin.php:2482
+#: includes/controller/Admin.php:2532 includes/controller/Admin.php:2540
 msgid "Directory not found."
 msgstr "Directory non trovato."
 
-#: includes/controller/Admin.php:2557
+#: includes/controller/Admin.php:2563
 msgid "Cache deleted."
 msgstr "Cache eliminata."
 
-#: includes/controller/Admin.php:2562
+#: includes/controller/Admin.php:2568
 msgid "Failed to delete cache."
 msgstr "Impossibile eliminare il cache."
 
-#: includes/controller/Admin.php:2615
+#: includes/controller/Admin.php:2621
 msgid "You do not have sufficient privileges to export content."
 msgstr "Non si dispone di privilegi sufficienti per esportare il contenuto."
 
-#: includes/controller/Admin.php:2947
+#: includes/controller/Admin.php:2956
 msgid "You did not select anything to export."
 msgstr "Nessun oggetto selezionato da esportare."
 
-#: includes/controller/Admin.php:2976
+#: includes/controller/Admin.php:2985
 msgid "You do not have sufficient privileges to import content."
 msgstr "Non si dispone di privilegi sufficienti per importare contenuti."
 
-#: includes/controller/Admin.php:3000
+#: includes/controller/Admin.php:3009
 msgid "Posts export file is invalid."
 msgstr "Il file di esportazione dei post non è valido."
 
-#: includes/controller/Admin.php:3015
+#: includes/controller/Admin.php:3024
 msgid "Pages export file is invalid."
 msgstr "Il file di esportazione delle pagine non è valido."
 
-#: includes/controller/Admin.php:3031
+#: includes/controller/Admin.php:3040
 msgid "Groups export file is invalid."
 msgstr "File di esportazione dei gruppi non è valido."
 
-#: includes/controller/Admin.php:3047
+#: includes/controller/Admin.php:3056
 msgid "Users export file is invalid."
 msgstr "Il file di esportazione degli utenti non è valido."
 
-#: includes/controller/Admin.php:3063
+#: includes/controller/Admin.php:3072
 msgid "You did not select anything to import."
 msgstr "Nessun oggetto selezionato da importare."
 
-#: includes/controller/Admin.php:3244
+#: includes/controller/Admin.php:3253
 msgid "Chyrp Lite content successfully imported!"
 msgstr "Contenuto chyrp Lite importato con successo!"
 
-#: includes/controller/Admin.php:3258 includes/controller/Admin.php:3353
-#: includes/controller/Admin.php:3398 includes/controller/Admin.php:3440
-#: includes/controller/Admin.php:3531 includes/controller/Admin.php:3662
+#: includes/controller/Admin.php:3267 includes/controller/Admin.php:3362
+#: includes/controller/Admin.php:3407 includes/controller/Admin.php:3449
+#: includes/controller/Admin.php:3540 includes/controller/Admin.php:3671
 msgid "You do not have sufficient privileges to toggle extensions."
 msgstr ""
 "Non si dispone di privilegi sufficienti per attivare o disattivare le "
 "estensioni."
 
-#: includes/controller/Admin.php:3403
+#: includes/controller/Admin.php:3412
 msgid "You are currently previewing a theme."
 msgstr "Stai visualizzando un anteprima di tema."
 
-#: includes/controller/Admin.php:3404
+#: includes/controller/Admin.php:3413
 msgid "Stop!"
 msgstr "Stop!"
 
-#: includes/controller/Admin.php:3451 includes/controller/Admin.php:3542
+#: includes/controller/Admin.php:3460 includes/controller/Admin.php:3551
 msgid "No Extension Specified"
 msgstr "Nessuna estensione specificata"
 
-#: includes/controller/Admin.php:3452
+#: includes/controller/Admin.php:3461
 msgid "You did not specify an extension to enable."
 msgstr "Non è stata specificata un'estensione da abilitare."
 
-#: includes/controller/Admin.php:3472 includes/controller/Admin.php:3494
-#: includes/controller/Admin.php:3565 includes/controller/Admin.php:3588
+#: includes/controller/Admin.php:3481 includes/controller/Admin.php:3503
+#: includes/controller/Admin.php:3574 includes/controller/Admin.php:3597
 msgid "Extension not found."
 msgstr "Estensione non trovata."
 
-#: includes/controller/Admin.php:3487
+#: includes/controller/Admin.php:3496
 msgid "Extension already enabled."
 msgstr "Estensione già abilitata."
 
-#: includes/controller/Admin.php:3514
+#: includes/controller/Admin.php:3523
 msgid "Extension enabled."
 msgstr "Estensione abilitata."
 
-#: includes/controller/Admin.php:3543
+#: includes/controller/Admin.php:3552
 msgid "You did not specify an extension to disable."
 msgstr "Non è stata specificata un'estensione da disabilitare."
 
-#: includes/controller/Admin.php:3581
+#: includes/controller/Admin.php:3590
 msgid "Extension already disabled."
 msgstr "Estensione già disabilitata."
 
-#: includes/controller/Admin.php:3604
+#: includes/controller/Admin.php:3613
 msgid "Extension disabled."
 msgstr "Estensione disabilitata."
 
-#: includes/controller/Admin.php:3618 includes/controller/Admin.php:3705
-#: includes/controller/Admin.php:3791 includes/controller/Admin.php:3927
-#: includes/controller/Admin.php:4005 includes/controller/Admin.php:4081
+#: includes/controller/Admin.php:3627 includes/controller/Admin.php:3714
+#: includes/controller/Admin.php:3800 includes/controller/Admin.php:3936
+#: includes/controller/Admin.php:4014 includes/controller/Admin.php:4090
 msgid "You do not have sufficient privileges to change settings."
 msgstr ""
 "Non si dispone di privilegi sufficienti per modificare le impostazioni."
 
-#: includes/controller/Admin.php:3629
+#: includes/controller/Admin.php:3638
 msgid "No Theme Specified"
 msgstr "Nessun tema specificato"
 
-#: includes/controller/Admin.php:3630
+#: includes/controller/Admin.php:3639
 msgid "You did not specify which theme to select."
 msgstr "Non è stato specificato quale tema selezionare."
 
-#: includes/controller/Admin.php:3648
+#: includes/controller/Admin.php:3657
 msgid "Theme changed."
 msgstr "Il tema è stato cambiato."
 
-#: includes/controller/Admin.php:3672
+#: includes/controller/Admin.php:3681
 msgid "Preview stopped."
 msgstr "Anteprima interrotta."
 
-#: includes/controller/Admin.php:3691
+#: includes/controller/Admin.php:3700
 msgid "Preview started."
 msgstr "Anteprima avviata."
 
-#: includes/controller/Admin.php:3743
+#: includes/controller/Admin.php:3752
 msgid "Invalid canonical URL."
 msgstr "URL canonico non valido."
 
-#: includes/controller/Admin.php:3777 includes/controller/Admin.php:3913
-#: includes/controller/Admin.php:3991 includes/controller/Admin.php:4067
+#: includes/controller/Admin.php:3786 includes/controller/Admin.php:3922
+#: includes/controller/Admin.php:4000 includes/controller/Admin.php:4076
 msgid "Settings updated."
 msgstr "Impostazioni aggiornate."
 
-#: includes/controller/Admin.php:3838
+#: includes/controller/Admin.php:3847
 msgid "Atom"
 msgstr ""
 
-#: includes/controller/Admin.php:3842
+#: includes/controller/Admin.php:3851
 msgid "RSS"
 msgstr ""
 
-#: includes/controller/Admin.php:3846
+#: includes/controller/Admin.php:3855
 msgid "JSON"
 msgstr ""
 
-#: includes/controller/Admin.php:4031
+#: includes/controller/Admin.php:4040
 msgid "My Awesome Homepage"
 msgstr "La mia favolosa homepage"
 
-#: includes/controller/Admin.php:4032
+#: includes/controller/Admin.php:4041
 msgid "Nothing here yet!"
 msgstr "Non c'è ancora niente!"
 
-#: includes/controller/Admin.php:4040
+#: includes/controller/Admin.php:4049
 msgid "Page created."
 msgstr "Pagina creata."
 
-#: includes/controller/Admin.php:4061
+#: includes/controller/Admin.php:4070
 msgid "Clean URLs have been disabled because URL rewriting is not active."
 msgstr ""
 "Gli URL puliti sono stati disabilitati perché la riscrittura degli URL non è "
 "attiva."
 
-#: includes/controller/Admin.php:4145
+#: includes/controller/Admin.php:4154
 msgid "Help"
 msgstr "Aiuto"
 
-#: includes/controller/Admin.php:4184
+#: includes/controller/Admin.php:4193
 msgid "Write"
 msgstr "Scrivi"
 
-#: includes/controller/Admin.php:4189
+#: includes/controller/Admin.php:4198
 msgid "Manage"
 msgstr "Gestisci"
 
-#: includes/controller/Admin.php:4194
+#: includes/controller/Admin.php:4203
 msgid "Settings"
 msgstr "Impostazioni"
 
-#: includes/controller/Admin.php:4199
+#: includes/controller/Admin.php:4208
 msgid "Extend"
 msgstr "Estendi"
 
-#: includes/controller/Admin.php:4210
+#: includes/controller/Admin.php:4219
 msgid "Page"
 msgstr "Pagina"
 
-#: includes/controller/Admin.php:4250
+#: includes/controller/Admin.php:4259
 msgid "Posts"
 msgstr "Post"
 
-#: includes/controller/Admin.php:4262
+#: includes/controller/Admin.php:4271
 msgid "Pages"
 msgstr "Pagine"
 
-#: includes/controller/Admin.php:4274 includes/controller/Admin.php:4345
+#: includes/controller/Admin.php:4283 includes/controller/Admin.php:4354
 msgid "Users"
 msgstr "Utenti"
 
-#: includes/controller/Admin.php:4287
+#: includes/controller/Admin.php:4296
 msgid "Groups"
 msgstr "Gruppi"
 
-#: includes/controller/Admin.php:4300
+#: includes/controller/Admin.php:4309
 msgid "Uploads"
 msgstr "Caricamenti"
 
-#: includes/controller/Admin.php:4312
+#: includes/controller/Admin.php:4321
 msgid "Caches"
 msgstr ""
 
-#: includes/controller/Admin.php:4322
+#: includes/controller/Admin.php:4331
 msgid "Import"
 msgstr "Importa"
 
-#: includes/controller/Admin.php:4325
+#: includes/controller/Admin.php:4334
 msgid "Export"
 msgstr "Esporta"
 
-#: includes/controller/Admin.php:4343
+#: includes/controller/Admin.php:4352
 msgid "General"
 msgstr "Generale"
 
-#: includes/controller/Admin.php:4344
+#: includes/controller/Admin.php:4353
 msgid "Content"
 msgstr "Contenuto"
 
-#: includes/controller/Admin.php:4346
+#: includes/controller/Admin.php:4355
 msgid "Routes"
 msgstr "Percorso"
 
-#: includes/controller/Admin.php:4367
+#: includes/controller/Admin.php:4376
 msgid "Modules"
 msgstr "Moduli"
 
-#: includes/controller/Admin.php:4368
+#: includes/controller/Admin.php:4377
 msgid "Feathers"
 msgstr "Feather"
 
-#: includes/controller/Admin.php:4369
+#: includes/controller/Admin.php:4378
 msgid "Themes"
 msgstr "Temi"
 
@@ -1295,78 +1295,78 @@ msgstr ""
 "Il file caricato supera la dimensione massima di %d megabyte consentiti da "
 "questo sito."
 
-#: includes/helpers.php:3939
+#: includes/helpers.php:3957
 #, php-format
 msgid "JSON encoding error: %s"
 msgstr "Errore di codifica JSON: %s"
 
-#: includes/helpers.php:3969
+#: includes/helpers.php:3987
 #, php-format
 msgid "JSON decoding error: %s"
 msgstr "Errore di decodifica JSON: %s"
 
-#: includes/helpers.php:4060
+#: includes/helpers.php:4078
 msgid "Failed to create Zip archive."
 msgstr "Impossibile creare l'archivio Zip."
 
-#: includes/helpers.php:4170
+#: includes/helpers.php:4188
 #, php-format
 msgid "Activate your account at %s"
 msgstr "Attiva il tuo account %s"
 
-#: includes/helpers.php:4171 includes/helpers.php:4213
-#: includes/helpers.php:4251
+#: includes/helpers.php:4189 includes/helpers.php:4231
+#: includes/helpers.php:4269
 #, php-format
 msgid "Hello, %s."
 msgstr "Ciao, %s."
 
-#: includes/helpers.php:4174 includes/helpers.php:4254
+#: includes/helpers.php:4192 includes/helpers.php:4272
 msgid "You are receiving this message because you registered a new account."
 msgstr "Si riceve questo messaggio perché è stato registrato un nuovo account."
 
-#: includes/helpers.php:4177
+#: includes/helpers.php:4195
 msgid "Visit this link to activate your account:"
 msgstr "Visita questo link per attivare il tuo account:"
 
-#: includes/helpers.php:4212
+#: includes/helpers.php:4230
 #, php-format
 msgid "Reset your password at %s"
 msgstr "Reimpostare la password per %s"
 
-#: includes/helpers.php:4216
+#: includes/helpers.php:4234
 msgid "You are receiving this message because you requested a new password."
 msgstr ""
 "Si riceve questo messaggio perché è stata richiesta una nuova password."
 
-#: includes/helpers.php:4219
+#: includes/helpers.php:4237
 msgid "Visit this link to reset your password:"
 msgstr "Visita questo link per reimpostare la password:"
 
-#: includes/helpers.php:4250
+#: includes/helpers.php:4268
 #, php-format
 msgid "Welcome to %s"
 msgstr "Benvenuto su %s"
 
-#: includes/helpers.php:4257
+#: includes/helpers.php:4275
 msgid "Visit this link to log in:"
 msgstr "Visita questo link per accedere:"
 
-#: includes/helpers.php:4288
+#: includes/helpers.php:4306
 #, php-format
 msgid "New user at %s"
 msgstr "Nuovo utente a %s"
 
-#: includes/helpers.php:4289
+#: includes/helpers.php:4307
 msgid "Hello, administrator."
 msgstr "Salve, amministratore."
 
-#: includes/helpers.php:4292
+#: includes/helpers.php:4310
 msgid ""
 "You are receiving this message because a new user account was registered."
 msgstr ""
 "Ricevi questo messaggio perché è stato registrato un nuovo account utente."
 
-#: includes/helpers.php:4295
+#: includes/helpers.php:4313
 msgid "Visit this link to activate the user account:"
 msgstr "Visita questo link per attivare l'account utente:"
 
@@ -1547,7 +1547,7 @@ msgstr "Elimina caricamenti"
 msgid "Manage Caches"
 msgstr "Gestione delle cache"
 
-#: includes/model/Page.php:484 includes/model/Post.php:1101
+#: includes/model/Page.php:486 includes/model/Post.php:1090
 msgid "[Guest]"
 msgstr "[Ospite]"
 

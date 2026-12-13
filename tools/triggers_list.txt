@@ -299,13 +299,13 @@ Arguments:
 before_export
 -------------
 Called from:
-	includes/controller/Admin.php on line 2623
+	includes/controller/Admin.php on line 2635
 
 
 import_chyrp_group
 ------------------
 Called from:
-	includes/controller/Admin.php on line 3086
+	includes/controller/Admin.php on line 3106
 
 Arguments:
 	$group
@@ -314,7 +314,7 @@ Arguments:
 import_chyrp_user
 -----------------
 Called from:
-	includes/controller/Admin.php on line 3124
+	includes/controller/Admin.php on line 3144
 
 Arguments:
 	$user
@@ -323,7 +323,7 @@ Arguments:
 import_chyrp_post
 -----------------
 Called from:
-	includes/controller/Admin.php on line 3177
+	includes/controller/Admin.php on line 3197
 
 Arguments:
 	$entry
@@ -333,7 +333,7 @@ Arguments:
 import_chyrp_page
 -----------------
 Called from:
-	includes/controller/Admin.php on line 3226
+	includes/controller/Admin.php on line 3246
 
 Arguments:
 	$entry
@@ -343,7 +343,7 @@ Arguments:
 import
 ------
 Called from:
-	includes/controller/Admin.php on line 3230
+	includes/controller/Admin.php on line 3250
 
 Arguments:
 	$imports
@@ -352,13 +352,13 @@ Arguments:
 preview_theme_stopped
 ---------------------
 Called from:
-	includes/controller/Admin.php on line 3658
+	includes/controller/Admin.php on line 3678
 
 
 preview_theme_started
 ---------------------
 Called from:
-	includes/controller/Admin.php on line 3677
+	includes/controller/Admin.php on line 3697
 
 
 parse_route_main
@@ -379,31 +379,31 @@ Called from:
 user_registering
 ----------------
 Called from:
-	includes/controller/Main.php on line 916
+	includes/controller/Main.php on line 918
 
 
 user_authenticating
 -------------------
 Called from:
-	includes/controller/Main.php on line 1062
+	includes/controller/Main.php on line 1064
 
 
 user_updating
 -------------
 Called from:
-	includes/controller/Main.php on line 1193
+	includes/controller/Main.php on line 1198
 
 
 user_resetting_password
 -----------------------
 Called from:
-	includes/controller/Main.php on line 1340
+	includes/controller/Main.php on line 1350
 
 
 feed_item
 ---------
 Called from:
-	includes/controller/Main.php on line 1491
+	includes/controller/Main.php on line 1501
 
 Arguments:
 	$post
@@ -460,7 +460,7 @@ Called from:
 correspond_activate_account
 ---------------------------
 Called from:
-	includes/helpers.php on line 4162
+	includes/helpers.php on line 4180
 
 Arguments:
 	$user
@@ -470,7 +470,7 @@ Arguments:
 correspond_reset_password
 -------------------------
 Called from:
-	includes/helpers.php on line 4204
+	includes/helpers.php on line 4222
 
 Arguments:
 	$user
@@ -480,7 +480,7 @@ Arguments:
 correspond_acknowledge_user
 ---------------------------
 Called from:
-	includes/helpers.php on line 4242
+	includes/helpers.php on line 4260
 
 Arguments:
 	$user
@@ -490,7 +490,7 @@ Arguments:
 correspond_admin_activation
 ---------------------------
 Called from:
-	includes/helpers.php on line 4280
+	includes/helpers.php on line 4298
 
 Arguments:
 	$user
@@ -525,7 +525,7 @@ Arguments:
 add_page
 --------
 Called from:
-	includes/model/Page.php on line 157
+	includes/model/Page.php on line 159
 
 Arguments:
 	$page
@@ -534,7 +534,7 @@ Arguments:
 update_page
 -----------
 Called from:
-	includes/model/Page.php on line 269
+	includes/model/Page.php on line 271
 
 Arguments:
 	$page
@@ -544,7 +544,7 @@ Arguments:
 add_post
 --------
 Called from:
-	includes/model/Post.php on line 329
+	includes/model/Post.php on line 318
 
 Arguments:
 	$post
@@ -554,7 +554,7 @@ Arguments:
 publish_post
 ------------
 Called from:
-	includes/model/Post.php on line 462
+	includes/model/Post.php on line 451
 
 Arguments:
 	$post
@@ -565,7 +565,7 @@ Arguments:
 update_post
 -----------
 Called from:
-	includes/model/Post.php on line 464
+	includes/model/Post.php on line 453
 
 Arguments:
 	$post
@@ -684,7 +684,7 @@ Arguments:
 comments_false_positives
 ------------------------
 Called from:
-	modules/comments/comments.php on line 768
+	modules/comments/comments.php on line 781
 
 Arguments:
 	$false_positives
@@ -693,7 +693,7 @@ Arguments:
 comments_false_negatives
 ------------------------
 Called from:
-	modules/comments/comments.php on line 771
+	modules/comments/comments.php on line 784
 
 Arguments:
 	$false_negatives
@@ -702,9 +702,9 @@ Arguments:
 comments_feed_item
 ------------------
 Called from:
-	modules/comments/comments.php on line 1382
-	modules/comments/comments.php on line 1454
-	modules/comments/comments.php on line 1526
+	modules/comments/comments.php on line 1411
+	modules/comments/comments.php on line 1483
+	modules/comments/comments.php on line 1555
 
 Arguments:
 	$comment
@@ -714,7 +714,7 @@ Arguments:
 correspond_site_new_comment
 ---------------------------
 Called from:
-	modules/comments/comments.php on line 1864
+	modules/comments/comments.php on line 1893
 
 Arguments:
 	$comment
@@ -723,7 +723,7 @@ Arguments:
 correspond_user_new_comment
 ---------------------------
 Called from:
-	modules/comments/comments.php on line 1892
+	modules/comments/comments.php on line 1921
 
 Arguments:
 	$comment
@@ -733,7 +733,7 @@ Arguments:
 correspond_peer_new_comment
 ---------------------------
 Called from:
-	modules/comments/comments.php on line 1925
+	modules/comments/comments.php on line 1954
 
 Arguments:
 	$comment
@@ -744,7 +744,7 @@ Arguments:
 add_comment
 -----------
 Called from:
-	modules/comments/model/Comment.php on line 296
+	modules/comments/model/Comment.php on line 290
 
 Arguments:
 	$comment
@@ -753,7 +753,7 @@ Arguments:
 update_comment
 --------------
 Called from:
-	modules/comments/model/Comment.php on line 401
+	modules/comments/model/Comment.php on line 395
 
 Arguments:
 	$comment
@@ -763,7 +763,7 @@ Arguments:
 add_like
 --------
 Called from:
-	modules/likes/model/Like.php on line 77
+	modules/likes/model/Like.php on line 74
 
 Arguments:
 	$new
@@ -772,7 +772,7 @@ Arguments:
 like_post
 ---------
 Called from:
-	modules/likes/model/Like.php on line 143
+	modules/likes/model/Like.php on line 140
 
 Arguments:
 	$post_id
@@ -781,7 +781,7 @@ Arguments:
 unlike_post
 -----------
 Called from:
-	modules/likes/model/Like.php on line 165
+	modules/likes/model/Like.php on line 162
 
 Arguments:
 	$post_id
@@ -865,7 +865,7 @@ Arguments:
 add_pingback
 ------------
 Called from:
-	modules/pingable/model/Pingback.php on line 77
+	modules/pingable/model/Pingback.php on line 74
 
 Arguments:
 	$new
@@ -874,7 +874,7 @@ Arguments:
 update_pingback
 ---------------
 Called from:
-	modules/pingable/model/Pingback.php on line 118
+	modules/pingable/model/Pingback.php on line 115
 
 Arguments:
 	$pingback
@@ -884,12 +884,12 @@ Arguments:
 user_controls
 -------------
 Called from:
-	themes/akarui/forms/user/controls.twig on line 17
-	themes/blossom/forms/user/controls.twig on line 18
-	themes/sparrow/forms/user/controls.twig on line 18
-	themes/topaz/forms/user/controls.twig on line 18
-	themes/umbra/forms/user/controls.twig on line 18
-	themes/virgula/forms/user/controls.twig on line 17
+	themes/akarui/forms/user/controls.twig on line 19
+	themes/blossom/forms/user/controls.twig on line 20
+	themes/sparrow/forms/user/controls.twig on line 20
+	themes/topaz/forms/user/controls.twig on line 20
+	themes/umbra/forms/user/controls.twig on line 20
+	themes/virgula/forms/user/controls.twig on line 19
 
 
 user_login
@@ -930,10 +930,10 @@ end_main
 Called from:
 	themes/akarui/layouts/default.twig on line 94
 	themes/blossom/layouts/default.twig on line 52
-	themes/sparrow/layouts/default.twig on line 110
+	themes/sparrow/layouts/default.twig on line 115
 	themes/topaz/layouts/default.twig on line 48
-	themes/umbra/layouts/default.twig on line 104
-	themes/virgula/layouts/default.twig on line 94
+	themes/umbra/layouts/default.twig on line 109
+	themes/virgula/layouts/default.twig on line 96
 
 
 end_content
@@ -941,10 +941,10 @@ end_content
 Called from:
 	themes/akarui/layouts/default.twig on line 96
 	themes/blossom/layouts/default.twig on line 58
-	themes/sparrow/layouts/default.twig on line 118
+	themes/sparrow/layouts/default.twig on line 123
 	themes/topaz/layouts/default.twig on line 57
-	themes/umbra/layouts/default.twig on line 112
-	themes/virgula/layouts/default.twig on line 96
+	themes/umbra/layouts/default.twig on line 117
+	themes/virgula/layouts/default.twig on line 98
 
 
 
@@ -969,7 +969,7 @@ Arguments:
 related_posts
 -------------
 Called from:
-	includes/class/Theme.php on line 240
+	includes/class/Theme.php on line 241
 
 Target:
 	$ids
@@ -982,7 +982,7 @@ Arguments:
 admin_stylesheets
 -----------------
 Called from:
-	includes/class/Theme.php on line 293
+	includes/class/Theme.php on line 294
 
 Target:
 	$stylesheets
@@ -991,7 +991,7 @@ Target:
 stylesheets
 -----------
 Called from:
-	includes/class/Theme.php on line 324
+	includes/class/Theme.php on line 325
 
 Target:
 	$stylesheets
@@ -1000,7 +1000,7 @@ Target:
 admin_scripts
 -------------
 Called from:
-	includes/class/Theme.php on line 354
+	includes/class/Theme.php on line 355
 
 Target:
 	$scripts
@@ -1009,7 +1009,7 @@ Target:
 scripts
 -------
 Called from:
-	includes/class/Theme.php on line 385
+	includes/class/Theme.php on line 386
 
 Target:
 	$scripts
@@ -1018,7 +1018,7 @@ Target:
 admin_links
 -----------
 Called from:
-	includes/class/Theme.php on line 440
+	includes/class/Theme.php on line 441
 
 Target:
 	$links
@@ -1027,7 +1027,7 @@ Target:
 links
 -----
 Called from:
-	includes/class/Theme.php on line 461
+	includes/class/Theme.php on line 462
 
 Target:
 	$links
@@ -1050,7 +1050,7 @@ post_options
 ------------
 Called from:
 	includes/controller/Admin.php on line 255
-	includes/controller/Admin.php on line 354
+	includes/controller/Admin.php on line 357
 
 Target:
 	$options
@@ -1063,7 +1063,7 @@ Arguments:
 edit_post_options
 -----------------
 Called from:
-	includes/controller/Admin.php on line 353
+	includes/controller/Admin.php on line 356
 
 Target:
 	$options
@@ -1076,7 +1076,7 @@ Arguments:
 posts_export
 ------------
 Called from:
-	includes/controller/Admin.php on line 2743
+	includes/controller/Admin.php on line 2759
 
 Target:
 	$posts_atom
@@ -1088,7 +1088,7 @@ Arguments:
 pages_export
 ------------
 Called from:
-	includes/controller/Admin.php on line 2846
+	includes/controller/Admin.php on line 2863
 
 Target:
 	$pages_atom
@@ -1100,7 +1100,7 @@ Arguments:
 export
 ------
 Called from:
-	includes/controller/Admin.php on line 2932
+	includes/controller/Admin.php on line 2952
 
 Target:
 	$exports
@@ -1109,7 +1109,7 @@ Target:
 before_import
 -------------
 Called from:
-	includes/controller/Admin.php on line 3048
+	includes/controller/Admin.php on line 3068
 
 Target:
 	$imports
@@ -1118,7 +1118,7 @@ Target:
 write_nav
 ---------
 Called from:
-	includes/controller/Admin.php on line 4215
+	includes/controller/Admin.php on line 4235
 
 Target:
 	$write
@@ -1127,7 +1127,7 @@ Target:
 manage_nav
 ----------
 Called from:
-	includes/controller/Admin.php on line 4308
+	includes/controller/Admin.php on line 4328
 
 Target:
 	$manage
@@ -1136,7 +1136,7 @@ Target:
 settings_nav
 ------------
 Called from:
-	includes/controller/Admin.php on line 4338
+	includes/controller/Admin.php on line 4358
 
 Target:
 	$settings
@@ -1145,7 +1145,7 @@ Target:
 extend_nav
 ----------
 Called from:
-	includes/controller/Admin.php on line 4361
+	includes/controller/Admin.php on line 4381
 
 Target:
 	$extend
@@ -1154,7 +1154,7 @@ Target:
 twig_context_admin
 ------------------
 Called from:
-	includes/controller/Admin.php on line 4457
+	includes/controller/Admin.php on line 4477
 
 Target:
 	$this->context
@@ -1164,7 +1164,7 @@ markup_page_title
 -----------------
 Called from:
 	includes/controller/Ajax.php on line 261
-	includes/model/Page.php on line 366
+	includes/model/Page.php on line 368
 
 Target:
 	$content
@@ -1174,7 +1174,7 @@ markup_title
 ------------
 Called from:
 	includes/controller/Ajax.php on line 261
-	includes/model/Page.php on line 366
+	includes/model/Page.php on line 368
 
 Target:
 	$content
@@ -1184,7 +1184,7 @@ markup_page_text
 ----------------
 Called from:
 	includes/controller/Ajax.php on line 265
-	includes/model/Page.php on line 367
+	includes/model/Page.php on line 369
 
 Target:
 	$content
@@ -1194,9 +1194,9 @@ markup_text
 -----------
 Called from:
 	includes/controller/Ajax.php on line 265
-	includes/model/Page.php on line 367
-	modules/comments/comments.php on line 1133
-	modules/comments/model/Comment.php on line 623
+	includes/model/Page.php on line 369
+	modules/comments/comments.php on line 1162
+	modules/comments/model/Comment.php on line 622
 
 Target:
 	$content
@@ -1205,7 +1205,7 @@ Target:
 twig_context_main
 -----------------
 Called from:
-	includes/controller/Main.php on line 1614
+	includes/controller/Main.php on line 1624
 
 Target:
 	$this->context
@@ -1241,7 +1241,7 @@ Arguments:
 send_mail
 ---------
 Called from:
-	includes/helpers.php on line 4140
+	includes/helpers.php on line 4158
 
 Target:
 	$function
@@ -1322,7 +1322,7 @@ Target:
 page
 ----
 Called from:
-	includes/model/Page.php on line 60
+	includes/model/Page.php on line 62
 
 Target:
 	$this
@@ -1331,7 +1331,7 @@ Target:
 before_add_page
 ---------------
 Called from:
-	includes/model/Page.php on line 154
+	includes/model/Page.php on line 156
 
 Target:
 	$new_values
@@ -1340,7 +1340,7 @@ Target:
 before_update_page
 ------------------
 Called from:
-	includes/model/Page.php on line 251
+	includes/model/Page.php on line 253
 
 Target:
 	$new_values
@@ -1349,7 +1349,7 @@ Target:
 filter_page
 -----------
 Called from:
-	includes/model/Page.php on line 361
+	includes/model/Page.php on line 363
 
 Target:
 	$this
@@ -1358,7 +1358,7 @@ Target:
 post
 ----
 Called from:
-	includes/model/Post.php on line 143
+	includes/model/Post.php on line 140
 
 Target:
 	$this
@@ -1367,7 +1367,7 @@ Target:
 before_add_post
 ---------------
 Called from:
-	includes/model/Post.php on line 297
+	includes/model/Post.php on line 286
 
 Target:
 	$new_values
@@ -1376,7 +1376,7 @@ Target:
 before_add_post_attributes
 --------------------------
 Called from:
-	includes/model/Post.php on line 301
+	includes/model/Post.php on line 290
 
 Target:
 	$attributes
@@ -1385,7 +1385,7 @@ Target:
 before_update_post
 ------------------
 Called from:
-	includes/model/Post.php on line 407
+	includes/model/Post.php on line 396
 
 Target:
 	$new_values
@@ -1394,7 +1394,7 @@ Target:
 before_update_post_attributes
 -----------------------------
 Called from:
-	includes/model/Post.php on line 416
+	includes/model/Post.php on line 405
 
 Target:
 	$attributes
@@ -1403,7 +1403,7 @@ Target:
 title_from_excerpt
 ------------------
 Called from:
-	includes/model/Post.php on line 773
+	includes/model/Post.php on line 762
 
 Target:
 	$excerpt
@@ -1412,7 +1412,7 @@ Target:
 title
 -----
 Called from:
-	includes/model/Post.php on line 798
+	includes/model/Post.php on line 787
 
 Target:
 	$title
@@ -1424,7 +1424,7 @@ Arguments:
 excerpt
 -------
 Called from:
-	includes/model/Post.php on line 817
+	includes/model/Post.php on line 806
 
 Target:
 	$excerpt
@@ -1436,7 +1436,7 @@ Arguments:
 feed_content
 ------------
 Called from:
-	includes/model/Post.php on line 836
+	includes/model/Post.php on line 825
 
 Target:
 	$feed_content
@@ -1448,7 +1448,7 @@ Arguments:
 filter_post
 -----------
 Called from:
-	includes/model/Post.php on line 922
+	includes/model/Post.php on line 911
 
 Target:
 	$this
@@ -1511,8 +1511,8 @@ Target:
 markup_comment_text
 -------------------
 Called from:
-	modules/comments/comments.php on line 1133
-	modules/comments/model/Comment.php on line 623
+	modules/comments/comments.php on line 1162
+	modules/comments/model/Comment.php on line 622
 
 Target:
 	$content
@@ -1521,7 +1521,7 @@ Target:
 comment
 -------
 Called from:
-	modules/comments/model/Comment.php on line 59
+	modules/comments/model/Comment.php on line 56
 
 Target:
 	$this
@@ -1530,7 +1530,7 @@ Target:
 comment_is_spam
 ---------------
 Called from:
-	modules/comments/model/Comment.php on line 137
+	modules/comments/model/Comment.php on line 131
 
 Target:
 	$spam
@@ -1542,7 +1542,7 @@ Arguments:
 filter_comment
 --------------
 Called from:
-	modules/comments/model/Comment.php on line 616
+	modules/comments/model/Comment.php on line 615
 
 Target:
 	$this

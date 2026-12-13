@@ -12,7 +12,11 @@ msgstr ""
 "X-Generator: Poedit 3.6\n"
 
 #. This file is distributed under the same license as the Chyrp Lite package.
-#: themes/virgula/content/comment.twig:5
+#: themes/virgula/content/comment.twig:4
+msgid "Permanent link to this comment"
+msgstr "Permanente link naar deze opmerking"
+
+#: themes/virgula/content/comment.twig:10
 msgid "This comment is awaiting moderation."
 msgstr "Deze opmerking is in afwachting van moderatie."
 
@@ -21,45 +25,44 @@ msgstr "Deze opmerking is in afwachting van moderatie."
 #: themes/virgula/feathers/text.twig:6 themes/virgula/feathers/uploader.twig:6
 #: themes/virgula/feathers/video.twig:6 themes/virgula/pages/archive.twig:19
 #: themes/virgula/pages/index.twig:13 themes/virgula/pages/index.twig:32
-#: themes/virgula/pages/page.twig:7 themes/virgula/pages/page.twig:18
+#: themes/virgula/pages/page.twig:7 themes/virgula/pages/page.twig:20
 #: themes/virgula/pages/search.twig:16 themes/virgula/pages/search.twig:27
 #, php-format
 msgid "Permanent link to &#8220;%s&#8221;"
 msgstr "Permalink naar &#8220;%s&#8221;"
 
-#: themes/virgula/content/post.twig:8
+#: themes/virgula/content/post.twig:10
 #, php-format
 msgid "Drafted on %s."
 msgstr "Concept gemaakt op %s."
 
-#: themes/virgula/content/post.twig:10
+#: themes/virgula/content/post.twig:12
 #, php-format
 msgid "Scheduled for %s."
 msgstr "Geagendeerd voor %s."
 
-#: themes/virgula/content/post.twig:12
+#: themes/virgula/content/post.twig:14
 #, php-format
 msgid "Pinned on %s."
 msgstr "Gepind op %s."
 
-#: themes/virgula/content/post.twig:14
+#: themes/virgula/content/post.twig:16
 #, php-format
 msgid "Posted on %s."
 msgstr "Geplaatst op %s."
 
-#: themes/virgula/content/post.twig:19 themes/virgula/pages/view.twig:12
+#: themes/virgula/content/post.twig:21 themes/virgula/pages/view.twig:12
 msgid "[Untitled]"
 msgstr "[Zonder titel]"
 
-#: themes/virgula/content/post.twig:21
+#: themes/virgula/content/post.twig:23
 #, php-format
 msgid "Filed in %s."
 msgstr "Opgeslagen in %s."
 
-#: themes/virgula/content/post.twig:26
-#, php-format
-msgid "Tagged with %s."
-msgstr "Getagged met %s."
+#: themes/virgula/content/post.twig:34
+msgid "Tagged with:"
+msgstr "Getagged met:"
 
 #: themes/virgula/feathers/audio.twig:10 themes/virgula/feathers/link.twig:7
 #: themes/virgula/feathers/photo.twig:13 themes/virgula/feathers/quote.twig:9
@@ -243,7 +246,7 @@ msgstr "Virgula"
 
 #: themes/virgula/info.php:6
 msgid "A high-contrast theme for Chyrp Lite."
-msgstr "Een hoog-contrast thema voor Chyrp Lite"
+msgstr "Een hoog-contrast thema voor Chyrp Lite."
 
 #: themes/virgula/layouts/default.twig:7
 #, php-format
@@ -282,11 +285,11 @@ msgstr "Log uit"
 msgid "Search this blog"
 msgstr "Doorzoek deze Blog"
 
-#: themes/virgula/layouts/default.twig:89
+#: themes/virgula/layouts/default.twig:90
 msgid "Find"
 msgstr "Vind"
 
-#: themes/virgula/layouts/default.twig:103
+#: themes/virgula/layouts/default.twig:105
 #, php-format
 msgid "Called from %s on line %d at %s seconds."
 msgstr "Aangeroepen vanuit %s op regel %d bij %s seconden."
@@ -364,12 +367,12 @@ msgstr "Pagina's"
 msgid "More posts&hellip;"
 msgstr "Meer blogposts&hellip;"
 
-#: themes/virgula/pages/page.twig:11 themes/virgula/pages/search.twig:20
+#: themes/virgula/pages/page.twig:13 themes/virgula/pages/search.twig:20
 #, php-format
 msgid "Updated on %s."
 msgstr "Bijgewerkt op %s."
 
-#: themes/virgula/pages/page.twig:13 themes/virgula/pages/search.twig:22
+#: themes/virgula/pages/page.twig:15 themes/virgula/pages/search.twig:22
 #, php-format
 msgid "Created on %s."
 msgstr "Gemaakt op %s."

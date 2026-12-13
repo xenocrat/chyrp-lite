@@ -131,18 +131,18 @@ msgid "Status"
 msgstr "Stato"
 
 #: modules/comments/admin/pages/edit_comment.twig:50
-#: modules/comments/comments.php:796
+#: modules/comments/comments.php:807
 msgid "Approved"
 msgstr "Approvato"
 
 #: modules/comments/admin/pages/edit_comment.twig:52
-#: modules/comments/comments.php:797
+#: modules/comments/comments.php:808
 msgid "Denied"
 msgstr "Negato"
 
 #: modules/comments/admin/pages/edit_comment.twig:54
 #: modules/comments/admin/pages/manage_spam.twig:16
-#: modules/comments/comments.php:798
+#: modules/comments/comments.php:809
 msgid "Spam"
 msgstr "Spam"
 
@@ -159,8 +159,8 @@ msgid "Manage Comments"
 msgstr "Gestisci commenti"
 
 #: modules/comments/admin/pages/manage_comments.twig:16
-#: modules/comments/comments.php:866 modules/comments/comments.php:904
-#: modules/comments/comments.php:921 modules/comments/info.php:3
+#: modules/comments/comments.php:877 modules/comments/comments.php:921
+#: modules/comments/comments.php:938 modules/comments/info.php:3
 msgid "Comments"
 msgstr "Commenti"
 
@@ -243,212 +243,212 @@ msgstr "Usa HTML nei commenti"
 msgid "Please enter an ID to find a comment."
 msgstr "Si prega di inserire un ID per trovare un commento."
 
-#: modules/comments/comments.php:132
+#: modules/comments/comments.php:140
 msgid "Most commented on posts"
 msgstr "I post più commentati"
 
-#: modules/comments/comments.php:168
+#: modules/comments/comments.php:176
 msgid "An ID is required to add a comment."
 msgstr "Per aggiungere un commento è necessario un ID."
 
-#: modules/comments/comments.php:182
+#: modules/comments/comments.php:191
 msgid "You cannot comment on this post."
 msgstr "Non puoi commentare questo post."
 
-#: modules/comments/comments.php:188 modules/comments/comments.php:315
+#: modules/comments/comments.php:197 modules/comments/comments.php:324
 msgid "Message can't be blank."
 msgstr "Il messaggio non può essere vuoto."
 
-#: modules/comments/comments.php:194 modules/comments/comments.php:321
+#: modules/comments/comments.php:203 modules/comments/comments.php:330
 msgid "Author can't be blank."
 msgstr "La casella dell'autore non può essere vuota."
 
-#: modules/comments/comments.php:200 modules/comments/comments.php:327
+#: modules/comments/comments.php:209 modules/comments/comments.php:336
 msgid "Email address can't be blank."
 msgstr "La casella dell'indirizzo email non può essere vuota."
 
-#: modules/comments/comments.php:206 modules/comments/comments.php:333
+#: modules/comments/comments.php:215 modules/comments/comments.php:342
 msgid "Invalid email address."
 msgstr "Indirizzo email non valido."
 
-#: modules/comments/comments.php:212 modules/comments/comments.php:339
+#: modules/comments/comments.php:221 modules/comments/comments.php:348
 msgid "Invalid website URL."
 msgstr "URL del sito web non valido."
 
-#: modules/comments/comments.php:221
+#: modules/comments/comments.php:230
 msgid "Incorrect captcha response."
 msgstr "Risposta Captcha errata."
 
-#: modules/comments/comments.php:253
+#: modules/comments/comments.php:262
 msgid "Comment added."
 msgstr "Commento aggiunto."
 
-#: modules/comments/comments.php:254
+#: modules/comments/comments.php:263
 msgid "Your comment is awaiting moderation."
 msgstr "Questo commento è in attesa di verifica da un moderatore."
 
-#: modules/comments/comments.php:271
+#: modules/comments/comments.php:280
 msgid "An ID is required to update a comment."
 msgstr "Per aggiornare un commento è necessario un ID."
 
-#: modules/comments/comments.php:280 modules/comments/comments.php:413
-#: modules/comments/comments.php:443 modules/comments/comments.php:483
-#: modules/comments/comments.php:1000 modules/comments/comments.php:1033
-#: modules/comments/comments.php:1069
+#: modules/comments/comments.php:289 modules/comments/comments.php:422
+#: modules/comments/comments.php:452 modules/comments/comments.php:492
+#: modules/comments/comments.php:1021 modules/comments/comments.php:1027
+#: modules/comments/comments.php:1060 modules/comments/comments.php:1096
 msgid "Comment not found."
 msgstr "Il commento non è stato trovato."
 
-#: modules/comments/comments.php:286 modules/comments/comments.php:419
-#: modules/comments/comments.php:1039
+#: modules/comments/comments.php:295 modules/comments/comments.php:428
+#: modules/comments/comments.php:1066
 msgid "You do not have sufficient privileges to edit this comment."
 msgstr ""
 "Non si dispone di privilegi sufficienti per modificare questo commento."
 
-#: modules/comments/comments.php:293
+#: modules/comments/comments.php:302
 msgid "You cannot specify the status of a comment."
 msgstr "Non puoi specificare lo stato di un commento."
 
-#: modules/comments/comments.php:299
+#: modules/comments/comments.php:308
 msgid "You cannot specify the timestamp of a comment."
 msgstr "Non puoi specificare il timestamp di un commento."
 
-#: modules/comments/comments.php:357
+#: modules/comments/comments.php:366
 msgid "Comment updated."
 msgstr "Commento aggiornato."
 
-#: modules/comments/comments.php:401 modules/comments/comments.php:1021
+#: modules/comments/comments.php:410 modules/comments/comments.php:1048
 msgid "An ID is required to edit a comment."
 msgstr "Per modificare un commento è necessario un ID."
 
-#: modules/comments/comments.php:434 modules/comments/comments.php:471
-#: modules/comments/comments.php:1060
+#: modules/comments/comments.php:443 modules/comments/comments.php:480
+#: modules/comments/comments.php:1087
 msgid "An ID is required to delete a comment."
 msgstr "Per eliminare un commento è necessario un ID."
 
-#: modules/comments/comments.php:449 modules/comments/comments.php:489
-#: modules/comments/comments.php:1075
+#: modules/comments/comments.php:458 modules/comments/comments.php:498
+#: modules/comments/comments.php:1102
 msgid "You do not have sufficient privileges to delete this comment."
 msgstr "Non si dispone di privilegi sufficienti per eliminare questo commento."
 
-#: modules/comments/comments.php:495 modules/comments/comments.php:1080
+#: modules/comments/comments.php:504 modules/comments/comments.php:1107
 msgid "Comment deleted."
 msgstr "Commento cancellato."
 
-#: modules/comments/comments.php:506 modules/comments/comments.php:561
+#: modules/comments/comments.php:515 modules/comments/comments.php:570
 msgid "You do not have sufficient privileges to manage any comments."
 msgstr ""
 "Non si dispone di privilegi sufficienti per gestire eventuali commenti."
 
-#: modules/comments/comments.php:635
+#: modules/comments/comments.php:646
 msgid "You do not have sufficient privileges to bulk process comments."
 msgstr ""
 "Non disponi di privilegi sufficienti per elaborare i commenti in blocco."
 
-#: modules/comments/comments.php:657
+#: modules/comments/comments.php:668
 msgid "Selected comments deleted."
 msgstr "I commenti selezionati sono stati cancellati."
 
-#: modules/comments/comments.php:693
+#: modules/comments/comments.php:704
 msgid "Selected comments denied."
 msgstr "Commenti selezionati negati."
 
-#: modules/comments/comments.php:729
+#: modules/comments/comments.php:740
 msgid "Selected comments approved."
 msgstr "Commenti selezionati approvati."
 
-#: modules/comments/comments.php:763
+#: modules/comments/comments.php:774
 msgid "Selected comments marked as spam."
 msgstr "Commenti selezionati contrassegnati come spam."
 
-#: modules/comments/comments.php:889
+#: modules/comments/comments.php:900
 #, php-format
 msgid "Comments (%d)"
 msgstr "Commenti (%d)"
 
-#: modules/comments/comments.php:894
+#: modules/comments/comments.php:908
 #, php-format
 msgid "Spam (%d)"
 msgstr "Spam (%d)"
 
-#: modules/comments/comments.php:940
+#: modules/comments/comments.php:957
 msgid "An ID is required to reload comments."
 msgstr "Per ricaricare i commenti è necessario un ID."
 
-#: modules/comments/comments.php:958
+#: modules/comments/comments.php:976
 #, php-format
 msgid "Comments added since %s"
 msgstr "Commenti aggiunti dal %s"
 
-#: modules/comments/comments.php:991
+#: modules/comments/comments.php:1012
 msgid "An ID is required to show a comment."
 msgstr "È necessario un ID per visualizzare un commento."
 
-#: modules/comments/comments.php:1176 modules/comments/comments.php:1204
-#: modules/comments/comments.php:1355 modules/comments/comments.php:1426
+#: modules/comments/comments.php:1203 modules/comments/comments.php:1231
+#: modules/comments/comments.php:1382 modules/comments/comments.php:1453
 #, php-format
 msgid "Comments on &#8220;%s&#8221;"
 msgstr "Commenti &#8220;%s&#8221;"
 
-#: modules/comments/comments.php:1214 modules/comments/comments.php:1498
+#: modules/comments/comments.php:1241 modules/comments/comments.php:1525
 #, php-format
 msgid "Spam comments on &#8220;%s&#8221;"
 msgstr "Commenti spam &#8220;%s&#8221;"
 
-#: modules/comments/comments.php:1311
+#: modules/comments/comments.php:1338
 msgid "You have unsubscribed from the conversation."
 msgstr "Hai annullato l'iscrizione a questa conversazione."
 
-#: modules/comments/comments.php:1374 modules/comments/comments.php:1445
-#: modules/comments/comments.php:1517
+#: modules/comments/comments.php:1401 modules/comments/comments.php:1472
+#: modules/comments/comments.php:1544
 #, php-format
 msgid "Comment #%d"
 msgstr "Commento #%d"
 
-#: modules/comments/comments.php:1551
+#: modules/comments/comments.php:1578
 msgid "A ping from your URL is already registered."
 msgstr "Un ping dall'URL è già registrato."
 
-#: modules/comments/comments.php:1558
+#: modules/comments/comments.php:1585
 msgid "Your URL is too long to be stored in our database."
 msgstr "Il tuo URL è troppo lungo per essere memorizzato nel nostro database."
 
-#: modules/comments/comments.php:1563
+#: modules/comments/comments.php:1590
 msgid "Mentioned this post."
 msgstr "Menzionato questo post."
 
-#: modules/comments/comments.php:1586
+#: modules/comments/comments.php:1613
 msgid "Open"
 msgstr "Aperto"
 
-#: modules/comments/comments.php:1593
+#: modules/comments/comments.php:1620
 msgid "Closed"
 msgstr "Chiuso"
 
-#: modules/comments/comments.php:1600
+#: modules/comments/comments.php:1627
 msgid "Private"
 msgstr "Privato"
 
-#: modules/comments/comments.php:1607
+#: modules/comments/comments.php:1634
 msgid "Registered Only"
 msgstr "Solo utenti registrati"
 
-#: modules/comments/comments.php:1617
+#: modules/comments/comments.php:1644
 msgid "Comment Status"
 msgstr "Stato del commento"
 
-#: modules/comments/comments.php:1874 modules/comments/comments.php:1902
-#: modules/comments/comments.php:1935
+#: modules/comments/comments.php:1901 modules/comments/comments.php:1929
+#: modules/comments/comments.php:1962
 #, php-format
 msgid "New Comment at %s"
 msgstr "Nuovo commento a %s"
 
-#: modules/comments/comments.php:1875 modules/comments/comments.php:1903
-#: modules/comments/comments.php:1936
+#: modules/comments/comments.php:1902 modules/comments/comments.php:1930
+#: modules/comments/comments.php:1963
 #, php-format
 msgid "%s commented on a blog post:"
 msgstr "%s ha aggiunto un commento sul blog post:"
 
-#: modules/comments/comments.php:1944
+#: modules/comments/comments.php:1971
 msgid "Unsubscribe from this conversation:"
 msgstr "Annulla l'iscrizione a questa conversazione:"
 
@@ -471,6 +471,6 @@ msgstr "Si desidera rimuovere i commenti dal database?"
 msgid "Are you sure you want to permanently delete this comment?"
 msgstr "Sei sicuro di voler eliminare definitivamente questo commento?"
 
-#: modules/comments/model/Comment.php:595
+#: modules/comments/model/Comment.php:594
 msgid "Anon"
 msgstr "Anonimo"

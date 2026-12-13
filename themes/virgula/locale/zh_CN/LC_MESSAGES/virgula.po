@@ -13,7 +13,11 @@ msgstr ""
 "X-Generator: Poedit 3.6\n"
 
 #. This file is distributed under the same license as the Chyrp Lite package.
-#: themes/virgula/content/comment.twig:5
+#: themes/virgula/content/comment.twig:4
+msgid "Permanent link to this comment"
+msgstr "此评论的永久链接"
+
+#: themes/virgula/content/comment.twig:10
 msgid "This comment is awaiting moderation."
 msgstr "这个评论正在等待审核。"
 
@@ -22,45 +26,44 @@ msgstr "这个评论正在等待审核。"
 #: themes/virgula/feathers/text.twig:6 themes/virgula/feathers/uploader.twig:6
 #: themes/virgula/feathers/video.twig:6 themes/virgula/pages/archive.twig:19
 #: themes/virgula/pages/index.twig:13 themes/virgula/pages/index.twig:32
-#: themes/virgula/pages/page.twig:7 themes/virgula/pages/page.twig:18
+#: themes/virgula/pages/page.twig:7 themes/virgula/pages/page.twig:20
 #: themes/virgula/pages/search.twig:16 themes/virgula/pages/search.twig:27
 #, php-format
 msgid "Permanent link to &#8220;%s&#8221;"
 msgstr "永久链接至 &#8220;%s&#8221;"
 
-#: themes/virgula/content/post.twig:8
+#: themes/virgula/content/post.twig:10
 #, php-format
 msgid "Drafted on %s."
 msgstr "%s起草。"
 
-#: themes/virgula/content/post.twig:10
+#: themes/virgula/content/post.twig:12
 #, php-format
 msgid "Scheduled for %s."
 msgstr "计划于%s年。"
 
-#: themes/virgula/content/post.twig:12
+#: themes/virgula/content/post.twig:14
 #, php-format
 msgid "Pinned on %s."
 msgstr "固定在%s上。"
 
-#: themes/virgula/content/post.twig:14
+#: themes/virgula/content/post.twig:16
 #, php-format
 msgid "Posted on %s."
 msgstr "发表于 %s."
 
-#: themes/virgula/content/post.twig:19 themes/virgula/pages/view.twig:12
+#: themes/virgula/content/post.twig:21 themes/virgula/pages/view.twig:12
 msgid "[Untitled]"
 msgstr "[无标题]"
 
-#: themes/virgula/content/post.twig:21
+#: themes/virgula/content/post.twig:23
 #, php-format
 msgid "Filed in %s."
 msgstr "%s年提交。"
 
-#: themes/virgula/content/post.twig:26
-#, php-format
-msgid "Tagged with %s."
-msgstr "标记为%s。"
+#: themes/virgula/content/post.twig:34
+msgid "Tagged with:"
+msgstr "标签："
 
 #: themes/virgula/feathers/audio.twig:10 themes/virgula/feathers/link.twig:7
 #: themes/virgula/feathers/photo.twig:13 themes/virgula/feathers/quote.twig:9
@@ -283,11 +286,11 @@ msgstr "退出登陆"
 msgid "Search this blog"
 msgstr "搜索此博客"
 
-#: themes/virgula/layouts/default.twig:89
+#: themes/virgula/layouts/default.twig:90
 msgid "Find"
 msgstr "查找"
 
-#: themes/virgula/layouts/default.twig:103
+#: themes/virgula/layouts/default.twig:105
 #, php-format
 msgid "Called from %s on line %d at %s seconds."
 msgstr "调用 %s 在行 %d 在 %s 秒."
@@ -365,12 +368,12 @@ msgstr "页面"
 msgid "More posts&hellip;"
 msgstr "更多帖子&hellip;"
 
-#: themes/virgula/pages/page.twig:11 themes/virgula/pages/search.twig:20
+#: themes/virgula/pages/page.twig:13 themes/virgula/pages/search.twig:20
 #, php-format
 msgid "Updated on %s."
 msgstr "更新于%s。"
 
-#: themes/virgula/pages/page.twig:13 themes/virgula/pages/search.twig:22
+#: themes/virgula/pages/page.twig:15 themes/virgula/pages/search.twig:22
 #, php-format
 msgid "Created on %s."
 msgstr "创建于 %s。"

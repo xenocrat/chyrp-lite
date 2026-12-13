@@ -1,6 +1,10 @@
 #. This file is distributed under the same license as the Chyrp Lite package.
 
-#: themes/akarui/content/comment.twig:5
+#: themes/akarui/content/comment.twig:4
+msgid "Permanent link to this comment"
+msgstr ""
+
+#: themes/akarui/content/comment.twig:10
 msgid "This comment is awaiting moderation."
 msgstr ""
 
@@ -15,46 +19,45 @@ msgstr ""
 #: themes/akarui/pages/index.twig:13
 #: themes/akarui/pages/index.twig:32
 #: themes/akarui/pages/page.twig:7
-#: themes/akarui/pages/page.twig:18
+#: themes/akarui/pages/page.twig:20
 #: themes/akarui/pages/search.twig:16
 #: themes/akarui/pages/search.twig:27
 #, php-format
 msgid "Permanent link to &#8220;%s&#8221;"
 msgstr ""
 
-#: themes/akarui/content/post.twig:8
+#: themes/akarui/content/post.twig:10
 #, php-format
 msgid "Drafted on %s."
 msgstr ""
 
-#: themes/akarui/content/post.twig:10
+#: themes/akarui/content/post.twig:12
 #, php-format
 msgid "Scheduled for %s."
 msgstr ""
 
-#: themes/akarui/content/post.twig:12
+#: themes/akarui/content/post.twig:14
 #, php-format
 msgid "Pinned on %s."
 msgstr ""
 
-#: themes/akarui/content/post.twig:14
+#: themes/akarui/content/post.twig:16
 #, php-format
 msgid "Posted on %s."
 msgstr ""
 
-#: themes/akarui/content/post.twig:19
+#: themes/akarui/content/post.twig:21
 #: themes/akarui/pages/view.twig:12
 msgid "[Untitled]"
 msgstr ""
 
-#: themes/akarui/content/post.twig:21
+#: themes/akarui/content/post.twig:23
 #, php-format
 msgid "Filed in %s."
 msgstr ""
 
-#: themes/akarui/content/post.twig:26
-#, php-format
-msgid "Tagged with %s."
+#: themes/akarui/content/post.twig:34
+msgid "Tagged with:"
 msgstr ""
 
 #: themes/akarui/feathers/audio.twig:10
@@ -375,13 +378,13 @@ msgstr ""
 msgid "More posts&hellip;"
 msgstr ""
 
-#: themes/akarui/pages/page.twig:11
+#: themes/akarui/pages/page.twig:13
 #: themes/akarui/pages/search.twig:20
 #, php-format
 msgid "Updated on %s."
 msgstr ""
 
-#: themes/akarui/pages/page.twig:13
+#: themes/akarui/pages/page.twig:15
 #: themes/akarui/pages/search.twig:22
 #, php-format
 msgid "Created on %s."

@@ -828,8 +828,13 @@ Prepends table names and prefixes to a field if it doesn't already have them.
 
 Parameters:
     $sql - The SQL instance calling this method.
-    &$field - The field to "tablefy".
+    $field - The field to "tablefy".
     $tables - An array of tables. The first one will be used for prepending.
+
+Notes:
+    Supplied field names MUST follow the pattern: [a-z\*][a-z0-9_\.]*
+    SQL keywords MUST be uppercase.
+    Parameterize string literals if they could be mistaken for field names.
 
 
 Function: safecol
@@ -839,6 +844,9 @@ Encloses a column name in quotes if it is a subset of SQL keywords.
 Parameters:
     $sql - The SQL instance calling this method.
     $name - Name of the column.
+
+Notes:
+    Parameterize string literals if they contain SQL keywords.
 
 
 ==============================================
@@ -937,12 +945,27 @@ Parameters:
     $lifetime - The maximum session lifetime in seconds (ignored).
 
 
-Function: discard
------------------
+Function: create_sid
+--------------------
+Creates a new unique session ID.
+
+
+Function: validateId
+--------------------
+Returns whether a session ID is in the database.
+
+
+Function: get_discard
+---------------------
 Will the session data be written to the database or discarded?
 
+
+Function: set_discard
+---------------------
+Whether to write the session data to the database or discard it.
+
 Parameters:
-    $discard - Whether to discard the session data (optional).
+    $discard - Discard the session data?
 
 
 Function: hash_token

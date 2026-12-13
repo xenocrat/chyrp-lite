@@ -15,10 +15,10 @@ msgid "This comment is awaiting moderation."
 msgstr ""
 
 #: themes/umbra/content/post.twig:6
-msgid "Tags"
+msgid "Tagged with:"
 msgstr ""
 
-#: themes/umbra/content/post.twig:15
+#: themes/umbra/content/post.twig:24
 #: themes/umbra/feathers/audio.twig:6
 #: themes/umbra/feathers/photo.twig:6
 #: themes/umbra/feathers/quote.twig:6
@@ -31,20 +31,20 @@ msgstr ""
 msgid "Permanent link to &#8220;%s&#8221;"
 msgstr ""
 
-#: themes/umbra/content/post.twig:17
+#: themes/umbra/content/post.twig:26
 #: themes/umbra/layouts/default.twig:80
 msgid "Draft"
 msgstr ""
 
-#: themes/umbra/content/post.twig:19
+#: themes/umbra/content/post.twig:28
 msgid "Scheduled"
 msgstr ""
 
-#: themes/umbra/content/post.twig:21
+#: themes/umbra/content/post.twig:30
 msgid "Pinned"
 msgstr ""
 
-#: themes/umbra/content/post.twig:28
+#: themes/umbra/content/post.twig:39
 #: themes/umbra/pages/view.twig:10
 msgid "[Untitled]"
 msgstr ""
