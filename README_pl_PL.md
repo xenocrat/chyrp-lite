@@ -146,4 +146,4 @@ Chyrp Lite został stworzony przez następujące osoby:
 
 ## Licencje
 
-Chyrp Lite jest własnością Alex Suraci, Arian Xhezairi, Daniel Pimley oraz innych współautorów (2008–2026) i jest rozpowszechniany na warunkach [licencji BSD](https://raw.githubusercontent.com/xenocrat/chyrp-lite/master/LICENSE.md). Zobacz katalog `licenses` po pełny tekst licencji wszystkich pakietów dołączonych do Chyrp Lite.
+Chyrp Lite jest własnością Alex Suraci, Arian Xhezairi, Daniel Pimley oraz innych współautorów (2008–2027) i jest rozpowszechniany na warunkach [licencji BSD](https://raw.githubusercontent.com/xenocrat/chyrp-lite/master/LICENSE.md). Zobacz katalog `licenses` po pełny tekst licencji wszystkich pakietów dołączonych do Chyrp Lite.
