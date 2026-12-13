@@ -3855,7 +3855,7 @@
         $class = null
     ): string {
         $base = (ADMIN) ?
-            Config::current()->chyrp_url."/admin/" :
+            Config::current()->chyrp_url."/admin" :
             THEME_URL ;
 
         $filename = str_replace(
@@ -3864,7 +3864,7 @@
             $filename
         );
 
-        $url = $base."images/icons/".$filename;
+        $url = $base."/images/icons/".$filename;
 
         $img = '<img src="'.fix($url, true).
                '" alt="'.fix($alt_text, true);
