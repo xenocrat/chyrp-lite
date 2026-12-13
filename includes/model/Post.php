@@ -128,6 +128,9 @@
                 if (empty($key))
                     continue;
 
+                if (property_exists($this, $key))
+                    continue;
+
                 if (isset($this->$key))
                     continue;
 
