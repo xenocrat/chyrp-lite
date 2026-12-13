@@ -777,7 +777,7 @@
                     "pages" => Page::find(
                         array(
                             "where" => array(
-                                "id not" => $page->id
+                                "id NOT" => $page->id
                             )
                         )
                     )
@@ -1038,7 +1038,7 @@
             $config = Config::current();
             $options = array(
                 "where" => array(
-                    "id not" => array(
+                    "id NOT" => array(
                         $config->guest_group,
                         $config->default_group
                     )
@@ -1241,7 +1241,7 @@
             $options = array(
                 "order" => "id ASC",
                 "where" => array(
-                    "id not" => Config::current()->guest_group
+                    "id NOT" => Config::current()->guest_group
                 )
             );
 
@@ -1301,7 +1301,7 @@
             $check = new User(
                 array(
                     "login" => $login,
-                    "id not" => $_POST['id']
+                    "id NOT" => $_POST['id']
                 )
             );
 
@@ -1485,7 +1485,7 @@
 
             $options = array(
                 "where" => array(
-                    "id not" => $user->id
+                    "id NOT" => $user->id
                 )
             );
 
@@ -1817,7 +1817,7 @@
             $check = new Group(
                 array(
                     "name" => $name,
-                    "id not" => $_POST['id']
+                    "id NOT" => $_POST['id']
                 )
             );
 
@@ -1884,7 +1884,7 @@
 
             $options = array(
                 "where" => array(
-                    "id not" => $group->id
+                    "id NOT" => $group->id
                 ),
                 "order" => "id ASC"
             );
