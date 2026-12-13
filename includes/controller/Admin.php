@@ -2646,7 +2646,7 @@
                 $results = Post::find(
                     array(
                         "placeholders" => true,
-                        "skip_where" => true,
+                        "redact" => false,
                         "where" => $where,
                         "params" => $params
                     )
@@ -2660,7 +2660,7 @@
                 if (!empty($ids)) {
                     $posts = Post::find(
                         array(
-                            "skip_where" => true,
+                            "redact" => false,
                             "where" => array("id" => $ids),
                             "order" => "id ASC"
                         ),
