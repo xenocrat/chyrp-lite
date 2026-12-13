@@ -889,7 +889,7 @@
             $sql = SQL::current();
             $comment_count = $sql->count(
                 "comments",
-                array("status not" => Comment::STATUS_SPAM)
+                array("status NOT" => Comment::STATUS_SPAM)
             );
             $spam_count = $sql->count(
                 "comments",
