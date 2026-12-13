@@ -55,7 +55,7 @@
             $this->caches["pages"]["flat"] = array();
             $this->caches["pages"]["children"] = array();
 
-            $where = array("id not" => $exclude);
+            $where = array("id NOT" => $exclude);
 
             if (MAIN)
                 $where["show_in_list"] = true;
