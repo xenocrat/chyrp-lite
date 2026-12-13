@@ -20,9 +20,6 @@
             $options = array()
         ) {
             parent::grab($this, $pingback_id, $options);
-
-            if ($this->no_results)
-                return;
         }
 
         /**
