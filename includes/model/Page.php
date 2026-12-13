@@ -36,8 +36,10 @@
             $page_id,
             $options = array()
         ) {
-            if (!isset($page_id) and empty($options))
+            if (!isset($page_id) and empty($options)) {
+                $this->no_results = true;
                 return;
+            }
 
             parent::grab($this, $page_id, $options);
 
