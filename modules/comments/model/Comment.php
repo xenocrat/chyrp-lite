@@ -41,12 +41,9 @@
             $comment_id,
             $options = array()
         ) {
-            $skip_where = (
-                ADMIN or
-                (isset($options["skip_where"]) and $options["skip_where"])
-            );
+            fallback($options["redact"], !ADMIN);
 
-            if (!$skip_where)
+            if ($options["redact"])
                 $options["where"][] = self::redactions();
 
             parent::grab($this, $comment_id, $options);
@@ -72,12 +69,9 @@
             $options = array(),
             $options_for_object = array()
         ): array {
-            $skip_where = (
-                ADMIN or
-                (isset($options["skip_where"]) and $options["skip_where"])
-            );
+            fallback($options["redact"], !ADMIN);
 
-            if (!$skip_where)
+            if ($options["redact"])
                 $options["where"][] = self::redactions();
 
             fallback($options["order"], "created_at ASC");
@@ -233,7 +227,7 @@
 
             $comment = new self(
                 $sql->latest("comments"),
-                array("skip_where" => true)
+                array("redact" => false)
             );
 
             # Notify site contact, post author, and commenters of a new comment.
@@ -252,7 +246,7 @@
                 if ($config->module_comments["notify_post_author"]) {
                     $post = new Post(
                         $comment->post_id,
-                        array("skip_where" => true)
+                        array("redact" => false)
                     );
 
                     if (
@@ -271,7 +265,7 @@
                 if ($comment->status == self::STATUS_APPROVED) {
                     $peers = self::find(
                         array(
-                            "skip_where" => true,
+                            "redact" => false,
                             "where"  => array(
                                 "post_id"    => $comment->post_id,
                                 "user_id !=" => $comment->user_id,
@@ -377,7 +371,7 @@
 
                 $peers = self::find(
                     array(
-                        "skip_where" => true,
+                        "redact" => false,
                         "where"  => array(
                             "post_id"    => $comment->post_id,
                             "user_id !=" => $comment->user_id,
@@ -415,7 +409,7 @@
             parent::destroy(
                 self::class,
                 $comment_id,
-                array("skip_where" => true)
+                array("redact" => false)
             );
         }
 
@@ -437,8 +431,8 @@
 
             # Can they edit this comment?
             return (
-                logged_in() and
                 $user->group->can("edit_own_comment") and
+                logged_in() and
                 $user->id == $this->user_id
             );
         }
@@ -461,8 +455,8 @@
 
             # Can they delete this comment?
             return (
-                logged_in() and
                 $user->group->can("delete_own_comment") and
+                logged_in() and
                 $user->id == $this->user_id
             );
         }
@@ -482,6 +476,7 @@
             # Can they edit their own comments, and do they have any?
             return (
                 $visitor->group->can("edit_own_comment") and
+                logged_in() and
                 SQL::current()->count(
                     tables:"comments",
                     conds:array("user_id" => $visitor->id)
@@ -504,6 +499,7 @@
             # Can they delete their own comments, and do they have any?
             return (
                 $visitor->group->can("delete_own_comment") and
+                logged_in() and
                 SQL::current()->count(
                     tables:"comments",
                     conds:array("user_id" => $visitor->id)
@@ -538,8 +534,8 @@
                         $post->comment_status == self::OPTION_OPEN
                     ) or
                     (
-                        $post->comment_status == self::OPTION_REG_ONLY and
-                        logged_in()
+                        logged_in() and
+                        $post->comment_status == self::OPTION_REG_ONLY
                     )
                 );
             }
@@ -559,20 +555,14 @@
                           "status != '".self::STATUS_DENIED."'".
                           ")";
 
-            if (
-                logged_in()
-            ) {
-                $user_id = (int) Visitor::current()->id;
-                $redactions.= " OR user_id = ".$user_id;
-            } elseif (
-                !empty($_SESSION['comments'])
-            ) {
-                $ids = QueryBuilder::build_list(
+            if (!empty($_SESSION['comments']))
+                $redactions.= "OR id IN ".QueryBuilder::build_list(
                     SQL::current(),
                     $_SESSION['comments']
                 );
-                $redactions.= " OR id IN ".$ids;
-            }
+
+            if (logged_in())
+                $redactions.= "OR user_id = ".Visitor::current()->id;
 
             return $redactions;
         }
