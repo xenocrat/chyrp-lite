@@ -1586,6 +1586,7 @@
 
             $pages = Page::find(
                 array(
+                    "redact" => false,
                     "where" => array(
                         "user_id" => $user->id
                     )
@@ -2055,12 +2056,13 @@
             $sql = SQL::current();
 
             # Set group-specific posts to private status.
-            foreach ($sql->select(
-                tables:"posts",
-                fields:"id",
-                conds:array("status LIKE" => "%{".$group->id."}%")
-            )->fetchAll() as $post) {
-
+            foreach (
+                $sql->select(
+                    tables:"posts",
+                    fields:"id",
+                    conds:array("status LIKE" => "%{".$group->id."}%")
+                )->fetchAll() as $post
+            ) {
                 $sql->update(
                     table:"posts",
                     conds:array("id" => $post["id"]),
@@ -2792,6 +2794,7 @@
 
                 $pages = Page::find(
                     array(
+                        "redact" => false,
                         "where" => $where,
                         "params" => $params,
                         "order" => "id ASC"
