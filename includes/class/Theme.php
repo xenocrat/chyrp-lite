@@ -59,7 +59,6 @@
 
             $pages = Page::find(
                 array(
-                    "redact" => false,
                     "where" => array(
                         "id NOT" => $exclude,
                         "show_in_list" => true
@@ -72,15 +71,6 @@
                 return $this->caches["pages_list"][$cache_id] = array();
 
             foreach ($pages as $page) {
-                # Redact page body if the <Visitor> cannot see it.
-                if (
-                    $page->user_id != $visitor->id and
-                    !$page->public and
-                    !$visitor->group->can("view_page")
-                ) {
-                    $page->body_unfiltered = $page->body = "";
-                }
-
                 $parent_id = $page->parent_id;
 
                 if ($parent_id != 0)
