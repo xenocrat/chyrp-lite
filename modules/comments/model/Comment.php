@@ -556,13 +556,13 @@
                           ")";
 
             if (!empty($_SESSION['comments']))
-                $redactions.= "OR id IN ".QueryBuilder::build_list(
+                $redactions.= " OR id IN ".QueryBuilder::build_list(
                     SQL::current(),
                     $_SESSION['comments']
                 );
 
             if (logged_in())
-                $redactions.= "OR user_id = ".Visitor::current()->id;
+                $redactions.= " OR user_id = ".Visitor::current()->id;
 
             return $redactions;
         }
