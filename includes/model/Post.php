@@ -64,33 +64,30 @@
 
             # Construct SQL query "chunks" for enabled feathers and user privileges.
             if ($options["redact"]) {
+                $visitor = Visitor::current();
                 $options["where"][] = self::feathers();
 
-                if (!isset($options["where"]["status"])) {
-                    $visitor = Visitor::current();
+                $redactions = (
+                    isset($options["drafts"]) and
+                    $options["drafts"] and
+                    $visitor->group->can("view_draft")
+                ) ?
+                    self::statuses(array(self::STATUS_DRAFT)) :
+                    self::statuses() ;
 
-                    $redactions = (
-                        isset($options["drafts"]) and
-                        $options["drafts"] and
-                        $visitor->group->can("view_draft")
-                    ) ?
-                        self::statuses(array(self::STATUS_DRAFT)) :
-                        self::statuses() ;
+                if (
+                    isset($options["drafts"]) and
+                    $options["drafts"] and
+                    $visitor->group->can("view_own_draft")
+                ) {
+                    $redactions.= " OR (status = '".
+                                  self::STATUS_DRAFT.
+                                  "' AND user_id = :visitor_id)";
 
-                    if (
-                        isset($options["drafts"]) and
-                        $options["drafts"] and
-                        $visitor->group->can("view_own_draft")
-                    ) {
-                        $redactions.= " OR (status = '".
-                                      self::STATUS_DRAFT.
-                                      "' AND user_id = :visitor_id)";
-
-                        $options["params"][":visitor_id"] = $visitor->id;
-                    }
-
-                    $options["where"][] = $redactions;
+                    $options["params"][":visitor_id"] = $visitor->id;
                 }
+
+                $options["where"][] = $redactions;
             }
 
             $options["left_join"][] = array(
@@ -162,33 +159,30 @@
 
             # Construct SQL query "chunks" for enabled feathers and user privileges.
             if ($options["redact"]) {
+                $visitor = Visitor::current();
                 $options["where"][] = self::feathers();
 
-                if (!isset($options["where"]["status"])) {
-                    $visitor = Visitor::current();
+                $redactions = (
+                    isset($options["drafts"]) and
+                    $options["drafts"] and
+                    $visitor->group->can("view_draft")
+                ) ?
+                    self::statuses(array(self::STATUS_DRAFT)) :
+                    self::statuses() ;
 
-                    $redactions = (
-                        isset($options["drafts"]) and
-                        $options["drafts"] and
-                        $visitor->group->can("view_draft")
-                    ) ?
-                        self::statuses(array(self::STATUS_DRAFT)) :
-                        self::statuses() ;
+                if (
+                    isset($options["drafts"]) and
+                    $options["drafts"] and
+                    $visitor->group->can("view_own_draft")
+                ) {
+                    $redactions.= " OR (status = '".
+                                  self::STATUS_DRAFT.
+                                  "' AND user_id = :visitor_id)";
 
-                    if (
-                        isset($options["drafts"]) and
-                        $options["drafts"] and
-                        $visitor->group->can("view_own_draft")
-                    ) {
-                        $redactions.= " OR (status = '".
-                                      self::STATUS_DRAFT.
-                                      "' AND user_id = :visitor_id)";
-
-                        $options["params"][":visitor_id"] = $visitor->id;
-                    }
-
-                    $options["where"][] = $redactions;
+                    $options["params"][":visitor_id"] = $visitor->id;
                 }
+
+                $options["where"][] = $redactions;
             }
 
             $options["left_join"][] = array(

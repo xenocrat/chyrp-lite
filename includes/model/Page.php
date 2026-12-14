@@ -51,14 +51,12 @@
 
             # Construct SQL query "chunk" for user privileges.
             if ($options["redact"]) {
-                if (!isset($options["where"]["public"])) {
-                    $visitor = Visitor::current();
+                $visitor = Visitor::current();
 
-                    if (!$visitor->group->can("view_page")) {
-                        $redactions = "public = 1 OR user_id = :visitor_id";
-                        $options["where"][] = $redactions;
-                        $options["params"][":visitor_id"] = $visitor->id;
-                    }
+                if (!$visitor->group->can("view_page")) {
+                    $redactions = "public = 1 OR user_id = :visitor_id";
+                    $options["where"][] = $redactions;
+                    $options["params"][":visitor_id"] = $visitor->id;
                 }
             }
 
@@ -106,14 +104,12 @@
 
             # Construct SQL query "chunk" for user privileges.
             if ($options["redact"]) {
-                if (!isset($options["where"]["public"])) {
-                    $visitor = Visitor::current();
+                $visitor = Visitor::current();
 
-                    if (!$visitor->group->can("view_page")) {
-                        $redactions = "public = 1 OR user_id = :visitor_id";
-                        $options["where"][] = $redactions;
-                        $options["params"][":visitor_id"] = $visitor->id;
-                    }
+                if (!$visitor->group->can("view_page")) {
+                    $redactions = "public = 1 OR user_id = :visitor_id";
+                    $options["where"][] = $redactions;
+                    $options["params"][":visitor_id"] = $visitor->id;
                 }
             }
 
