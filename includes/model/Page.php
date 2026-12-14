@@ -335,9 +335,11 @@
             $page_id,
             $recursive = false
         ): void {
+            $sql = SQL::current();
+
             if ($recursive) {
                 foreach (
-                    SQL::current()->select(
+                    $sql->select(
                         tables:"pages",
                         fields:"id",
                         conds:array("parent_id" => $page_id)
@@ -345,6 +347,12 @@
                 ) {
                     self::delete($page["id"]);
                 }
+            } else {
+                $sql->update(
+                    table:"pages",
+                    conds:array("parent_id" => $page_id),
+                    data:array("parent_id" => 0)
+                );
             }
 
             parent::destroy(
