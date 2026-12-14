@@ -41,6 +41,27 @@
                 return;
             }
 
+            if (!isset($options["where"]))
+                $options["where"] = array();
+
+            if (!is_array($options["where"]))
+                $options["where"] = array($options["where"]);
+
+            fallback($options["redact"], true);
+
+            # Construct SQL query "chunk" for user privileges.
+            if ($options["redact"]) {
+                if (!isset($options["where"]["public"])) {
+                    $visitor = Visitor::current();
+
+                    if (!$visitor->group->can("view_page")) {
+                        $redactions = "public = 1 OR user_id = :visitor_id";
+                        $options["where"][] = $redactions;
+                        $options["params"][":visitor_id"] = $visitor->id;
+                    }
+                }
+            }
+
             parent::grab($this, $page_id, $options);
 
             if ($this->no_results)
@@ -75,6 +96,27 @@
             $options = array(),
             $options_for_object = array()
         ): array {
+            if (!isset($options["where"]))
+                $options["where"] = array();
+
+            if (!is_array($options["where"]))
+                $options["where"] = array($options["where"]);
+
+            fallback($options["redact"], true);
+
+            # Construct SQL query "chunk" for user privileges.
+            if ($options["redact"]) {
+                if (!isset($options["where"]["public"])) {
+                    $visitor = Visitor::current();
+
+                    if (!$visitor->group->can("view_page")) {
+                        $redactions = "public = 1 OR user_id = :visitor_id";
+                        $options["where"][] = $redactions;
+                        $options["params"][":visitor_id"] = $visitor->id;
+                    }
+                }
+            }
+
             return parent::search(
                 self::class,
                 $options,
@@ -154,8 +196,14 @@
             );
 
             $trigger->filter($new_values, "before_add_page");
-            $sql->insert(table:"pages", data:$new_values);
-            $page = new self($sql->latest("pages"));
+            $sql->insert(
+                table:"pages",
+                data:$new_values
+            );
+            $page = new self(
+                $sql->latest("pages"),
+                array("redact" => false)
+            );
             $trigger->call("add_page", $page);
             return $page;
         }
@@ -288,13 +336,22 @@
             $recursive = false
         ): void {
             if ($recursive) {
-                $page = new self($page_id);
-
-                foreach ($page->children as $child)
-                    self::delete($child->id);
+                foreach (
+                    SQL::current()->select(
+                        tables:"pages",
+                        fields:"id",
+                        conds:array("parent_id" => $page_id)
+                    )->fetchAll() as $page
+                ) {
+                    self::delete($page["id"]);
+                }
             }
 
-            parent::destroy(self::class, $page_id);
+            parent::destroy(
+                self::class,
+                $page_id,
+                array("redact" => false)
+            );
         }
 
         /**
@@ -410,7 +467,10 @@
 
             $pages = self::find(
                 array(
-                    "where" => array("url" => $hierarchy)
+                    "redact" => false,
+                    "where" => array(
+                        "url" => $hierarchy
+                    )
                 )
             );
 
@@ -418,14 +478,24 @@
             if (count($pages) != count($hierarchy))
                 return false;
 
+            $needle = end($hierarchy);
+            $visitor = Visitor::current();
+
             # Loop over the pages until we find the one we want.
             foreach ($pages as $page) {
-                if ($page->url == end($hierarchy)) {
-                    return isset($route) ?
-                        $route->try["page"] = array($page) :
-                        $page ;
+                if ($page->url == $needle) {
+                    if (
+                        $page->public or
+                        $visitor->group->can("view_page")
+                    ) {
+                        return isset($route) ?
+                            $route->try["page"] = array($page) :
+                            $page ;
+                    }
                 }
             }
+
+            return false;
         }
 
         /**
