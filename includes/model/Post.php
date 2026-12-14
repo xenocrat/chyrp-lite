@@ -83,8 +83,8 @@
                         $visitor->group->can("view_own_draft")
                     ) {
                         $redactions.= " OR (status = '".
-                                   self::STATUS_DRAFT.
-                                   "' AND user_id = :visitor_id)";
+                                      self::STATUS_DRAFT.
+                                      "' AND user_id = :visitor_id)";
 
                         $options["params"][":visitor_id"] = $visitor->id;
                     }
@@ -181,8 +181,8 @@
                         $visitor->group->can("view_own_draft")
                     ) {
                         $redactions.= " OR (status = '".
-                                   self::STATUS_DRAFT.
-                                   "' AND user_id = :visitor_id)";
+                                      self::STATUS_DRAFT.
+                                      "' AND user_id = :visitor_id)";
 
                         $options["params"][":visitor_id"] = $visitor->id;
                     }
@@ -303,7 +303,10 @@
                     )
                 );
 
-            $post = new self($id, array("redact" => false));
+            $post = new self(
+                $id,
+                array("redact" => false)
+            );
 
             # Notify URLs discovered in the structured feed content.
             if (
