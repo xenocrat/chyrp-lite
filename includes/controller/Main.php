@@ -545,30 +545,34 @@
                 "posts"
             );
 
-            $results = Post::find(
-                array(
-                    "placeholders" => true,
-                    "where" => $where,
-                    "params" => $params
-                )
-            );
-
-            $ids = array();
-
-            foreach ($results[0] as $result)
-                $ids[] = $result["id"];
-
-            if (!empty($ids)) {
-                $posts = new Paginator(
-                    Post::find(
-                        array(
-                            "placeholders" => true,
-                            "where" => array("id" => $ids),
-                            "order" => $order
-                        )
-                    ),
-                    $this->post_limit
+            if (!empty($where)) {
+                $results = Post::find(
+                    array(
+                        "placeholders" => true,
+                        "where" => $where,
+                        "params" => $params
+                    )
                 );
+
+                $ids = array();
+
+                foreach ($results[0] as $result)
+                    $ids[] = $result["id"];
+
+                if (!empty($ids)) {
+                    $posts = new Paginator(
+                        Post::find(
+                            array(
+                                "placeholders" => true,
+                                "where" => array("id" => $ids),
+                                "order" => $order
+                            )
+                        ),
+                        $this->post_limit
+                    );
+                } else {
+                    $posts = new Paginator(array());
+                }
             } else {
                 $posts = new Paginator(array());
             }
@@ -580,13 +584,17 @@
                     "pages"
                 );
 
-                $pages = Page::find(
-                    array(
-                        "where" => $where,
-                        "params" => $params,
-                        "order" => "parent_id ASC, id ASC"
-                    )
-                );
+                if (!empty($where)) {
+                    $pages = Page::find(
+                        array(
+                            "where" => $where,
+                            "params" => $params,
+                            "order" => "parent_id ASC, id ASC"
+                        )
+                    );
+                } else {
+                    $pages = array();
+                }
             } else {
                 $pages = array();
             }
