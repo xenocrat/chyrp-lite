@@ -373,31 +373,31 @@ Arguments:
 user_registering
 ----------------
 Called from:
-	includes/controller/Main.php on line 905
+	includes/controller/Main.php on line 913
 
 
 user_authenticating
 -------------------
 Called from:
-	includes/controller/Main.php on line 1051
+	includes/controller/Main.php on line 1059
 
 
 user_updating
 -------------
 Called from:
-	includes/controller/Main.php on line 1185
+	includes/controller/Main.php on line 1193
 
 
 user_resetting_password
 -----------------------
 Called from:
-	includes/controller/Main.php on line 1337
+	includes/controller/Main.php on line 1345
 
 
 feed_item
 ---------
 Called from:
-	includes/controller/Main.php on line 1488
+	includes/controller/Main.php on line 1496
 
 Arguments:
 	$post
@@ -519,7 +519,7 @@ Arguments:
 add_page
 --------
 Called from:
-	includes/model/Page.php on line 207
+	includes/model/Page.php on line 203
 
 Arguments:
 	$page
@@ -528,7 +528,7 @@ Arguments:
 update_page
 -----------
 Called from:
-	includes/model/Page.php on line 319
+	includes/model/Page.php on line 315
 
 Arguments:
 	$page
@@ -538,7 +538,7 @@ Arguments:
 add_post
 --------
 Called from:
-	includes/model/Post.php on line 321
+	includes/model/Post.php on line 315
 
 Arguments:
 	$post
@@ -548,7 +548,7 @@ Arguments:
 publish_post
 ------------
 Called from:
-	includes/model/Post.php on line 454
+	includes/model/Post.php on line 448
 
 Arguments:
 	$post
@@ -559,7 +559,7 @@ Arguments:
 update_post
 -----------
 Called from:
-	includes/model/Post.php on line 456
+	includes/model/Post.php on line 450
 
 Arguments:
 	$post
@@ -1158,7 +1158,7 @@ markup_page_title
 -----------------
 Called from:
 	includes/controller/Ajax.php on line 261
-	includes/model/Page.php on line 433
+	includes/model/Page.php on line 429
 
 Target:
 	$content
@@ -1168,7 +1168,7 @@ markup_title
 ------------
 Called from:
 	includes/controller/Ajax.php on line 261
-	includes/model/Page.php on line 433
+	includes/model/Page.php on line 429
 
 Target:
 	$content
@@ -1178,7 +1178,7 @@ markup_page_text
 ----------------
 Called from:
 	includes/controller/Ajax.php on line 265
-	includes/model/Page.php on line 434
+	includes/model/Page.php on line 430
 
 Target:
 	$content
@@ -1188,7 +1188,7 @@ markup_text
 -----------
 Called from:
 	includes/controller/Ajax.php on line 265
-	includes/model/Page.php on line 434
+	includes/model/Page.php on line 430
 	modules/comments/comments.php on line 1162
 	modules/comments/model/Comment.php on line 622
 
@@ -1199,7 +1199,7 @@ Target:
 twig_context_main
 -----------------
 Called from:
-	includes/controller/Main.php on line 1611
+	includes/controller/Main.php on line 1619
 
 Target:
 	$this->context
@@ -1316,7 +1316,7 @@ Target:
 page
 ----
 Called from:
-	includes/model/Page.php on line 83
+	includes/model/Page.php on line 81
 
 Target:
 	$this
@@ -1325,7 +1325,7 @@ Target:
 before_add_page
 ---------------
 Called from:
-	includes/model/Page.php on line 198
+	includes/model/Page.php on line 194
 
 Target:
 	$new_values
@@ -1334,7 +1334,7 @@ Target:
 before_update_page
 ------------------
 Called from:
-	includes/model/Page.php on line 301
+	includes/model/Page.php on line 297
 
 Target:
 	$new_values
@@ -1343,7 +1343,7 @@ Target:
 filter_page
 -----------
 Called from:
-	includes/model/Page.php on line 428
+	includes/model/Page.php on line 424
 
 Target:
 	$this
@@ -1352,7 +1352,7 @@ Target:
 post
 ----
 Called from:
-	includes/model/Post.php on line 140
+	includes/model/Post.php on line 137
 
 Target:
 	$this
@@ -1361,7 +1361,7 @@ Target:
 before_add_post
 ---------------
 Called from:
-	includes/model/Post.php on line 286
+	includes/model/Post.php on line 280
 
 Target:
 	$new_values
@@ -1370,7 +1370,7 @@ Target:
 before_add_post_attributes
 --------------------------
 Called from:
-	includes/model/Post.php on line 290
+	includes/model/Post.php on line 284
 
 Target:
 	$attributes
@@ -1379,7 +1379,7 @@ Target:
 before_update_post
 ------------------
 Called from:
-	includes/model/Post.php on line 399
+	includes/model/Post.php on line 393
 
 Target:
 	$new_values
@@ -1388,7 +1388,7 @@ Target:
 before_update_post_attributes
 -----------------------------
 Called from:
-	includes/model/Post.php on line 408
+	includes/model/Post.php on line 402
 
 Target:
 	$attributes
@@ -1397,7 +1397,7 @@ Target:
 title_from_excerpt
 ------------------
 Called from:
-	includes/model/Post.php on line 765
+	includes/model/Post.php on line 759
 
 Target:
 	$excerpt
@@ -1406,7 +1406,7 @@ Target:
 title
 -----
 Called from:
-	includes/model/Post.php on line 790
+	includes/model/Post.php on line 784
 
 Target:
 	$title
@@ -1418,7 +1418,7 @@ Arguments:
 excerpt
 -------
 Called from:
-	includes/model/Post.php on line 809
+	includes/model/Post.php on line 803
 
 Target:
 	$excerpt
@@ -1430,7 +1430,7 @@ Arguments:
 feed_content
 ------------
 Called from:
-	includes/model/Post.php on line 828
+	includes/model/Post.php on line 822
 
 Target:
 	$feed_content
@@ -1442,7 +1442,7 @@ Arguments:
 filter_post
 -----------
 Called from:
-	includes/model/Post.php on line 914
+	includes/model/Post.php on line 908
 
 Target:
 	$this
