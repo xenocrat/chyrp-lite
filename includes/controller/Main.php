@@ -580,9 +580,6 @@
                     "pages"
                 );
 
-                if (!$visitor->group->can("view_page"))
-                    $where["public"] = true;
-
                 $pages = Page::find(
                     array(
                         "where" => $where,
@@ -698,18 +695,6 @@
 
             if ($page->no_results)
                 return false;
-
-            if (
-                !$page->public and
-                !$visitor->group->can("view_page") and
-                $page->user_id != $visitor->id
-            ) {
-                $trigger->call("can_not_view_page");
-                show_403(
-                    __("Access Denied"),
-                    __("You are not allowed to view this page.")
-                );
-            }
 
             $this->display(
                 array(
