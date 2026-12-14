@@ -299,13 +299,13 @@ Arguments:
 before_export
 -------------
 Called from:
-	includes/controller/Admin.php on line 2635
+	includes/controller/Admin.php on line 2654
 
 
 import_chyrp_group
 ------------------
 Called from:
-	includes/controller/Admin.php on line 3106
+	includes/controller/Admin.php on line 3126
 
 Arguments:
 	$group
@@ -314,7 +314,7 @@ Arguments:
 import_chyrp_user
 -----------------
 Called from:
-	includes/controller/Admin.php on line 3144
+	includes/controller/Admin.php on line 3164
 
 Arguments:
 	$user
@@ -323,7 +323,7 @@ Arguments:
 import_chyrp_post
 -----------------
 Called from:
-	includes/controller/Admin.php on line 3197
+	includes/controller/Admin.php on line 3217
 
 Arguments:
 	$entry
@@ -333,7 +333,7 @@ Arguments:
 import_chyrp_page
 -----------------
 Called from:
-	includes/controller/Admin.php on line 3246
+	includes/controller/Admin.php on line 3266
 
 Arguments:
 	$entry
@@ -343,7 +343,7 @@ Arguments:
 import
 ------
 Called from:
-	includes/controller/Admin.php on line 3250
+	includes/controller/Admin.php on line 3270
 
 Arguments:
 	$imports
@@ -352,13 +352,13 @@ Arguments:
 preview_theme_stopped
 ---------------------
 Called from:
-	includes/controller/Admin.php on line 3678
+	includes/controller/Admin.php on line 3698
 
 
 preview_theme_started
 ---------------------
 Called from:
-	includes/controller/Admin.php on line 3697
+	includes/controller/Admin.php on line 3717
 
 
 parse_route_main
@@ -370,40 +370,34 @@ Arguments:
 	$route
 
 
-can_not_view_page
------------------
-Called from:
-	includes/controller/Main.php on line 705
-
-
 user_registering
 ----------------
 Called from:
-	includes/controller/Main.php on line 918
+	includes/controller/Main.php on line 905
 
 
 user_authenticating
 -------------------
 Called from:
-	includes/controller/Main.php on line 1064
+	includes/controller/Main.php on line 1051
 
 
 user_updating
 -------------
 Called from:
-	includes/controller/Main.php on line 1198
+	includes/controller/Main.php on line 1185
 
 
 user_resetting_password
 -----------------------
 Called from:
-	includes/controller/Main.php on line 1350
+	includes/controller/Main.php on line 1337
 
 
 feed_item
 ---------
 Called from:
-	includes/controller/Main.php on line 1501
+	includes/controller/Main.php on line 1488
 
 Arguments:
 	$post
@@ -525,7 +519,7 @@ Arguments:
 add_page
 --------
 Called from:
-	includes/model/Page.php on line 159
+	includes/model/Page.php on line 207
 
 Arguments:
 	$page
@@ -534,7 +528,7 @@ Arguments:
 update_page
 -----------
 Called from:
-	includes/model/Page.php on line 271
+	includes/model/Page.php on line 319
 
 Arguments:
 	$page
@@ -544,7 +538,7 @@ Arguments:
 add_post
 --------
 Called from:
-	includes/model/Post.php on line 318
+	includes/model/Post.php on line 321
 
 Arguments:
 	$post
@@ -554,7 +548,7 @@ Arguments:
 publish_post
 ------------
 Called from:
-	includes/model/Post.php on line 451
+	includes/model/Post.php on line 454
 
 Arguments:
 	$post
@@ -565,7 +559,7 @@ Arguments:
 update_post
 -----------
 Called from:
-	includes/model/Post.php on line 453
+	includes/model/Post.php on line 456
 
 Arguments:
 	$post
@@ -969,7 +963,7 @@ Arguments:
 related_posts
 -------------
 Called from:
-	includes/class/Theme.php on line 241
+	includes/class/Theme.php on line 252
 
 Target:
 	$ids
@@ -982,7 +976,7 @@ Arguments:
 admin_stylesheets
 -----------------
 Called from:
-	includes/class/Theme.php on line 294
+	includes/class/Theme.php on line 305
 
 Target:
 	$stylesheets
@@ -991,7 +985,7 @@ Target:
 stylesheets
 -----------
 Called from:
-	includes/class/Theme.php on line 325
+	includes/class/Theme.php on line 336
 
 Target:
 	$stylesheets
@@ -1000,7 +994,7 @@ Target:
 admin_scripts
 -------------
 Called from:
-	includes/class/Theme.php on line 355
+	includes/class/Theme.php on line 366
 
 Target:
 	$scripts
@@ -1009,7 +1003,7 @@ Target:
 scripts
 -------
 Called from:
-	includes/class/Theme.php on line 386
+	includes/class/Theme.php on line 397
 
 Target:
 	$scripts
@@ -1018,7 +1012,7 @@ Target:
 admin_links
 -----------
 Called from:
-	includes/class/Theme.php on line 441
+	includes/class/Theme.php on line 452
 
 Target:
 	$links
@@ -1027,7 +1021,7 @@ Target:
 links
 -----
 Called from:
-	includes/class/Theme.php on line 462
+	includes/class/Theme.php on line 473
 
 Target:
 	$links
@@ -1076,7 +1070,7 @@ Arguments:
 posts_export
 ------------
 Called from:
-	includes/controller/Admin.php on line 2759
+	includes/controller/Admin.php on line 2778
 
 Target:
 	$posts_atom
@@ -1088,7 +1082,7 @@ Arguments:
 pages_export
 ------------
 Called from:
-	includes/controller/Admin.php on line 2863
+	includes/controller/Admin.php on line 2883
 
 Target:
 	$pages_atom
@@ -1100,7 +1094,7 @@ Arguments:
 export
 ------
 Called from:
-	includes/controller/Admin.php on line 2952
+	includes/controller/Admin.php on line 2972
 
 Target:
 	$exports
@@ -1109,7 +1103,7 @@ Target:
 before_import
 -------------
 Called from:
-	includes/controller/Admin.php on line 3068
+	includes/controller/Admin.php on line 3088
 
 Target:
 	$imports
@@ -1118,7 +1112,7 @@ Target:
 write_nav
 ---------
 Called from:
-	includes/controller/Admin.php on line 4235
+	includes/controller/Admin.php on line 4255
 
 Target:
 	$write
@@ -1127,7 +1121,7 @@ Target:
 manage_nav
 ----------
 Called from:
-	includes/controller/Admin.php on line 4328
+	includes/controller/Admin.php on line 4348
 
 Target:
 	$manage
@@ -1136,7 +1130,7 @@ Target:
 settings_nav
 ------------
 Called from:
-	includes/controller/Admin.php on line 4358
+	includes/controller/Admin.php on line 4378
 
 Target:
 	$settings
@@ -1145,7 +1139,7 @@ Target:
 extend_nav
 ----------
 Called from:
-	includes/controller/Admin.php on line 4381
+	includes/controller/Admin.php on line 4401
 
 Target:
 	$extend
@@ -1154,7 +1148,7 @@ Target:
 twig_context_admin
 ------------------
 Called from:
-	includes/controller/Admin.php on line 4477
+	includes/controller/Admin.php on line 4497
 
 Target:
 	$this->context
@@ -1164,7 +1158,7 @@ markup_page_title
 -----------------
 Called from:
 	includes/controller/Ajax.php on line 261
-	includes/model/Page.php on line 368
+	includes/model/Page.php on line 433
 
 Target:
 	$content
@@ -1174,7 +1168,7 @@ markup_title
 ------------
 Called from:
 	includes/controller/Ajax.php on line 261
-	includes/model/Page.php on line 368
+	includes/model/Page.php on line 433
 
 Target:
 	$content
@@ -1184,7 +1178,7 @@ markup_page_text
 ----------------
 Called from:
 	includes/controller/Ajax.php on line 265
-	includes/model/Page.php on line 369
+	includes/model/Page.php on line 434
 
 Target:
 	$content
@@ -1194,7 +1188,7 @@ markup_text
 -----------
 Called from:
 	includes/controller/Ajax.php on line 265
-	includes/model/Page.php on line 369
+	includes/model/Page.php on line 434
 	modules/comments/comments.php on line 1162
 	modules/comments/model/Comment.php on line 622
 
@@ -1205,7 +1199,7 @@ Target:
 twig_context_main
 -----------------
 Called from:
-	includes/controller/Main.php on line 1624
+	includes/controller/Main.php on line 1611
 
 Target:
 	$this->context
@@ -1322,7 +1316,7 @@ Target:
 page
 ----
 Called from:
-	includes/model/Page.php on line 62
+	includes/model/Page.php on line 83
 
 Target:
 	$this
@@ -1331,7 +1325,7 @@ Target:
 before_add_page
 ---------------
 Called from:
-	includes/model/Page.php on line 156
+	includes/model/Page.php on line 198
 
 Target:
 	$new_values
@@ -1340,7 +1334,7 @@ Target:
 before_update_page
 ------------------
 Called from:
-	includes/model/Page.php on line 253
+	includes/model/Page.php on line 301
 
 Target:
 	$new_values
@@ -1349,7 +1343,7 @@ Target:
 filter_page
 -----------
 Called from:
-	includes/model/Page.php on line 363
+	includes/model/Page.php on line 428
 
 Target:
 	$this
@@ -1385,7 +1379,7 @@ Target:
 before_update_post
 ------------------
 Called from:
-	includes/model/Post.php on line 396
+	includes/model/Post.php on line 399
 
 Target:
 	$new_values
@@ -1394,7 +1388,7 @@ Target:
 before_update_post_attributes
 -----------------------------
 Called from:
-	includes/model/Post.php on line 405
+	includes/model/Post.php on line 408
 
 Target:
 	$attributes
@@ -1403,7 +1397,7 @@ Target:
 title_from_excerpt
 ------------------
 Called from:
-	includes/model/Post.php on line 762
+	includes/model/Post.php on line 765
 
 Target:
 	$excerpt
@@ -1412,7 +1406,7 @@ Target:
 title
 -----
 Called from:
-	includes/model/Post.php on line 787
+	includes/model/Post.php on line 790
 
 Target:
 	$title
@@ -1424,7 +1418,7 @@ Arguments:
 excerpt
 -------
 Called from:
-	includes/model/Post.php on line 806
+	includes/model/Post.php on line 809
 
 Target:
 	$excerpt
@@ -1436,7 +1430,7 @@ Arguments:
 feed_content
 ------------
 Called from:
-	includes/model/Post.php on line 825
+	includes/model/Post.php on line 828
 
 Target:
 	$feed_content
@@ -1448,7 +1442,7 @@ Arguments:
 filter_post
 -----------
 Called from:
-	includes/model/Post.php on line 911
+	includes/model/Post.php on line 914
 
 Target:
 	$this
