@@ -500,8 +500,8 @@
                     $this->user_id == $user->id
                 ) or
                 (
-                    $user->group->can("delete_own_draft") and
                     $this->status == self::STATUS_DRAFT and
+                    $user->group->can("delete_own_draft") and
                     $this->user_id == $user->id
                 )
             );
@@ -532,8 +532,8 @@
                     $this->user_id == $user->id
                 ) or
                 (
-                    $user->group->can("edit_own_draft") and
                     $this->status == self::STATUS_DRAFT and
+                    $user->group->can("edit_own_draft") and
                     $this->user_id == $user->id
                 )
             );
