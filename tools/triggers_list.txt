@@ -963,7 +963,7 @@ Arguments:
 related_posts
 -------------
 Called from:
-	includes/class/Theme.php on line 252
+	includes/class/Theme.php on line 244
 
 Target:
 	$ids
@@ -976,7 +976,7 @@ Arguments:
 admin_stylesheets
 -----------------
 Called from:
-	includes/class/Theme.php on line 305
+	includes/class/Theme.php on line 297
 
 Target:
 	$stylesheets
@@ -985,7 +985,7 @@ Target:
 stylesheets
 -----------
 Called from:
-	includes/class/Theme.php on line 336
+	includes/class/Theme.php on line 328
 
 Target:
 	$stylesheets
@@ -994,7 +994,7 @@ Target:
 admin_scripts
 -------------
 Called from:
-	includes/class/Theme.php on line 366
+	includes/class/Theme.php on line 358
 
 Target:
 	$scripts
@@ -1003,7 +1003,7 @@ Target:
 scripts
 -------
 Called from:
-	includes/class/Theme.php on line 397
+	includes/class/Theme.php on line 389
 
 Target:
 	$scripts
@@ -1012,7 +1012,7 @@ Target:
 admin_links
 -----------
 Called from:
-	includes/class/Theme.php on line 452
+	includes/class/Theme.php on line 444
 
 Target:
 	$links
@@ -1021,7 +1021,7 @@ Target:
 links
 -----
 Called from:
-	includes/class/Theme.php on line 473
+	includes/class/Theme.php on line 465
 
 Target:
 	$links
