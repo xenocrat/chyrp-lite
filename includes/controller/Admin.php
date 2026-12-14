@@ -1552,7 +1552,16 @@
 
             $sql = SQL::current();
 
-            if (!empty($user->posts)) {
+            $posts = Post::find(
+                array(
+                    "redact" => false,
+                    "where" => array(
+                        "user_id" => $user->id
+                    )
+                )
+            );
+
+            if (!empty($posts)) {
                 if (!empty($_POST['move_posts'])) {
                     $posts_user = new User($_POST['move_posts']);
 
@@ -1563,19 +1572,27 @@
                             code:410
                         );
 
-                    foreach ($user->posts as $post)
+                    foreach ($posts as $post)
                         $sql->update(
                             table:"posts",
                             conds:array("id" => $post->id),
                             data:array("user_id" => $posts_user->id)
                         );
                 } else {
-                    foreach ($user->posts as $post)
+                    foreach ($posts as $post)
                         Post::delete($post->id);
                 }
             }
 
-            if (!empty($user->pages)) {
+            $pages = Page::find(
+                array(
+                    "where" => array(
+                        "user_id" => $user->id
+                    )
+                )
+            );
+
+            if (!empty($pages)) {
                 if (!empty($_POST['move_pages'])) {
                     $pages_user = new User($_POST['move_pages']);
 
@@ -1586,14 +1603,14 @@
                             code:410
                         );
 
-                    foreach ($user->pages as $page)
+                    foreach ($pages as $page)
                         $sql->update(
                             table:"pages",
                             conds:array("id" => $page->id),
                             data:array("user_id" => $pages_user->id)
                         );
                 } else {
-                    foreach ($user->pages as $page)
+                    foreach ($pages as $page)
                         Page::delete($page->id);
                 }
             }
