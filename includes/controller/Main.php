@@ -330,7 +330,9 @@
                         Post::find(
                             array(
                                 "placeholders" => true,
-                                "where" => array("user_id" => $user->id)
+                                "where" => array(
+                                    "user_id" => $user->id
+                                )
                             )
                         ),
                         $this->post_limit
