@@ -52,17 +52,18 @@
                 return $this->caches["pages_list"][$cache_id];
             }
 
+            $visitor = Visitor::current();
+
             $this->caches["pages"]["flat"] = array();
             $this->caches["pages"]["children"] = array();
 
-            $where = array("id NOT" => $exclude);
-
-            if (MAIN)
-                $where["show_in_list"] = true;
-
             $pages = Page::find(
                 array(
-                    "where" => $where,
+                    "redact" => false,
+                    "where" => array(
+                        "id NOT" => $exclude,
+                        "show_in_list" => true
+                    ),
                     "order" => "list_order ASC, title ASC"
                 )
             );
@@ -71,16 +72,26 @@
                 return $this->caches["pages_list"][$cache_id] = array();
 
             foreach ($pages as $page) {
-                if ($page->parent_id != 0)
-                    $this->caches["pages"]["children"][$page->parent_id][] = $page;
+                if (
+                    !$page->public and
+                    !$visitor->group->can("view_page")
+                ) {
+                    $page->body_unfiltered = $page->body = "";
+                }
+
+                $parent_id = $page->parent_id;
+
+                if ($parent_id != 0)
+                    $this->caches["pages"]["children"][$parent_id][] = $page;
             }
 
             foreach ($pages as $page) {
                 if (
                     ($page_id == 0 and $page->parent_id == 0) or
                     ($page->id == $page_id)
-                )
+                ) {
                     $this->recurse_pages($page);
+                }
             }
 
             $list = $this->caches["pages"]["flat"];
@@ -101,13 +112,13 @@
             if (!isset($page->depth))
                 $page->depth = 1;
 
-            $page->children = isset(
+            $page->has_children = isset(
                 $this->caches["pages"]["children"][$page->id]
             );
 
             $this->caches["pages"]["flat"][] = $page;
 
-            if ($page->children) {
+            if ($page->has_children) {
                 foreach (
                     $this->caches["pages"]["children"][$page->id] as $child
                 ) {
