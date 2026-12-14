@@ -170,7 +170,7 @@
                 }
 
                 # This discovers responders native to the controller.
-                if (method_exists($this->controller, $name."_".$method)) {
+                if (is_callable(array($this->controller, $name."_".$method))) {
                     $response = call_user_func_array(
                         array($this->controller, $name."_".$method),
                         $args
