@@ -72,7 +72,9 @@
                 return $this->caches["pages_list"][$cache_id] = array();
 
             foreach ($pages as $page) {
+                # Redact page body if the <Visitor> cannot see it.
                 if (
+                    $page->user_id != $visitor->id and
                     !$page->public and
                     !$visitor->group->can("view_page")
                 ) {
