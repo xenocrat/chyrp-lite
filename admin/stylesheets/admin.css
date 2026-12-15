@@ -777,6 +777,9 @@ table td {
     vertical-align: middle;
     border: 1px solid var(--chyrp-border-grey);
 }
+table:has(td.placeholder) thead {
+    display: none;
+}
 table tbody tr:nth-child(even) td {
     background-color: var(--chyrp-summer-grey);
 }
