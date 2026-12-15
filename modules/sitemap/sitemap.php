@@ -121,6 +121,7 @@
         ): void {
             $posts = Post::find(
                 array(
+                    "placeholders" => true,
                     "where" => array("status" => "public"),
                     "order" => "id DESC"
                 )
@@ -128,6 +129,7 @@
 
             $pages = Page::find(
                 array(
+                    "placeholders" => true,
                     "where" => array("public" => true),
                     "order" => "list_order ASC"
                 )
@@ -151,7 +153,12 @@
                    '</changefreq>'."\n".
                    '</url>'."\n";
 
-            foreach ($posts as $post) {
+            foreach ($posts[0] as $placeholder) {
+                $post = new Post(
+                    null,
+                    array("read_from" => $placeholder)
+                );
+
                 $lastmod = ($post->updated) ?
                     $post->updated_at :
                     $post->created_at ;
@@ -170,9 +177,16 @@
                        (($post->pinned) ? "1.0" : "0.5").
                        '</priority>'."\n".
                        '</url>'."\n";
+
+                unset($post);
             }
 
-            foreach ($pages as $page) {
+            foreach ($pages[0] as $placeholder) {
+                $page = new Page(
+                    null,
+                    array("read_from" => $placeholder)
+                );
+
                 $lastmod = ($page->updated) ?
                     $page->updated_at :
                     $page->created_at ;
@@ -191,6 +205,8 @@
                        (($page->show_in_list) ? "1.0" : "0.5").
                        '</priority>'."\n".
                        '</url>'."\n";
+
+                unset($page);
             }
 
             $xml.= '</urlset>'."\n";
