@@ -268,17 +268,19 @@
             elseif (is_array($id))
                 $options["where"] = array_merge($options["where"], $id);
 
-            $cache_id = serialize($options);
+            $cache_id = hash(
+                "md5",
+                serialize($options["read_from"] ?? $options)
+            );
+
             $cache_obj = self::$caches[$model_name][$cache_id] ?? null ;
 
             # Use a cloned object from the cache.
-            if (empty($options["read_from"])) {
-                if (isset($cache_obj)) {
-                    foreach ($cache_obj as $attr => $val)
-                        $model->$attr = $val;
+            if (isset($cache_obj)) {
+                foreach ($cache_obj as $key => $val)
+                    $model->$key = $val;
 
-                    return;
-                }
+                return;
             }
 
             $sql = SQL::current();
@@ -353,10 +355,8 @@
                 );
 
             # Clone the object and cache it.
-            if (empty($options["read_from"])) {
-                $clone = clone $model;
-                self::$caches[$model_name][$cache_id] = $clone;
-            }
+            $clone = clone $model;
+            self::$caches[$model_name][$cache_id] = $clone;
         }
 
         /**
