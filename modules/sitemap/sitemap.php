@@ -119,24 +119,12 @@
          */
         public function make_sitemap(
         ): void {
-            $results = SQL::current()->select(
-                "posts",
-                "id",
-                array("status" => "public"),
-                array("id DESC")
-            )->fetchAll();
-
-            $ids = array();
-
-            foreach ($results as $result)
-                $ids[] = $result["id"];
-
-            if (!empty($ids))
-                $posts = Post::find(
-                    array("where" => array("id" => $ids))
-                );
-            else
-                $posts = array();
+            $posts = Post::find(
+                array(
+                    "where" => array("status" => "public"),
+                    "order" => "id DESC"
+                )
+            );
 
             $pages = Page::find(
                 array(
