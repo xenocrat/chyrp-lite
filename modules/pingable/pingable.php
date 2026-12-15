@@ -223,16 +223,21 @@
                 );
 
             # Redirect searches to a clean URL or dirty GET depending on configuration.
-            if (isset($_POST['query']))
-                redirect(
-                    "manage_pingbacks/query/".
-                    str_ireplace(
-                        array("%2F", "%5C"),
-                        "%5F",
-                        urlencode($_POST['query'])
-                    ).
-                    "/"
-                );
+            if (isset($_POST['query'])) {
+                if ($_POST['query'] != "") {
+                    redirect(
+                        "manage_pingbacks/query/".
+                        str_ireplace(
+                            array("%2F", "%5C"),
+                            "%5F",
+                            urlencode($_POST['query'])
+                        ).
+                        "/"
+                    );
+                } else {
+                    redirect("manage_pingbacks");
+                }
+            }
 
             fallback($_GET['query'], "");
 
