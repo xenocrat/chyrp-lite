@@ -94,6 +94,7 @@
                 "table" => "post_attributes",
                 "where" => "post_id = posts.id"
             );
+
             $options["select"] = array_merge(
                 array(
                     "posts.*",
@@ -102,17 +103,45 @@
                 ),
                 fallback($options["select"], array())
             );
-            $options["ignore_dupes"] = array("attribute_names", "attribute_values");
+
+            $options["ignore_dupes"] = array(
+                "attribute_names",
+                "attribute_values"
+            );
 
             parent::grab($this, $post_id, $options);
 
             if ($this->no_results)
                 return;
 
+            if (empty($this->attribute_names)) {
+                $attributes = SQL::current()->select(
+                    tables:"post_attributes",
+                    fields:array(
+                        "post_attributes.name",
+                        "post_attributes.value"
+                    ),
+                    conds:array(
+                        "post_id" => $this->id
+                    )
+                )->fetchAll();
+
+                $this->attribute_names = array_column(
+                    $attributes,
+                    "name"
+                );
+
+                $this->attribute_values = array_column(
+                    $attributes,
+                    "value"
+                );
+            } else {
+                $this->attribute_names = (array) $this->attribute_names;
+                $this->attribute_values = (array) $this->attribute_values;
+            }
+
             $this->slug = $this->url;
             $this->filtered = (!isset($options["filter"]) or $options["filter"]);
-            $this->attribute_values = (array) $this->attribute_values;
-            $this->attribute_names  = (array) $this->attribute_names;
 
             $this->attributes = ($this->attribute_names) ?
                 array_combine(
@@ -123,6 +152,9 @@
 
             foreach($this->attributes as $key => $val) {
                 if (empty($key))
+                    continue;
+
+                if (is_numeric($key))
                     continue;
 
                 if (property_exists($this, $key))
@@ -189,15 +221,29 @@
                 "table" => "post_attributes",
                 "where" => "post_id = posts.id"
             );
-            $options["select"] = array_merge(
-                array(
-                    "posts.*",
-                    "post_attributes.name AS attribute_names",
-                    "post_attributes.value AS attribute_values"
-                ),
-                fallback($options["select"], array())
+
+            if (isset($options["placeholders"]) and $options["placeholders"]) {
+                $options["select"] = array_merge(
+                    array(
+                        "posts.*"
+                    ),
+                    fallback($options["select"], array())
+                );
+            } else {
+                $options["select"] = array_merge(
+                    array(
+                        "posts.*",
+                        "post_attributes.name AS attribute_names",
+                        "post_attributes.value AS attribute_values"
+                    ),
+                    fallback($options["select"], array())
+                );
+            }
+
+            $options["ignore_dupes"] = array(
+                "attribute_names",
+                "attribute_values"
             );
-            $options["ignore_dupes"] = array("attribute_names", "attribute_values");
 
             fallback($options["order"], "pinned DESC, created_at DESC, id DESC");
 
@@ -283,8 +329,8 @@
             $attributes = array_merge($values, $options);
             $trigger->filter($attributes, "before_add_post_attributes");
 
-            $attribute_values = array_values($attributes);
             $attribute_names = array_keys($attributes);
+            $attribute_values = array_values($attributes);
 
             # Insert the post attributes.
             foreach ($attributes as $name => $value)
@@ -401,8 +447,8 @@
             $attributes = array_merge($values, $options);
             $trigger->filter($attributes, "before_update_post_attributes");
 
-            $attribute_values = array_values($attributes);
             $attribute_names = array_keys($attributes);
+            $attribute_values = array_values($attributes);
 
             # Replace the post attributes.
             foreach ($attributes as $name => $value)
