@@ -2,7 +2,7 @@
 return array(
     "name"          => __("Tagginator", "tags"),
     "url"           => "http://chyrplite.net/",
-    "version"       => "2026.02",
+    "version"       => "2027.01",
     "description"   => __("Adds tagging functionality to posts.", "tags"),
     "author"        => array(
         "name"      => "Chyrp Team",

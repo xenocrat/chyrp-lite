@@ -406,35 +406,18 @@
             if (!$visitor->group->can("edit_draft", "edit_post", "delete_draft", "delete_post"))
                 $where["user_id"] = $visitor->id;
 
-            $results = Post::find(
-                array(
-                    "placeholders" => true,
-                    "drafts" => true,
-                    "where" => $where,
-                    "params" => $params
-                )
+            $posts = new Paginator(
+                Post::find(
+                    array(
+                        "placeholders" => true,
+                        "drafts" => true,
+                        "where" => $where,
+                        "params" => $params,
+                        "order" => $order
+                    )
+                ),
+                $admin->post_limit
             );
-
-            $ids = array();
-
-            foreach ($results[0] as $result)
-                $ids[] = $result["id"];
-
-            if (!empty($ids)) {
-                $posts = new Paginator(
-                    Post::find(
-                        array(
-                            "placeholders" => true,
-                            "drafts" => true,
-                            "where" => array("id" => $ids),
-                            "order" => $order
-                        )
-                    ),
-                    $admin->post_limit
-                );
-            } else {
-                $posts = new Paginator(array());
-            }
 
             $post_statuses = array();
 
@@ -818,7 +801,9 @@
                 Post::find(
                     array(
                         "placeholders" => true,
-                        "where" => array("id" => $tag["post_ids"])
+                        "where" => array(
+                            "id" => $tag["post_ids"]
+                        )
                     )
                 ),
                 $main->post_limit
