@@ -200,7 +200,9 @@
             $results = Post::find(
                 array(
                     "placeholders" => true,
-                    "where" => array("status" => "public"),
+                    "where" => array(
+                        "status" => "public"
+                    ),
                     "order" => "created_at DESC, id DESC"
                 )
             );
@@ -208,11 +210,12 @@
             $posts = array();
 
             for ($i = 0; $i < $limit; $i++) {
-                if (isset($results[0][$i]))
+                if (isset($results[0][$i])) {
                     $posts[] = new Post(
                         null,
                         array("read_from" => $results[0][$i])
                     );
+                }
             }
 
             return $this->caches["recent_posts"][$limit] = $posts;
@@ -249,7 +252,9 @@
             $results = Post::find(
                 array(
                     "placeholders" => true,
-                    "where" => array("id" => array_unique($ids)),
+                    "where" => array(
+                        "id" => array_unique($ids)
+                    ),
                     "order" => "created_at DESC, id DESC")
             );
 
