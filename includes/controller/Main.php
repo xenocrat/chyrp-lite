@@ -522,7 +522,7 @@
             $visitor = Visitor::current();
 
             # Redirect searches to a clean URL or dirty GET depending on configuration.
-            if (isset($_POST['query']))
+            if (isset($_POST['query'])) {
                 redirect(
                     "search/".
                     str_ireplace(
@@ -532,6 +532,7 @@
                     ).
                     "/"
                 );
+            }
 
             if (!isset($_GET['query']) or $_GET['query'] == "")
                 Flash::warning(
