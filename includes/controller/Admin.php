@@ -546,35 +546,18 @@
             if (!$visitor->group->can("edit_draft", "edit_post", "delete_draft", "delete_post"))
                 $where["user_id"] = $visitor->id;
 
-            $results = Post::find(
-                array(
-                    "placeholders" => true,
-                    "drafts" => true,
-                    "where" => $where,
-                    "params" => $params
-                )
+            $posts = new Paginator(
+                Post::find(
+                    array(
+                        "placeholders" => true,
+                        "drafts" => true,
+                        "where" => $where,
+                        "params" => $params,
+                        "order" => $order
+                    )
+                ),
+                $this->post_limit
             );
-
-            $ids = array();
-
-            foreach ($results[0] as $result)
-                $ids[] = $result["id"];
-
-            if (!empty($ids)) {
-                $posts = new Paginator(
-                    Post::find(
-                        array(
-                            "placeholders" => true,
-                            "drafts" => true,
-                            "where" => array("id" => $ids),
-                            "order" => $order
-                        )
-                    ),
-                    $this->post_limit
-                );
-            } else {
-                $posts = new Paginator(array());
-            }
 
             $post_statuses = array();
 
@@ -2662,34 +2645,18 @@
                     "posts"
                 );
 
-                $results = Post::find(
+                $posts = Post::find(
                     array(
                         "placeholders" => true,
                         "redact" => false,
                         "where" => $where,
-                        "params" => $params
+                        "params" => $params,
+                        "order" => "id ASC"
+                    ),
+                    array(
+                        "filter" => false
                     )
                 );
-
-                $ids = array();
-
-                foreach ($results[0] as $result)
-                    $ids[] = $result["id"];
-
-                if (!empty($ids)) {
-                    $posts = Post::find(
-                        array(
-                            "redact" => false,
-                            "where" => array("id" => $ids),
-                            "order" => "id ASC"
-                        ),
-                        array(
-                            "filter" => false
-                        )
-                    );
-                } else {
-                    $posts = array();
-                }
 
                 $posts_atom = '<?xml version="1.0" encoding="UTF-8"?>'."\n".
                     '<feed xmlns="http://www.w3.org/2005/Atom"'.
@@ -2713,7 +2680,12 @@
                     CHYRP_VERSION.
                     '">Chyrp</generator>'."\n";
 
-                foreach ($posts as $post) {
+                foreach ($posts[0] as $placeholder) {
+                    $post = new Post(
+                        null,
+                        array("read_from" => $placeholder)
+                    );
+
                     $updated = ($post->updated) ?
                         $post->updated_at :
                         $post->created_at ;
@@ -2781,6 +2753,7 @@
 
                 $posts_atom.= '</feed>'."\n";
                 $exports["posts.atom"] = $posts_atom;
+                unset($post);
             }
 
             if (isset($_POST['pages'])) {
@@ -2794,6 +2767,7 @@
 
                 $pages = Page::find(
                     array(
+                        "placeholders" => true,
                         "redact" => false,
                         "where" => $where,
                         "params" => $params,
@@ -2824,7 +2798,12 @@
                     CHYRP_VERSION.
                     '">Chyrp</generator>'."\n";
 
-                foreach ($pages as $page) {
+                foreach ($pages[0] as $placeholder) {
+                    $page = new Page(
+                        null,
+                        array("read_from" => $placeholder)
+                    );
+
                     $updated = ($page->updated) ?
                         $page->updated_at :
                         $page->created_at ;
@@ -2886,6 +2865,7 @@
 
                 $pages_atom.= '</feed>'."\n";
                 $exports["pages.atom"] = $pages_atom;
+                unset($page);
             }
 
             if (isset($_POST['groups'])) {
