@@ -309,26 +309,24 @@
                 );
 
             # Redirect searches to a clean URL or dirty GET depending on configuration.
-            if (isset($_POST['query'])) {
-                if ($_POST['query'] != "") {
-                    redirect(
-                        "manage_tags/query/".
-                        str_ireplace(
-                            array("%2F", "%5C"),
-                            "%5F",
-                            urlencode($_POST['query'])
-                        ).
-                        "/"
-                    );
-                } else {
-                    redirect("manage_tags");
-                }
+            if (isset($_POST['search'])) {
+                redirect(
+                    "manage_tags/search/".
+                    str_ireplace(
+                        array("%2F", "%5C"),
+                        "%5F",
+                        urlencode($_POST['search'])
+                    ).
+                    "/"
+                );
             }
+
+            if (isset($_GET['search']) and $_GET['search'] == "")
+                redirect("manage_tags");
 
             if (isset($_POST['sort']))
                 $_SESSION['tags_sort'] = $_POST['sort'];
 
-            $search = isset($_GET['search']) ? $_GET['search'] : "" ;
             $sort = fallback($_SESSION['tags_sort'], "popularity_desc");
 
             $columns = array(
@@ -338,10 +336,10 @@
 
             $tag_cloud = $this->tag_cloud(sort:$sort);
 
-            if ($search != "") {
+            if (isset($_GET['search'])) {
                 $tags = $tag_cloud;
                 $tag_cloud = array();
-                $encoded = $this->tags_encoded($search);
+                $encoded = $this->tags_encoded($_GET['search']);
 
                 foreach ($tags as $tag) {
                     if (
@@ -373,20 +371,19 @@
 
             # Redirect searches to a clean URL or dirty GET depending on configuration.
             if (isset($_POST['query'])) {
-                if ($_POST['query'] != "") {
-                    redirect(
-                        "posts_tagged/query/".
-                        str_ireplace(
-                            array("%2F", "%5C"),
-                            "%5F",
-                            urlencode($_POST['query'])
-                        ).
-                        "/"
-                    );
-                } else {
-                    redirect("posts_tagged");
-                }
+                redirect(
+                    "posts_tagged/query/".
+                    str_ireplace(
+                        array("%2F", "%5C"),
+                        "%5F",
+                        urlencode($_POST['query'])
+                    ).
+                    "/"
+                );
             }
+
+            if (isset($_GET['query']) and $_GET['query'] == "")
+                redirect("posts_tagged");
 
             fallback($_GET['query'], "");
 

@@ -103,18 +103,31 @@
             if (!empty($route->arg[0]) and !str_starts_with($route->arg[0], "?")) {
                 $route->action = $route->arg[0];
 
-                if (!empty($route->arg[1]) and isset($route->arg[2]))
-                    $_GET[$route->arg[1]] = $route->arg[2];
+                if (!empty($route->arg[1])) {
+                    if (isset($route->arg[2])) {
+                        $_GET[$route->arg[1]] = $route->arg[2];
+                    } else {
+                        $_GET[$route->arg[1]] = "";
+                    }
+                }
 
-                if (!empty($route->arg[3]) and isset($route->arg[4]))
-                    $_GET[$route->arg[3]] = $route->arg[4];
+                if (!empty($route->arg[3])) {
+                    if (isset($route->arg[4])) {
+                        $_GET[$route->arg[3]] = $route->arg[4];
+                    } else {
+                        $_GET[$route->arg[3]] = "";
+                    }
+                }
+
+                if (!empty($route->arg[5]))
+                    $_GET[$route->arg[5]] = "";
             }
 
             # Discover feed requests.
             if (
                 $route->action == "feed" or
                 $route->arg[0] == "feed" or
-                preg_match("/\/feed\/?$/", $route->request)
+                isset($_GET['feed'])
             ) {
                 $this->feed = true;
             }
@@ -523,20 +536,19 @@
 
             # Redirect searches to a clean URL or dirty GET depending on configuration.
             if (isset($_POST['query'])) {
-                if ($_POST['query'] != "") {
-                    redirect(
-                        "manage_posts/query/".
-                        str_ireplace(
-                            array("%2F", "%5C"),
-                            "%5F",
-                            urlencode($_POST['query'])
-                        ).
-                        "/"
-                    );
-                } else {
-                    redirect("manage_posts");
-                }
+                redirect(
+                    "manage_posts/query/".
+                    str_ireplace(
+                        array("%2F", "%5C"),
+                        "%5F",
+                        urlencode($_POST['query'])
+                    ).
+                    "/"
+                );
             }
+
+            if (isset($_GET['query']) and $_GET['query'] == "")
+                redirect("manage_posts");
 
             fallback($_GET['query'], "");
 
@@ -978,20 +990,19 @@
 
             # Redirect searches to a clean URL or dirty GET depending on configuration.
             if (isset($_POST['query'])) {
-                if ($_POST['query'] != "") {
-                    redirect(
-                        "manage_pages/query/".
-                        str_ireplace(
-                            array("%2F", "%5C"),
-                            "%5F",
-                            urlencode($_POST['query'])
-                        ).
-                        "/"
-                    );
-                } else {
-                    redirect("manage_pages");
-                }
+                redirect(
+                    "manage_pages/query/".
+                    str_ireplace(
+                        array("%2F", "%5C"),
+                        "%5F",
+                        urlencode($_POST['query'])
+                    ).
+                    "/"
+                );
             }
+
+            if (isset($_GET['query']) and $_GET['query'] == "")
+                redirect("manage_pages");
 
             fallback($_GET['query'], "");
 
@@ -1633,20 +1644,19 @@
 
             # Redirect searches to a clean URL or dirty GET depending on configuration.
             if (isset($_POST['query'])) {
-                if ($_POST['query'] != "") {
-                    redirect(
-                        "manage_users/query/".
-                        str_ireplace(
-                            array("%2F", "%5C"),
-                            "%5F",
-                            urlencode($_POST['query'])
-                        ).
-                        "/"
-                    );
-                } else {
-                    redirect("manage_users");
-                }
+                redirect(
+                    "manage_users/query/".
+                    str_ireplace(
+                        array("%2F", "%5C"),
+                        "%5F",
+                        urlencode($_POST['query'])
+                    ).
+                    "/"
+                );
             }
+
+            if (isset($_GET['query']) and $_GET['query'] == "")
+                redirect("manage_users");
 
             fallback($_GET['query'], "");
 
@@ -2091,23 +2101,22 @@
                 );
 
             # Redirect searches to a clean URL or dirty GET depending on configuration.
-            if (isset($_POST['query'])) {
-                if ($_POST['query'] != "") {
-                    redirect(
-                        "manage_groups/query/".
-                        str_ireplace(
-                            array("%2F", "%5C"),
-                            "%5F",
-                            urlencode($_POST['query'])
-                        ).
-                        "/"
-                    );
-                } else {
-                    redirect("manage_groups");
-                }
+            if (isset($_POST['search'])) {
+                redirect(
+                    "manage_groups/search/".
+                    str_ireplace(
+                        array("%2F", "%5C"),
+                        "%5F",
+                        urlencode($_POST['search'])
+                    ).
+                    "/"
+                );
             }
 
-            if (isset($_GET['search']) and $_GET['search'] != "") {
+            if (isset($_GET['search']) and $_GET['search'] == "")
+                redirect("manage_groups");
+
+            if (isset($_GET['search'])) {
                 $user = new User(
                     array("login" => $_GET['search'])
                 );
@@ -2425,20 +2434,19 @@
 
             # Redirect searches to a clean URL or dirty GET depending on configuration.
             if (isset($_POST['query'])) {
-                if ($_POST['query'] != "") {
-                    redirect(
-                        "manage_uploads/query/".
-                        str_ireplace(
-                            array("%2F", "%5C"),
-                            "%5F",
-                            urlencode($_POST['query'])
-                        ).
-                        "/"
-                    );
-                } else {
-                    redirect("manage_uploads");
-                }
+                redirect(
+                    "manage_uploads/query/".
+                    str_ireplace(
+                        array("%2F", "%5C"),
+                        "%5F",
+                        urlencode($_POST['query'])
+                    ).
+                    "/"
+                );
             }
+
+            if (isset($_GET['query']) and $_GET['query'] == "")
+                redirect("manage_uploads");
 
             if (isset($_POST['sort']))
                 $_SESSION['uploads_sort'] = $_POST['sort'];
