@@ -148,6 +148,9 @@
                 if (isset($route->arg[1]))
                     $_GET['query'] = $route->arg[1];
 
+                if (end($route->arg) == "feed")
+                    $this->feed = false;
+
                 return $route->action = "search";
             }
 
