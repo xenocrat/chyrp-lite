@@ -254,6 +254,9 @@
                 if (isset($route->arg[1]))
                     $_GET['name'] = $route->arg[1];
 
+                if (count($route->arg) == 2 and $route->arg[1] == "feed")
+                    $route->controller->feed = false;
+
                 $route->action = "tag";
             }
         }
