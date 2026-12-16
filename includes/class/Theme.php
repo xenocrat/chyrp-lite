@@ -499,36 +499,6 @@
         }
 
         /**
-         * Function: feed_url
-         * Constructs a clean or dirty feed URL.
-         */
-        public function feed_url(
-            $url
-        ): string {
-            $config = Config::current();
-            $route = Route::current();
-            $request = unfix($url);
-
-            $clean = (
-                $config->clean_urls and
-                $route->controller->clean_urls
-            );
-
-            $feed_url = ($clean) ?
-                rtrim($request, "/")."/feed/"
-                :
-                $request.
-                (
-                    str_contains($request, "?") ?
-                        "&feed" :
-                        "?feed"
-                )
-                ;
-
-            return fix($feed_url, true);
-        }
-
-        /**
          * Function: load_time
          * Returns the total elapsed time for this page load.
          */
