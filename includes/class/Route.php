@@ -258,22 +258,6 @@
             $urls = $controller->urls;
             Trigger::current()->filter($urls, "parse_urls", $controller);
 
-            # Generate a feed variant of all dirty translations
-            # not native to the controller.
-            foreach (
-                array_diff_assoc($urls, $controller->urls) as $key => $value
-            ) {
-                $delimiter = substr($key, 0, 1);
-
-                $index = (
-                    substr($key, 0, -1).
-                    preg_quote("feed/", $delimiter).
-                    $delimiter
-                );
-
-                $urls[$index] = $value."&amp;feed";
-            }
-
             # Add a fallback for single parameter translations.
             $urls['|/([^/]+)/$|'] = '/?action=$1';
 
@@ -286,6 +270,43 @@
             );
 
             return fix($base.$translation, true);
+        }
+
+        /**
+         * Function: feed_url
+         * Constructs a clean or dirty feed URL.
+         *
+         * Parameters:
+         *     $url - The URL to use as the basis.
+         *     $controller - The controller to use (default: <Route.controller>).
+         */
+        public static function feed_url(
+            $url,
+            $controller = null
+        ): string {
+            $config = Config::current();
+            $request = unfix($url);
+
+            if (!isset($controller))
+                $controller = Route::current()->controller;
+
+            $clean = (
+                $config->clean_urls and
+                $controller->clean_urls
+            );
+
+            $feed_url = ($clean) ?
+                rtrim($request, "/")."/feed/"
+                :
+                $request.
+                (
+                    str_contains($request, "?") ?
+                        "&feed" :
+                        "?feed"
+                )
+                ;
+
+            return fix($feed_url, true);
         }
 
         /**
