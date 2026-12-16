@@ -1199,15 +1199,12 @@
         public function links(
             $links
         ): array {
-            $route = Route::current();
-            $theme = Theme::current();
-
             $post =
-                $route->controller->context["post"] ??
+                Route::current()->controller->context["post"] ??
                 false ;
 
             if ($post instanceof Post) {
-                $feed_url = $theme->feed_url($post->url());
+                $feed_url = Route::feed_url($post->url());
                 $text = oneof($post->title(), ucfirst($post->feather));
                 $title = _f("Comments on &#8220;%s&#8221;", $text, "comments");
 
@@ -1225,18 +1222,15 @@
             $links
         ): array {
             $config = Config::current();
-            $route = Route::current();
-            $theme = Theme::current();
-            $visitor = Visitor::current();
             $admin = AdminController::current();
 
             $comments =
-                $route->controller->context["comments"] ??
+                Route::current()->controller->context["comments"] ??
                 false ;
 
             if ($comments instanceof Paginator) {
                 $page_url = url("manage_comments", $admin);
-                $feed_url = $theme->feed_url($page_url);
+                $feed_url = Route::feed_url($page_url, $admin);
                 $title = _f("Comments on &#8220;%s&#8221;", $config->name, "comments");
 
                 $links[] = array(
@@ -1246,7 +1240,7 @@
                 );
 
                 $page_url = url("manage_spam", $admin);
-                $feed_url = $theme->feed_url($page_url);
+                $feed_url = Route::feed_url($page_url, $admin);
                 $title = _f("Spam comments on &#8220;%s&#8221;", $config->name, "comments");
 
                 $links[] = array(
