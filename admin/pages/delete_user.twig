@@ -8,7 +8,7 @@
 <p>
 {{ "&#8220;%s&#8221; will be permanently deleted." | translate | format(user.login | fix(false, true)) }}
 </p>
-{% if post_count is not empty %}
+{% if post_count > 0 %}
 <p>
 <label for="move_posts">{{ "Attribute posts to:" | translate }}</label>
 {#- -#}
@@ -24,7 +24,7 @@
 </select>
 </p>
 {% endif %}
-{% if page_count is not empty %}
+{% if page_count > 0 %}
 <p>
 <label for="move_pages">{{ "Attribute pages to:" | translate }}</label>
 {#- -#}
