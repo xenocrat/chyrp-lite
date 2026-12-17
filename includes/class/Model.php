@@ -270,7 +270,7 @@
 
             $cache_id = hash(
                 "md5",
-                serialize($options["read_from"] ?? $options)
+                serialize($options["read_from"] ?: $options)
             );
 
             $cache_obj = self::$caches[$model_name][$cache_id] ?? null ;
