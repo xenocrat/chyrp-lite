@@ -951,22 +951,10 @@
                     __("Page not found.")
                 );
 
-            foreach ($page->children as $child)
-                if (isset($_POST['destroy_children'])) {
-                    Page::delete($child->id, true);
-                } else {
-                    $child->update(
-                        title:$child->title,
-                        body:$child->body,
-                        parent_id:0,
-                        public:$child->public,
-                        show_in_list:$child->show_in_list,
-                        list_order:$child->list_order,
-                        url:$child->url
-                    );
-                }
-
-            Page::delete($page->id);
+            Page::delete(
+                $page->id,
+                isset($_POST['destroy_children'])
+            );
 
             Flash::notice(
                 __("Page deleted."),
@@ -1452,6 +1440,7 @@
         public function admin_delete_user(
         ): void {
             $visitor = Visitor::current();
+            $sql = SQL::current();
 
             if (!$visitor->group->can("delete_user"))
                 show_403(
@@ -1487,17 +1476,29 @@
                     "manage_users"
                 );
 
-            $options = array(
-                "where" => array(
-                    "id NOT" => $user->id
-                )
+            $post_count = $sql->count(
+                tables:"posts",
+                conds:array("user_id" => $user->id)
+            );
+
+            $page_count = $sql->count(
+                tables:"pages",
+                conds:array("user_id" => $user->id)
             );
 
             $this->display(
                 "pages".DIR."delete_user",
                 array(
                     "user" => $user,
-                    "users" => User::find($options)
+                    "post_count" => $post_count,
+                    "page_count" => $page_count,
+                    "users" => User::find(
+                        array(
+                            "where" => array(
+                                "id NOT" => $user->id
+                            )
+                        )
+                    )
                 )
             );
         }
@@ -1509,6 +1510,7 @@
         public function admin_destroy_user(
         ): never {
             $visitor = Visitor::current();
+            $sql = SQL::current();
             fallback($_SESSION['admin_redirect_to'], "manage_users");
 
             if (!$visitor->group->can("delete_user"))
@@ -1554,8 +1556,6 @@
                     $_SESSION['admin_redirect_to']
                 );
 
-            $sql = SQL::current();
-
             $posts = Post::find(
                 array(
                     "redact" => false,
@@ -1576,15 +1576,15 @@
                             code:410
                         );
 
-                    foreach ($posts as $post)
-                        $sql->update(
-                            table:"posts",
-                            conds:array("id" => $post->id),
-                            data:array("user_id" => $posts_user->id)
+                    foreach ($posts as $post) {
+                        $post->update(
+                            user:$posts_user
                         );
+                    }
                 } else {
-                    foreach ($posts as $post)
+                    foreach ($posts as $post) {
                         Post::delete($post->id);
+                    }
                 }
             }
 
@@ -1608,15 +1608,15 @@
                             code:410
                         );
 
-                    foreach ($pages as $page)
-                        $sql->update(
-                            table:"pages",
-                            conds:array("id" => $page->id),
-                            data:array("user_id" => $pages_user->id)
+                    foreach ($pages as $page) {
+                        $page->update(
+                            user:$pages_user
                         );
+                    }
                 } else {
-                    foreach ($pages as $page)
+                    foreach ($pages as $page) {
                         Page::delete($page->id);
+                    }
                 }
             }
 
@@ -1981,8 +1981,11 @@
                             code:410
                         );
 
-                    foreach ($group->users as $user)
-                        $user->update(group_id:$member_group->id);
+                    foreach ($group->users as $user) {
+                        $user->update(
+                            group_id:$member_group->id
+                        );
+                    }
 
                 } else {
                     error(
@@ -2324,15 +2327,15 @@
                 );
 
             $post_count = $sql->count(
-                "post_attributes",
-                "value LIKE :query",
-                array(":query" => "%".$filename."%")
+                tables:"post_attributes",
+                conds:"value LIKE :query",
+                params:array(":query" => "%".$filename."%")
             );
 
             $page_count = $sql->count(
-                "pages",
-                "body LIKE :query",
-                array(":query" => "%".$filename."%")
+                tables:"pages",
+                conds:"body LIKE :query",
+                params:array(":query" => "%".$filename."%")
             );
 
             if ($post_count > 0)
