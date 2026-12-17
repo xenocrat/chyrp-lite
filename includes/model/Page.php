@@ -471,14 +471,14 @@
 
             $pages = self::find(
                 array(
-                    "redact" => false,
                     "where" => array(
                         "url" => $hierarchy
                     )
                 )
             );
 
-            # One of the URLs in the page hierarchy is invalid.
+            # One of the URLs in the page hierarchy is invalid
+            # or not visible to this user: the chain is broken.
             if (count($pages) != count($hierarchy))
                 return false;
 
@@ -488,14 +488,9 @@
             # Loop over the pages until we find the one we want.
             foreach ($pages as $page) {
                 if ($page->url == $needle) {
-                    if (
-                        $page->public or
-                        $visitor->group->can("view_page")
-                    ) {
-                        return isset($route) ?
-                            $route->try["page"] = array($page) :
-                            $page ;
-                    }
+                    return isset($route) ?
+                        $route->try["page"] = array($page) :
+                        $page ;
                 }
             }
 
