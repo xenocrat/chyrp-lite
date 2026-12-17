@@ -49,7 +49,7 @@
             $post_id = null,
             $options = array()
         ) {
-            if (!isset($post_id) and empty($options)) {
+            if (empty($post_id) and empty($options)) {
                 $this->no_results = true;
                 return;
             }

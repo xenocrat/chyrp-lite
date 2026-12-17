@@ -14,7 +14,8 @@
          * Function: __construct
          * Checks if a valid user is logged in.
          */
-        private function __construct() {
+        private function __construct(
+        ) {
             # The user ID of the current visitor. 0 if not logged in.
             $this->id = 0;
 

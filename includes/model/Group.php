@@ -23,6 +23,11 @@
             $group_id = null,
             $options = array()
         ) {
+            if (empty($group_id) and empty($options)) {
+                $this->no_results = true;
+                return;
+            }
+
             $options["left_join"][] = array(
                 "table" => "permissions",
                 "where" => "group_id = groups.id"

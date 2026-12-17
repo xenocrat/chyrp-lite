@@ -25,6 +25,11 @@
             $user_id,
             $options = array()
         ) {
+            if (empty($user_id) and empty($options)) {
+                $this->no_results = true;
+                return;
+            }
+
             parent::grab($this, $user_id, $options);
 
             if ($this->no_results)
