@@ -274,7 +274,7 @@
 
         /**
          * Function: feed_url
-         * Uses a controller to construct a clean or dirty feed URL.
+         * Uses a controller to construct a feed URL from a clean or dirty URL.
          *
          * Parameters:
          *     $url - The URL to use as the basis.
