@@ -532,7 +532,7 @@
                     post_id:$post->id,
                     user_id:(!$user->no_results) ? $user->id : 0,
                     timestamp:datetime((string) $timestamp),
-                    session_hash:uniqid("imported_", true)
+                    session_hash:random(32)
                 );
             }
         }

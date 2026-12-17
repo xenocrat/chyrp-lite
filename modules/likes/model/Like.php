@@ -196,7 +196,7 @@
          */
         private static function session_hash(
         ): string {
-            return md5(session_id());
+            return md5(session_id() ?: random(32));
         }
 
         /**
