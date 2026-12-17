@@ -542,13 +542,20 @@
             $post
         ): string {
             $likes = Like::find(
-                array("where" => array("post_id" => $post->id))
+                array(
+                    "where" => array(
+                        "post_id" => $post->id
+                    )
+                )
             );
 
             foreach ($likes as $like) {
                 $atom.= '<chyrp:like>'."\n".
                     '<chyrp:login>'.
-                    fix($like->user->login, false, true).
+                    ($like->user->no_results ? 
+                        "" :
+                        fix($like->user->login, false, true)
+                    ).
                     '</chyrp:login>'."\n".
                     '<published>'.
                     when(DATE_ATOM, $like->timestamp).

@@ -392,7 +392,11 @@
             $post
         ): string {
             $pingbacks = Pingback::find(
-                array("where" => array("post_id" => $post->id))
+                array(
+                    "where" => array(
+                        "post_id" => $post->id
+                    )
+                )
             );
 
             foreach ($pingbacks as $pingback) {

@@ -267,13 +267,20 @@
             $post
         ): string {
             $views = View::find(
-                array("where" => array("post_id" => $post->id))
+                array(
+                    "where" => array(
+                        "post_id" => $post->id
+                    )
+                )
             );
 
             foreach ($views as $view) {
                 $atom.= '<chyrp:view>'."\n".
                     '<chyrp:login>'.
-                    fix($view->user->login, false, true).
+                    ($view->user->no_results ? 
+                        "" :
+                        fix($view->user->login, false, true)
+                    ).
                     '</chyrp:login>'."\n".
                     '<published>'.
                     when(DATE_ATOM, $view->created_at).
