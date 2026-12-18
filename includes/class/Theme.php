@@ -499,6 +499,16 @@
         }
 
         /**
+         * Function: feed_url
+         * Mask for Route::feed_url().
+         */
+        public function feed_url(
+            $url
+        ): string {
+            return Route::feed_url($url);
+        }
+
+        /**
          * Function: load_time
          * Returns the total elapsed time for this page load.
          */
