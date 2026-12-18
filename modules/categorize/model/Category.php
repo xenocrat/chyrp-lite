@@ -17,6 +17,11 @@
             $category_id,
             $options = array()
         ) {
+            if (empty($category_id) and empty($options)) {
+                $this->no_results = true;
+                return;
+            }
+
             $options["from"] = "categorize";
             parent::grab($this, $category_id, $options);
         }

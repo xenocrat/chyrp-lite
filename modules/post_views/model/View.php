@@ -19,6 +19,11 @@
             $view_id,
             $options = array()
         ) {
+            if (empty($view_id) and empty($options)) {
+                $this->no_results = true;
+                return;
+            }
+
             parent::grab($this, $view_id, $options);
         }
 

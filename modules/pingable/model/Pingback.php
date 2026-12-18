@@ -19,6 +19,11 @@
             $pingback_id,
             $options = array()
         ) {
+            if (empty($pingback_id) and empty($options)) {
+                $this->no_results = true;
+                return;
+            }
+
             parent::grab($this, $pingback_id, $options);
         }
 

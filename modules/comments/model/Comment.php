@@ -41,6 +41,11 @@
             $comment_id,
             $options = array()
         ) {
+            if (empty($comment_id) and empty($options)) {
+                $this->no_results = true;
+                return;
+            }
+
             fallback($options["redact"], !ADMIN);
 
             if ($options["redact"])

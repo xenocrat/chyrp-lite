@@ -19,6 +19,11 @@
             $like_id,
             $options = array()
         ) {
+            if (empty($like_id) and empty($options)) {
+                $this->no_results = true;
+                return;
+            }
+
             parent::grab($this, $like_id, $options);
         }
 
