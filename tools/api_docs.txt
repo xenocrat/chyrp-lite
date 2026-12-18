@@ -884,6 +884,15 @@ Returns:
     <Config.clean_urls> and <Route.controller.clean_urls>.
 
 
+Function: feed_url
+------------------
+Uses a controller to construct a feed URL from a clean or dirty URL.
+
+Parameters:
+    $url - The URL to use as the basis.
+    $controller - The controller to use (default: <Route.controller>).
+
+
 Function: current
 -----------------
 Returns a singleton reference to the current class.
@@ -1210,11 +1219,6 @@ Outputs the JavaScript tags.
 Function: feeds
 ---------------
 Outputs the feeds and other general purpose <link> tags.
-
-
-Function: feed_url
-------------------
-Constructs a clean or dirty feed URL.
 
 
 Function: load_time

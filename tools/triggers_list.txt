@@ -290,7 +290,7 @@ Called from:
 parse_route_admin
 -----------------
 Called from:
-	includes/controller/Admin.php on line 190
+	includes/controller/Admin.php on line 203
 
 Arguments:
 	$route
@@ -299,13 +299,13 @@ Arguments:
 before_export
 -------------
 Called from:
-	includes/controller/Admin.php on line 2654
+	includes/controller/Admin.php on line 2673
 
 
 import_chyrp_group
 ------------------
 Called from:
-	includes/controller/Admin.php on line 3126
+	includes/controller/Admin.php on line 3142
 
 Arguments:
 	$group
@@ -314,7 +314,7 @@ Arguments:
 import_chyrp_user
 -----------------
 Called from:
-	includes/controller/Admin.php on line 3164
+	includes/controller/Admin.php on line 3180
 
 Arguments:
 	$user
@@ -323,7 +323,7 @@ Arguments:
 import_chyrp_post
 -----------------
 Called from:
-	includes/controller/Admin.php on line 3217
+	includes/controller/Admin.php on line 3233
 
 Arguments:
 	$entry
@@ -333,7 +333,7 @@ Arguments:
 import_chyrp_page
 -----------------
 Called from:
-	includes/controller/Admin.php on line 3266
+	includes/controller/Admin.php on line 3282
 
 Arguments:
 	$entry
@@ -343,7 +343,7 @@ Arguments:
 import
 ------
 Called from:
-	includes/controller/Admin.php on line 3270
+	includes/controller/Admin.php on line 3286
 
 Arguments:
 	$imports
@@ -352,19 +352,19 @@ Arguments:
 preview_theme_stopped
 ---------------------
 Called from:
-	includes/controller/Admin.php on line 3698
+	includes/controller/Admin.php on line 3714
 
 
 preview_theme_started
 ---------------------
 Called from:
-	includes/controller/Admin.php on line 3717
+	includes/controller/Admin.php on line 3733
 
 
 parse_route_main
 ----------------
 Called from:
-	includes/controller/Main.php on line 212
+	includes/controller/Main.php on line 215
 
 Arguments:
 	$route
@@ -373,31 +373,31 @@ Arguments:
 user_registering
 ----------------
 Called from:
-	includes/controller/Main.php on line 913
+	includes/controller/Main.php on line 901
 
 
 user_authenticating
 -------------------
 Called from:
-	includes/controller/Main.php on line 1059
+	includes/controller/Main.php on line 1047
 
 
 user_updating
 -------------
 Called from:
-	includes/controller/Main.php on line 1193
+	includes/controller/Main.php on line 1181
 
 
 user_resetting_password
 -----------------------
 Called from:
-	includes/controller/Main.php on line 1345
+	includes/controller/Main.php on line 1333
 
 
 feed_item
 ---------
 Called from:
-	includes/controller/Main.php on line 1496
+	includes/controller/Main.php on line 1484
 
 Arguments:
 	$post
@@ -500,7 +500,7 @@ Called from:
 add_group
 ---------
 Called from:
-	includes/model/Group.php on line 166
+	includes/model/Group.php on line 171
 
 Arguments:
 	$group
@@ -509,7 +509,7 @@ Arguments:
 update_group
 ------------
 Called from:
-	includes/model/Group.php on line 249
+	includes/model/Group.php on line 254
 
 Arguments:
 	$group
@@ -538,7 +538,7 @@ Arguments:
 add_post
 --------
 Called from:
-	includes/model/Post.php on line 315
+	includes/model/Post.php on line 361
 
 Arguments:
 	$post
@@ -548,7 +548,7 @@ Arguments:
 publish_post
 ------------
 Called from:
-	includes/model/Post.php on line 448
+	includes/model/Post.php on line 494
 
 Arguments:
 	$post
@@ -559,7 +559,7 @@ Arguments:
 update_post
 -----------
 Called from:
-	includes/model/Post.php on line 450
+	includes/model/Post.php on line 496
 
 Arguments:
 	$post
@@ -570,7 +570,7 @@ Arguments:
 authenticate_user
 -----------------
 Called from:
-	includes/model/User.php on line 76
+	includes/model/User.php on line 81
 
 Arguments:
 	$user
@@ -580,7 +580,7 @@ Arguments:
 add_user
 --------
 Called from:
-	includes/model/User.php on line 127
+	includes/model/User.php on line 132
 
 Arguments:
 	$user
@@ -589,7 +589,7 @@ Arguments:
 update_user
 -----------
 Called from:
-	includes/model/User.php on line 223
+	includes/model/User.php on line 228
 
 Arguments:
 	$user
@@ -599,7 +599,7 @@ Arguments:
 user_logged_in
 --------------
 Called from:
-	includes/model/Visitor.php on line 89
+	includes/model/Visitor.php on line 90
 
 Arguments:
 	$user
@@ -608,7 +608,7 @@ Arguments:
 user_logged_out
 ---------------
 Called from:
-	includes/model/Visitor.php on line 104
+	includes/model/Visitor.php on line 105
 
 Arguments:
 	$user
@@ -631,7 +631,7 @@ Called from:
 add_category
 ------------
 Called from:
-	modules/categorize/model/Category.php on line 79
+	modules/categorize/model/Category.php on line 84
 
 Arguments:
 	$new
@@ -640,7 +640,7 @@ Arguments:
 update_category
 ---------------
 Called from:
-	modules/categorize/model/Category.php on line 128
+	modules/categorize/model/Category.php on line 133
 
 Arguments:
 	$category
@@ -650,7 +650,7 @@ Arguments:
 delete_category
 ---------------
 Called from:
-	modules/categorize/model/Category.php on line 144
+	modules/categorize/model/Category.php on line 149
 
 Arguments:
 	$category
@@ -678,7 +678,7 @@ Arguments:
 comments_false_positives
 ------------------------
 Called from:
-	modules/comments/comments.php on line 781
+	modules/comments/comments.php on line 790
 
 Arguments:
 	$false_positives
@@ -687,7 +687,7 @@ Arguments:
 comments_false_negatives
 ------------------------
 Called from:
-	modules/comments/comments.php on line 784
+	modules/comments/comments.php on line 793
 
 Arguments:
 	$false_negatives
@@ -696,9 +696,9 @@ Arguments:
 comments_feed_item
 ------------------
 Called from:
-	modules/comments/comments.php on line 1411
-	modules/comments/comments.php on line 1483
-	modules/comments/comments.php on line 1555
+	modules/comments/comments.php on line 1414
+	modules/comments/comments.php on line 1486
+	modules/comments/comments.php on line 1558
 
 Arguments:
 	$comment
@@ -708,7 +708,7 @@ Arguments:
 correspond_site_new_comment
 ---------------------------
 Called from:
-	modules/comments/comments.php on line 1893
+	modules/comments/comments.php on line 1896
 
 Arguments:
 	$comment
@@ -717,7 +717,7 @@ Arguments:
 correspond_user_new_comment
 ---------------------------
 Called from:
-	modules/comments/comments.php on line 1921
+	modules/comments/comments.php on line 1924
 
 Arguments:
 	$comment
@@ -727,7 +727,7 @@ Arguments:
 correspond_peer_new_comment
 ---------------------------
 Called from:
-	modules/comments/comments.php on line 1954
+	modules/comments/comments.php on line 1957
 
 Arguments:
 	$comment
@@ -738,7 +738,7 @@ Arguments:
 add_comment
 -----------
 Called from:
-	modules/comments/model/Comment.php on line 290
+	modules/comments/model/Comment.php on line 295
 
 Arguments:
 	$comment
@@ -747,7 +747,7 @@ Arguments:
 update_comment
 --------------
 Called from:
-	modules/comments/model/Comment.php on line 395
+	modules/comments/model/Comment.php on line 400
 
 Arguments:
 	$comment
@@ -757,7 +757,7 @@ Arguments:
 add_like
 --------
 Called from:
-	modules/likes/model/Like.php on line 74
+	modules/likes/model/Like.php on line 79
 
 Arguments:
 	$new
@@ -766,7 +766,7 @@ Arguments:
 like_post
 ---------
 Called from:
-	modules/likes/model/Like.php on line 140
+	modules/likes/model/Like.php on line 145
 
 Arguments:
 	$post_id
@@ -775,7 +775,7 @@ Arguments:
 unlike_post
 -----------
 Called from:
-	modules/likes/model/Like.php on line 162
+	modules/likes/model/Like.php on line 167
 
 Arguments:
 	$post_id
@@ -859,7 +859,7 @@ Arguments:
 add_pingback
 ------------
 Called from:
-	modules/pingable/model/Pingback.php on line 74
+	modules/pingable/model/Pingback.php on line 79
 
 Arguments:
 	$new
@@ -868,7 +868,7 @@ Arguments:
 update_pingback
 ---------------
 Called from:
-	modules/pingable/model/Pingback.php on line 115
+	modules/pingable/model/Pingback.php on line 120
 
 Arguments:
 	$pingback
@@ -963,7 +963,7 @@ Arguments:
 related_posts
 -------------
 Called from:
-	includes/class/Theme.php on line 244
+	includes/class/Theme.php on line 247
 
 Target:
 	$ids
@@ -976,7 +976,7 @@ Arguments:
 admin_stylesheets
 -----------------
 Called from:
-	includes/class/Theme.php on line 297
+	includes/class/Theme.php on line 302
 
 Target:
 	$stylesheets
@@ -985,7 +985,7 @@ Target:
 stylesheets
 -----------
 Called from:
-	includes/class/Theme.php on line 328
+	includes/class/Theme.php on line 333
 
 Target:
 	$stylesheets
@@ -994,7 +994,7 @@ Target:
 admin_scripts
 -------------
 Called from:
-	includes/class/Theme.php on line 358
+	includes/class/Theme.php on line 363
 
 Target:
 	$scripts
@@ -1003,7 +1003,7 @@ Target:
 scripts
 -------
 Called from:
-	includes/class/Theme.php on line 389
+	includes/class/Theme.php on line 394
 
 Target:
 	$scripts
@@ -1012,7 +1012,7 @@ Target:
 admin_links
 -----------
 Called from:
-	includes/class/Theme.php on line 444
+	includes/class/Theme.php on line 449
 
 Target:
 	$links
@@ -1021,7 +1021,7 @@ Target:
 links
 -----
 Called from:
-	includes/class/Theme.php on line 465
+	includes/class/Theme.php on line 470
 
 Target:
 	$links
@@ -1030,7 +1030,7 @@ Target:
 write_post_options
 ------------------
 Called from:
-	includes/controller/Admin.php on line 254
+	includes/controller/Admin.php on line 267
 
 Target:
 	$options
@@ -1043,8 +1043,8 @@ Arguments:
 post_options
 ------------
 Called from:
-	includes/controller/Admin.php on line 255
-	includes/controller/Admin.php on line 357
+	includes/controller/Admin.php on line 268
+	includes/controller/Admin.php on line 370
 
 Target:
 	$options
@@ -1057,7 +1057,7 @@ Arguments:
 edit_post_options
 -----------------
 Called from:
-	includes/controller/Admin.php on line 356
+	includes/controller/Admin.php on line 369
 
 Target:
 	$options
@@ -1070,7 +1070,7 @@ Arguments:
 posts_export
 ------------
 Called from:
-	includes/controller/Admin.php on line 2778
+	includes/controller/Admin.php on line 2786
 
 Target:
 	$posts_atom
@@ -1082,7 +1082,7 @@ Arguments:
 pages_export
 ------------
 Called from:
-	includes/controller/Admin.php on line 2883
+	includes/controller/Admin.php on line 2898
 
 Target:
 	$pages_atom
@@ -1094,7 +1094,7 @@ Arguments:
 export
 ------
 Called from:
-	includes/controller/Admin.php on line 2972
+	includes/controller/Admin.php on line 2988
 
 Target:
 	$exports
@@ -1103,7 +1103,7 @@ Target:
 before_import
 -------------
 Called from:
-	includes/controller/Admin.php on line 3088
+	includes/controller/Admin.php on line 3104
 
 Target:
 	$imports
@@ -1112,7 +1112,7 @@ Target:
 write_nav
 ---------
 Called from:
-	includes/controller/Admin.php on line 4255
+	includes/controller/Admin.php on line 4271
 
 Target:
 	$write
@@ -1121,7 +1121,7 @@ Target:
 manage_nav
 ----------
 Called from:
-	includes/controller/Admin.php on line 4348
+	includes/controller/Admin.php on line 4364
 
 Target:
 	$manage
@@ -1130,7 +1130,7 @@ Target:
 settings_nav
 ------------
 Called from:
-	includes/controller/Admin.php on line 4378
+	includes/controller/Admin.php on line 4394
 
 Target:
 	$settings
@@ -1139,7 +1139,7 @@ Target:
 extend_nav
 ----------
 Called from:
-	includes/controller/Admin.php on line 4401
+	includes/controller/Admin.php on line 4417
 
 Target:
 	$extend
@@ -1148,7 +1148,7 @@ Target:
 twig_context_admin
 ------------------
 Called from:
-	includes/controller/Admin.php on line 4497
+	includes/controller/Admin.php on line 4513
 
 Target:
 	$this->context
@@ -1189,8 +1189,8 @@ markup_text
 Called from:
 	includes/controller/Ajax.php on line 265
 	includes/model/Page.php on line 430
-	modules/comments/comments.php on line 1162
-	modules/comments/model/Comment.php on line 622
+	modules/comments/comments.php on line 1171
+	modules/comments/model/Comment.php on line 627
 
 Target:
 	$content
@@ -1199,7 +1199,7 @@ Target:
 twig_context_main
 -----------------
 Called from:
-	includes/controller/Main.php on line 1619
+	includes/controller/Main.php on line 1607
 
 Target:
 	$this->context
@@ -1262,7 +1262,7 @@ Target:
 group
 -----
 Called from:
-	includes/model/Group.php on line 40
+	includes/model/Group.php on line 45
 
 Target:
 	$this
@@ -1271,7 +1271,7 @@ Target:
 before_group_add_name
 ---------------------
 Called from:
-	includes/model/Group.php on line 130
+	includes/model/Group.php on line 135
 
 Target:
 	$name
@@ -1280,7 +1280,7 @@ Target:
 before_group_add_permissions
 ----------------------------
 Called from:
-	includes/model/Group.php on line 131
+	includes/model/Group.php on line 136
 
 Target:
 	$permissions
@@ -1289,7 +1289,7 @@ Target:
 before_group_update_name
 ------------------------
 Called from:
-	includes/model/Group.php on line 195
+	includes/model/Group.php on line 200
 
 Target:
 	$name
@@ -1298,7 +1298,7 @@ Target:
 before_group_update_permissions
 -------------------------------
 Called from:
-	includes/model/Group.php on line 196
+	includes/model/Group.php on line 201
 
 Target:
 	$permissions
@@ -1307,7 +1307,7 @@ Target:
 list_permissions
 ----------------
 Called from:
-	includes/model/Group.php on line 376
+	includes/model/Group.php on line 382
 
 Target:
 	$names
@@ -1352,7 +1352,7 @@ Target:
 post
 ----
 Called from:
-	includes/model/Post.php on line 137
+	includes/model/Post.php on line 169
 
 Target:
 	$this
@@ -1361,7 +1361,7 @@ Target:
 before_add_post
 ---------------
 Called from:
-	includes/model/Post.php on line 280
+	includes/model/Post.php on line 326
 
 Target:
 	$new_values
@@ -1370,7 +1370,7 @@ Target:
 before_add_post_attributes
 --------------------------
 Called from:
-	includes/model/Post.php on line 284
+	includes/model/Post.php on line 330
 
 Target:
 	$attributes
@@ -1379,7 +1379,7 @@ Target:
 before_update_post
 ------------------
 Called from:
-	includes/model/Post.php on line 393
+	includes/model/Post.php on line 439
 
 Target:
 	$new_values
@@ -1388,7 +1388,7 @@ Target:
 before_update_post_attributes
 -----------------------------
 Called from:
-	includes/model/Post.php on line 402
+	includes/model/Post.php on line 448
 
 Target:
 	$attributes
@@ -1397,7 +1397,7 @@ Target:
 title_from_excerpt
 ------------------
 Called from:
-	includes/model/Post.php on line 759
+	includes/model/Post.php on line 805
 
 Target:
 	$excerpt
@@ -1406,7 +1406,7 @@ Target:
 title
 -----
 Called from:
-	includes/model/Post.php on line 784
+	includes/model/Post.php on line 830
 
 Target:
 	$title
@@ -1418,7 +1418,7 @@ Arguments:
 excerpt
 -------
 Called from:
-	includes/model/Post.php on line 803
+	includes/model/Post.php on line 849
 
 Target:
 	$excerpt
@@ -1430,7 +1430,7 @@ Arguments:
 feed_content
 ------------
 Called from:
-	includes/model/Post.php on line 822
+	includes/model/Post.php on line 868
 
 Target:
 	$feed_content
@@ -1442,7 +1442,7 @@ Arguments:
 filter_post
 -----------
 Called from:
-	includes/model/Post.php on line 908
+	includes/model/Post.php on line 954
 
 Target:
 	$this
@@ -1451,7 +1451,7 @@ Target:
 user
 ----
 Called from:
-	includes/model/User.php on line 33
+	includes/model/User.php on line 38
 
 Target:
 	$this
@@ -1460,7 +1460,7 @@ Target:
 before_add_user
 ---------------
 Called from:
-	includes/model/User.php on line 124
+	includes/model/User.php on line 129
 
 Target:
 	$new_values
@@ -1469,7 +1469,7 @@ Target:
 before_update_user
 ------------------
 Called from:
-	includes/model/User.php on line 205
+	includes/model/User.php on line 210
 
 Target:
 	$new_values
@@ -1478,7 +1478,7 @@ Target:
 visitor
 -------
 Called from:
-	includes/model/Visitor.php on line 24
+	includes/model/Visitor.php on line 25
 
 Target:
 	$this
@@ -1505,8 +1505,8 @@ Target:
 markup_comment_text
 -------------------
 Called from:
-	modules/comments/comments.php on line 1162
-	modules/comments/model/Comment.php on line 622
+	modules/comments/comments.php on line 1171
+	modules/comments/model/Comment.php on line 627
 
 Target:
 	$content
@@ -1515,7 +1515,7 @@ Target:
 comment
 -------
 Called from:
-	modules/comments/model/Comment.php on line 56
+	modules/comments/model/Comment.php on line 61
 
 Target:
 	$this
@@ -1524,7 +1524,7 @@ Target:
 comment_is_spam
 ---------------
 Called from:
-	modules/comments/model/Comment.php on line 131
+	modules/comments/model/Comment.php on line 136
 
 Target:
 	$spam
@@ -1536,7 +1536,7 @@ Arguments:
 filter_comment
 --------------
 Called from:
-	modules/comments/model/Comment.php on line 615
+	modules/comments/model/Comment.php on line 620
 
 Target:
 	$this

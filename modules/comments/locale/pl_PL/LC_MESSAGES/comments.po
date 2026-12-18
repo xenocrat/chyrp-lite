@@ -128,18 +128,18 @@ msgid "Status"
 msgstr "Status"
 
 #: modules/comments/admin/pages/edit_comment.twig:50
-#: modules/comments/comments.php:807
+#: modules/comments/comments.php:816
 msgid "Approved"
 msgstr "Zatwierdzony"
 
 #: modules/comments/admin/pages/edit_comment.twig:52
-#: modules/comments/comments.php:808
+#: modules/comments/comments.php:817
 msgid "Denied"
 msgstr "Odrzucony"
 
 #: modules/comments/admin/pages/edit_comment.twig:54
 #: modules/comments/admin/pages/manage_spam.twig:16
-#: modules/comments/comments.php:809
+#: modules/comments/comments.php:818
 msgid "Spam"
 msgstr "Spam"
 
@@ -156,8 +156,8 @@ msgid "Manage Comments"
 msgstr "Zarządzaj komentarzami"
 
 #: modules/comments/admin/pages/manage_comments.twig:16
-#: modules/comments/comments.php:877 modules/comments/comments.php:921
-#: modules/comments/comments.php:938 modules/comments/info.php:3
+#: modules/comments/comments.php:886 modules/comments/comments.php:930
+#: modules/comments/comments.php:947 modules/comments/info.php:3
 msgid "Comments"
 msgstr "Komentarze"
 
@@ -290,13 +290,13 @@ msgstr "Do zaktualizowania komentarza wymagane jest ID."
 
 #: modules/comments/comments.php:289 modules/comments/comments.php:422
 #: modules/comments/comments.php:452 modules/comments/comments.php:492
-#: modules/comments/comments.php:1021 modules/comments/comments.php:1027
-#: modules/comments/comments.php:1060 modules/comments/comments.php:1096
+#: modules/comments/comments.php:1030 modules/comments/comments.php:1036
+#: modules/comments/comments.php:1069 modules/comments/comments.php:1105
 msgid "Comment not found."
 msgstr "Komentarz nie został znaleziony."
 
 #: modules/comments/comments.php:295 modules/comments/comments.php:428
-#: modules/comments/comments.php:1066
+#: modules/comments/comments.php:1075
 msgid "You do not have sufficient privileges to edit this comment."
 msgstr "Nie masz wystarczających uprawnień, aby edytować ten komentarz."
 
@@ -312,139 +312,139 @@ msgstr "Nie możesz podać znacznika czasu komentarza."
 msgid "Comment updated."
 msgstr "Komentarz zaktualizowany."
 
-#: modules/comments/comments.php:410 modules/comments/comments.php:1048
+#: modules/comments/comments.php:410 modules/comments/comments.php:1057
 msgid "An ID is required to edit a comment."
 msgstr "Do edycji komentarza wymagane jest ID."
 
 #: modules/comments/comments.php:443 modules/comments/comments.php:480
-#: modules/comments/comments.php:1087
+#: modules/comments/comments.php:1096
 msgid "An ID is required to delete a comment."
 msgstr "Do usunięcia komentarza wymagane jest ID."
 
 #: modules/comments/comments.php:458 modules/comments/comments.php:498
-#: modules/comments/comments.php:1102
+#: modules/comments/comments.php:1111
 msgid "You do not have sufficient privileges to delete this comment."
 msgstr "Nie masz wystarczających uprawnień, aby usunąć ten komentarz."
 
-#: modules/comments/comments.php:504 modules/comments/comments.php:1107
+#: modules/comments/comments.php:504 modules/comments/comments.php:1116
 msgid "Comment deleted."
 msgstr "Komentarz usunięty."
 
-#: modules/comments/comments.php:515 modules/comments/comments.php:570
+#: modules/comments/comments.php:515 modules/comments/comments.php:574
 msgid "You do not have sufficient privileges to manage any comments."
 msgstr "Nie masz wystarczających uprawnień, aby zarządzać komentarzami."
 
-#: modules/comments/comments.php:646
+#: modules/comments/comments.php:655
 msgid "You do not have sufficient privileges to bulk process comments."
 msgstr ""
 "Nie masz wystarczających uprawnień do przetwarzania komentarzy w trybie "
 "wsadowym."
 
-#: modules/comments/comments.php:668
+#: modules/comments/comments.php:677
 msgid "Selected comments deleted."
 msgstr "Wybrane komentarze usunięte."
 
-#: modules/comments/comments.php:704
+#: modules/comments/comments.php:713
 msgid "Selected comments denied."
 msgstr "Wybrane komentarze odrzucone."
 
-#: modules/comments/comments.php:740
+#: modules/comments/comments.php:749
 msgid "Selected comments approved."
 msgstr "Wybrane komentarze zatwierdzone."
 
-#: modules/comments/comments.php:774
+#: modules/comments/comments.php:783
 msgid "Selected comments marked as spam."
 msgstr "Wybrane komentarze oznaczone jako spam."
 
-#: modules/comments/comments.php:900
+#: modules/comments/comments.php:909
 #, php-format
 msgid "Comments (%d)"
 msgstr "Komentarze (%d)"
 
-#: modules/comments/comments.php:908
+#: modules/comments/comments.php:917
 #, php-format
 msgid "Spam (%d)"
 msgstr "Spam (%d)"
 
-#: modules/comments/comments.php:957
+#: modules/comments/comments.php:966
 msgid "An ID is required to reload comments."
 msgstr "Do przeładowania komentarzy wymagane jest ID."
 
-#: modules/comments/comments.php:976
+#: modules/comments/comments.php:985
 #, php-format
 msgid "Comments added since %s"
 msgstr "Komentarze dodane od %s"
 
-#: modules/comments/comments.php:1012
+#: modules/comments/comments.php:1021
 msgid "An ID is required to show a comment."
 msgstr "Do wyświetlenia komentarza wymagane jest ID."
 
-#: modules/comments/comments.php:1203 modules/comments/comments.php:1231
-#: modules/comments/comments.php:1382 modules/comments/comments.php:1453
+#: modules/comments/comments.php:1209 modules/comments/comments.php:1234
+#: modules/comments/comments.php:1385 modules/comments/comments.php:1456
 #, php-format
 msgid "Comments on &#8220;%s&#8221;"
 msgstr "Komentarze do &#8222;%s&#8221;"
 
-#: modules/comments/comments.php:1241 modules/comments/comments.php:1525
+#: modules/comments/comments.php:1244 modules/comments/comments.php:1528
 #, php-format
 msgid "Spam comments on &#8220;%s&#8221;"
 msgstr "Spam w komentarzach do &#8222;%s&#8221;"
 
-#: modules/comments/comments.php:1338
+#: modules/comments/comments.php:1341
 msgid "You have unsubscribed from the conversation."
 msgstr "Wypisano z rozmowy."
 
-#: modules/comments/comments.php:1401 modules/comments/comments.php:1472
-#: modules/comments/comments.php:1544
+#: modules/comments/comments.php:1404 modules/comments/comments.php:1475
+#: modules/comments/comments.php:1547
 #, php-format
 msgid "Comment #%d"
 msgstr "Komentarz nr %d"
 
-#: modules/comments/comments.php:1578
+#: modules/comments/comments.php:1581
 msgid "A ping from your URL is already registered."
 msgstr "Ping z Twojego URL jest już zarejestrowany."
 
-#: modules/comments/comments.php:1585
+#: modules/comments/comments.php:1588
 msgid "Your URL is too long to be stored in our database."
 msgstr "Twój adres URL jest za długi, aby został zapisany w bazie danych."
 
-#: modules/comments/comments.php:1590
+#: modules/comments/comments.php:1593
 msgid "Mentioned this post."
 msgstr "Wspomniano ten wpis."
 
-#: modules/comments/comments.php:1613
+#: modules/comments/comments.php:1616
 msgid "Open"
 msgstr "Otwarte"
 
-#: modules/comments/comments.php:1620
+#: modules/comments/comments.php:1623
 msgid "Closed"
 msgstr "Zamknięte"
 
-#: modules/comments/comments.php:1627
+#: modules/comments/comments.php:1630
 msgid "Private"
 msgstr "Prywatne"
 
-#: modules/comments/comments.php:1634
+#: modules/comments/comments.php:1637
 msgid "Registered Only"
 msgstr "Tylko zarejestrowani"
 
-#: modules/comments/comments.php:1644
+#: modules/comments/comments.php:1647
 msgid "Comment Status"
 msgstr "Status komentarzy"
 
-#: modules/comments/comments.php:1901 modules/comments/comments.php:1929
-#: modules/comments/comments.php:1962
+#: modules/comments/comments.php:1904 modules/comments/comments.php:1932
+#: modules/comments/comments.php:1965
 #, php-format
 msgid "New Comment at %s"
 msgstr "Nowy komentarz na %s"
 
-#: modules/comments/comments.php:1902 modules/comments/comments.php:1930
-#: modules/comments/comments.php:1963
+#: modules/comments/comments.php:1905 modules/comments/comments.php:1933
+#: modules/comments/comments.php:1966
 #, php-format
 msgid "%s commented on a blog post:"
 msgstr "%s skomentował wpis:"
 
-#: modules/comments/comments.php:1971
+#: modules/comments/comments.php:1974
 msgid "Unsubscribe from this conversation:"
 msgstr "Wypisz się z tej rozmowy:"
 
@@ -464,6 +464,6 @@ msgstr "Czy chcesz usunąć komentarze z bazy danych?"
 msgid "Are you sure you want to permanently delete this comment?"
 msgstr "Czy na pewno chcesz trwale usunąć ten komentarz?"
 
-#: modules/comments/model/Comment.php:594
+#: modules/comments/model/Comment.php:599
 msgid "Anon"
 msgstr "Anonim"

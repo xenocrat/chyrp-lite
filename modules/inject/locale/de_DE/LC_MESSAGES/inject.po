@@ -104,7 +104,7 @@ msgid "New Injector"
 msgstr "Neuer Injektor"
 
 #: modules/inject/admin/pages/manage_injectors.twig:14
-#: modules/inject/inject.php:471
+#: modules/inject/inject.php:475
 msgid "Injectors"
 msgstr "Injektoren"
 
@@ -170,35 +170,35 @@ msgstr "Gerade"
 msgid "Always"
 msgstr "Immer"
 
-#: modules/inject/inject.php:258 modules/inject/inject.php:351
+#: modules/inject/inject.php:262 modules/inject/inject.php:355
 msgid "Label cannot be blank."
 msgstr "Das Etikett darf nicht leer sein."
 
-#: modules/inject/inject.php:286
+#: modules/inject/inject.php:290
 msgid "Injector added."
 msgstr "Injektor hinzugefügt."
 
-#: modules/inject/inject.php:303
+#: modules/inject/inject.php:307
 msgid "An ID is required to edit an injector."
 msgstr "Eine ID ist erforderlich, um einen Injektor zu bearbeiten."
 
-#: modules/inject/inject.php:312 modules/inject/inject.php:360
-#: modules/inject/inject.php:407 modules/inject/inject.php:450
+#: modules/inject/inject.php:316 modules/inject/inject.php:364
+#: modules/inject/inject.php:411 modules/inject/inject.php:454
 msgid "Injector not found."
 msgstr "Injektor nicht gefunden."
 
-#: modules/inject/inject.php:344
+#: modules/inject/inject.php:348
 msgid "An ID is required to update an injector."
 msgstr "Eine ID ist erforderlich, um einen Injektor zu aktualisieren."
 
-#: modules/inject/inject.php:381
+#: modules/inject/inject.php:385
 msgid "Injector updated."
 msgstr "Injektor aktualisiert."
 
-#: modules/inject/inject.php:398 modules/inject/inject.php:438
+#: modules/inject/inject.php:402 modules/inject/inject.php:442
 msgid "An ID is required to delete an injector."
 msgstr "Zum Löschen eines Injektors ist eine ID erforderlich."
 
-#: modules/inject/inject.php:461
+#: modules/inject/inject.php:465
 msgid "Injector deleted."
 msgstr "Injektor entfernt."
