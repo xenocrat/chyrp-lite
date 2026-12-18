@@ -1,3 +1,5 @@
+## Leggi questo documento in altre lingue
+
 [English](README.md), [Deutsch](README_de_DE.md), [Italiano](README_it_IT.md), [한국인](README_ko_KR.md), [Nederlands](README_nl_NL.md), [Polski](README_pl_PL.md), [简体中文](README_zh_CN.md).
 
 ## Cosa Chyrp Lite può fare per me?

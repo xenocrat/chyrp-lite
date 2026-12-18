@@ -1,3 +1,5 @@
+## 以其他语言阅读本文档
+
 [English](README.md), [Deutsch](README_de_DE.md), [Italiano](README_it_IT.md), [한국인](README_ko_KR.md), [Nederlands](README_nl_NL.md), [Polski](README_pl_PL.md), [简体中文](README_zh_CN.md).
 
 ## Chyrp Lite能为我做什么？
