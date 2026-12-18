@@ -958,6 +958,7 @@
 
             $array = $this->caches["tag_cloud"];
             usort($array, $method);
+
             return ($limit) ?
                 array_slice($array, 0, $limit) :
                 $array ;
