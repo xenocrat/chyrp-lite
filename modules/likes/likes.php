@@ -298,7 +298,10 @@
             if (!isset($this->caches["post_like_counts"])) {
                 $counts = SQL::current()->select(
                     tables:"likes",
-                    fields:array("COUNT(post_id) AS total", "post_id AS post_id"),
+                    fields:array(
+                        "COUNT(post_id) AS total",
+                        "post_id AS post_id"
+                    ),
                     group:"post_id"
                 )->fetchAll();
 
@@ -311,7 +314,10 @@
                 }
             }
 
-            return fallback($this->caches["post_like_counts"][$post_id], 0);
+            return fallback(
+                $this->caches["post_like_counts"][$post_id],
+                0
+            );
         }
 
         public function post_like_count_attr(
@@ -330,7 +336,10 @@
             if (!isset($this->caches["user_like_counts"])) {
                 $counts = SQL::current()->select(
                     tables:"likes",
-                    fields:array("COUNT(user_id) AS total", "user_id AS user_id"),
+                    fields:array(
+                        "COUNT(user_id) AS total",
+                        "user_id AS user_id"
+                    ),
                     group:"user_id"
                 )->fetchAll();
 
@@ -343,7 +352,10 @@
                 }
             }
 
-            return fallback($this->caches["user_like_counts"][$user_id], 0);
+            return fallback(
+                $this->caches["user_like_counts"][$user_id],
+                0
+            );
         }
 
         public function user_like_count_attr(

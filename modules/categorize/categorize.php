@@ -159,7 +159,10 @@
             if (!isset($this->caches["category_post_counts"])) {
                 $counts = SQL::current()->select(
                     tables:"post_attributes",
-                    fields:array("COUNT(value) AS total", "value AS category_id"),
+                    fields:array(
+                        "COUNT(value) AS total",
+                        "value AS category_id"
+                    ),
                     conds:array("name" => "category_id"),
                     group:"value"
                 )->fetchAll();
@@ -173,7 +176,10 @@
                 }
             }
 
-            return fallback($this->caches["category_post_counts"][$category_id], 0);
+            return fallback(
+                $this->caches["category_post_counts"][$category_id],
+                0
+            );
         }
 
         public function category_post_count_attr(

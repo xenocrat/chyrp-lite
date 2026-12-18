@@ -328,7 +328,10 @@
             if (!isset($this->caches["post_pingback_counts"])) {
                 $counts = SQL::current()->select(
                     tables:"pingbacks",
-                    fields:array("COUNT(post_id) AS total", "post_id AS post_id"),
+                    fields:array(
+                        "COUNT(post_id) AS total",
+                        "post_id AS post_id"
+                    ),
                     group:"post_id"
                 )->fetchAll();
 
@@ -341,7 +344,10 @@
                 }
             }
 
-            return fallback($this->caches["post_pingback_counts"][$post_id], 0);
+            return fallback(
+                $this->caches["post_pingback_counts"][$post_id],
+                0
+            );
         }
 
         public function post_pingback_count_attr(

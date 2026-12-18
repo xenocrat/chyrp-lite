@@ -1677,7 +1677,10 @@
             if (!isset($this->caches["post_comment_counts"])) {
                 $counts = SQL::current()->select(
                     tables:"comments",
-                    fields:array("COUNT(post_id) AS total", "post_id AS post_id"),
+                    fields:array(
+                        "COUNT(post_id) AS total",
+                        "post_id AS post_id"
+                    ),
                     conds:array(Comment::redactions()),
                     group:"post_id"
                 );
@@ -1691,7 +1694,10 @@
                 }
             }
 
-            return fallback($this->caches["post_comment_counts"][$post_id], 0);
+            return fallback(
+                $this->caches["post_comment_counts"][$post_id],
+                0
+            );
         }
 
         public function post_comment_count_attr(
@@ -1710,7 +1716,10 @@
             if (!isset($this->caches["latest_comments"])) {
                 $times = SQL::current()->select(
                     tables:"comments",
-                    fields:array("MAX(created_at) AS latest", "post_id"),
+                    fields:array("
+                        MAX(created_at) AS latest",
+                        "post_id"
+                    ),
                     conds:array(Comment::redactions()),
                     group:"post_id"
                 );
@@ -1724,7 +1733,10 @@
                 }
             }
 
-            return fallback($this->caches["latest_comments"][$post_id], null);
+            return fallback(
+                $this->caches["latest_comments"][$post_id],
+                null
+            );
         }
 
         public function post_latest_comment_attr(
@@ -1745,7 +1757,10 @@
 
                 $counts = SQL::current()->select(
                     tables:"comments",
-                    fields:array("COUNT(user_id) AS total", "user_id AS user_id"),
+                    fields:array(
+                        "COUNT(user_id) AS total",
+                        "user_id AS user_id"
+                    ),
                     conds:array(Comment::redactions()),
                     group:"user_id"
                 );
@@ -1757,7 +1772,10 @@
                 }
             }
 
-            return fallback($this->caches["user_comment_counts"][$user_id], 0);
+            return fallback(
+                $this->caches["user_comment_counts"][$user_id],
+                0
+            );
         }
 
         public function user_comment_count_attr(
@@ -1837,8 +1855,14 @@
             $post
         ): string {
             $comments = Comment::find(
-                array("where" => array("post_id" => $post->id)),
-                array("filter" => false)
+                array(
+                    "where" => array(
+                        "post_id" => $post->id
+                    )
+                ),
+                array(
+                    "filter" => false
+                )
             );
 
             foreach ($comments as $comment) {

@@ -165,7 +165,10 @@
             if (!isset($this->caches["post_view_counts"])) {
                 $counts = SQL::current()->select(
                     tables:"views",
-                    fields:array("COUNT(post_id) AS total", "post_id AS post_id"),
+                    fields:array(
+                        "COUNT(post_id) AS total",
+                        "post_id AS post_id"
+                    ),
                     group:"post_id"
                 )->fetchAll();
 
@@ -178,7 +181,10 @@
                 }
             }
 
-            return fallback($this->caches["post_view_counts"][$post_id], 0);
+            return fallback(
+                $this->caches["post_view_counts"][$post_id],
+                0
+            );
         }
 
         public function post_view_count_attr(
@@ -197,7 +203,10 @@
             if (!isset($this->caches["user_view_counts"])) {
                 $counts = SQL::current()->select(
                     tables:"views",
-                    fields:array("COUNT(user_id) AS total", "user_id AS user_id"),
+                    fields:array(
+                        "COUNT(user_id) AS total",
+                        "user_id AS user_id"
+                    ),
                     group:"user_id"
                 )->fetchAll();
 
@@ -210,7 +219,10 @@
                 }
             }
 
-            return fallback($this->caches["user_view_counts"][$user_id], 0);
+            return fallback(
+                $this->caches["user_view_counts"][$user_id],
+                0
+            );
         }
 
         public function user_view_count_attr(
