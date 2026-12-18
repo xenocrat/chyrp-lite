@@ -97,6 +97,15 @@ Fernverbindungen zu „unsicheren“ IP-Adressen werden verweigert oder beendet,
 [IPv4]: https://www.iana.org/assignments/iana-ipv4-special-registry
 [IPv6]: https://www.iana.org/assignments/iana-ipv6-special-registry
 
+### Berechtigungen, die Administratorrechten gleichkommen
+
+Bestimmte Berechtigungen sollten Benutzergruppen nur mit großer Sorgfalt zugewiesen werden, da sie den Zugriff auf sensible Daten, die Manipulation von Inhalten oder eine Ausweitung von Berechtigungen (Privilege Escalation) ermöglichen. Die folgenden Berechtigungen sind als Administratorrechte einzustufen:
+
+* __Einstellungen verändern__
+* __Gruppen bearbeiten__
+* __Inhalt importieren__
+* __Inhalte exportieren__
+
 ### Für Besucher zugängliche Dateien
 
 Nach der Installation sind diese Dateien für Besucher zugänglich:

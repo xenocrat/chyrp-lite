@@ -120,6 +120,15 @@ Remote connections to "unsafe" IP addresses are denied or terminated before any 
 [IPv4]: https://www.iana.org/assignments/iana-ipv4-special-registry
 [IPv6]: https://www.iana.org/assignments/iana-ipv6-special-registry
 
+### Administrator-equivalent permissions
+
+Some permissions should be assigned to user groups with great care, because they enable access to sensitive data, content forgery, or privilege escalation. Consider the following permissions equivalent to administrator:
+
+* __Change Settings__
+* __Edit Groups__
+* __Import Content__
+* __Export Content__
+
 ### Files accessible to visitors
 
 After installation, these files are accessible to visitors:

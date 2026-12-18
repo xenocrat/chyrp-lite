@@ -107,6 +107,15 @@ Chyrp Lite는 `FILTER_VALIDATE_IP`와 다음 플래그를 사용하여 IP 주소
 [IPv4]: https://www.iana.org/assignments/iana-ipv4-special-registry
 [IPv6]: https://www.iana.org/assignments/iana-ipv6-special-registry
 
+### 관리자급 권한
+
+일부 권한은 민감한 데이터에 대한 접근, 콘텐츠 위조, 또는 권한 상승을 가능하게 하므로 사용자 그룹에 부여할 때 각별히 주의해야 합니다. 다음 권한들은 관리자급 권한에 해당합니다.
+
+* __설정 변경__
+* __그룹 편집__
+* __내용 가져오기__
+* __내용 내보내기__
+
 ### 방문자가 접근할 수 있는 파일
 
 설치 후 방문자가 다음 파일에 접근할 수 있습니다.

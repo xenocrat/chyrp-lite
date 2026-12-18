@@ -100,6 +100,15 @@ Chyrp Lite 使用 [`filter_var`](https://www.php.net/manual/en/function.filter-v
 [IPv4]: https://www.iana.org/assignments/iana-ipv4-special-registry
 [IPv6]: https://www.iana.org/assignments/iana-ipv6-special-registry
 
+### 相当于管理员的权限
+
+在向用户组分配某些权限时，必须格外谨慎，因为这些权限可能允许访问敏感数据、伪造内容或提升用户权限。以下权限可视为等同于管理员权限：
+
+* __改变设置__
+* __编辑组__
+* __导入内容__
+* __导出内容__
+
 ### 访客可访问的文件
 
 安装后，访问者可以访问这些文件：

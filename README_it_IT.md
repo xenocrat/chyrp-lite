@@ -107,6 +107,15 @@ Le connessioni remote verso indirizzi IP "non sicuri" vengono rifiutate o interr
 [IPv4]: https://www.iana.org/assignments/iana-ipv4-special-registry
 [IPv6]: https://www.iana.org/assignments/iana-ipv6-special-registry
 
+### Autorizzazioni equivalenti a quelle di amministratore
+
+Alcune autorizzazioni devono essere assegnate ai gruppi di utenti con estrema cautela, poiché consentono l'accesso a dati sensibili, la contraffazione di contenuti o l'elevazione dei privilegi. Le seguenti autorizzazioni sono da considerarsi equivalenti a quelle di amministratore:
+
+* __Modifica impostazioni__
+* __Modifica gruppi__
+* __Importa contenuto__
+* __Esporta contenuto__
+
 ### File accessibili ai visitatori
 
 Dopo l'installazione, questi file sono accessibili ai visitatori:

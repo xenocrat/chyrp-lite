@@ -111,6 +111,15 @@ Zdalne połączenia z „niebezpiecznymi” adresami IP są odrzucane lub przery
 [IPv4]: https://www.iana.org/assignments/iana-ipv4-special-registry
 [IPv6]: https://www.iana.org/assignments/iana-ipv6-special-registry
 
+### Uprawnienia równoważne uprawnieniom administratora
+
+Niektóre uprawnienia należy przydzielać grupom użytkowników ze szczególną rozwagą, ponieważ umożliwiają one dostęp do danych wrażliwych, fałszowanie treści lub eskalację uprawnień. Poniższe uprawnienia należy traktować jako równoważne uprawnieniom administratora:
+
+* __Zmień ustawienia__
+* __Edytuj grupy__
+* __Importuj zawartość__
+* __Eksportuj zawartość__
+
 ### Pliki dostępne dla odwiedzających
 
 Po instalacji następujące pliki są dostępne dla odwiedzających:

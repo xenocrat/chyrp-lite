@@ -96,6 +96,15 @@ Externe verbindingen met "onveilige" IP-adressen worden geweigerd of verbroken v
 [IPv4]: https://www.iana.org/assignments/iana-ipv4-special-registry
 [IPv6]: https://www.iana.org/assignments/iana-ipv6-special-registry
 
+### Rechten gelijkwaardig aan die van een beheerder
+
+Sommige rechten moeten met grote zorg aan gebruikersgroepen worden toegewezen, omdat ze toegang bieden tot gevoelige gegevens, het vervalsen van inhoud mogelijk maken of kunnen leiden tot een verhoging van toegangsrechten (privilege escalation). De volgende rechten kunnen worden beschouwd als gelijkwaardig aan die van een beheerder:
+
+* __Wijzig instellingen__
+* __Wijzig groepen__
+* __Importeer content__
+* __Exporteer content__
+
 ### Bestanden die toegankelijk zijn voor bezoekers
 
 Na installatie zijn deze bestanden toegankelijk voor bezoekers:
