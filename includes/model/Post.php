@@ -1087,9 +1087,15 @@
             if ($visitor->group->can("view_scheduled"))
                 $statuses[] = self::STATUS_SCHEDULED;
 
-            return "(posts.status IN ('".implode("', '", $statuses)."')".
-                   " OR posts.status LIKE '%{".$visitor->group->id."}%')".
-                   " OR (posts.status LIKE '%{%' AND posts.user_id = ".$visitor->id.")";
+            $chunk = "posts.status IN ('".implode("', '", $statuses)."')";
+
+            if ($visitor->group->can("view_for_group")) {
+                $chunk.= " OR posts.status LIKE '%{%'";
+            } else {
+                $chunk.= " OR posts.status LIKE '%{".$visitor->group->id."}%'";
+            }
+
+            return "(".$chunk.")";
         }
 
         /**
