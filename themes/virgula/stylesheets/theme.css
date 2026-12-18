@@ -450,6 +450,10 @@
         border-color: var(--virgula-strong-red);
         box-shadow: none;
     }
+    textarea.monospace {
+        font-family: "Cousine webfont", monospace;
+        font-style: normal;
+    }
     button {
         font: inherit;
         cursor: pointer;

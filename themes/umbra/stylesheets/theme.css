@@ -494,6 +494,10 @@
         border: none;
         background-color: var(--umbra-pure-white);
     }
+    textarea.monospace {
+        font-family: "Cousine webfont", monospace;
+        font-style: normal;
+    }
     button {
         font: inherit;
         font-size: inherit;

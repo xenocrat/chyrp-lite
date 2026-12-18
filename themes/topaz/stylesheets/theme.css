@@ -542,6 +542,10 @@
         background-color: var(--topaz-light-pink);
         box-shadow: none;
     }
+    textarea.monospace {
+        font-family: "Cousine webfont", monospace;
+        font-style: normal;
+    }
     button {
         font: inherit;
         font-size: inherit;

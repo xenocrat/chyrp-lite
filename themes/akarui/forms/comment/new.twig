@@ -11,7 +11,7 @@
 {{ generate_captcha() }}
 {% endif %}
 <label for="comment_body_field">{{ "Your comment" | translate }}</label>
-<textarea name="body" id="comment_body_field" required>{{ posted("body") | fix(false, true) }}</textarea>
+<textarea name="body" id="comment_body_field" required{% if site.monospace_font %} class="monospace"{% endif %}>{{ posted("body") | fix(false, true) }}</textarea>
 {% if visitor.logged_in and site.email_correspondence %}
 <label for="comment_notify_field">{{ "Notify me when others comment" | translate }}</label>
 <input type="checkbox" name="notify" id="comment_notify_field">

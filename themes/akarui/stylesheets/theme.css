@@ -500,6 +500,10 @@
     textarea:user-invalid {
         box-shadow: inset 0px -4px 0px var(--akarui-strong);
     }
+    textarea.monospace {
+        font-family: "Cousine webfont", monospace;
+        font-style: normal;
+    }
     button {
         font: inherit;
         cursor: pointer;

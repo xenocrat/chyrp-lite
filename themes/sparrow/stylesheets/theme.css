@@ -509,6 +509,10 @@
         color: var(--sparrow-inky-black);
         opacity: 1;
     }
+    textarea.monospace {
+        font-family: "Cousine webfont", monospace;
+        font-style: normal;
+    }
     button {
         font: inherit;
         font-size: inherit;

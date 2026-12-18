@@ -13,7 +13,7 @@
 {{ generate_captcha() }}
 <label for="comment_body_field">{{ "Your comment" | translate }}</label>
 {% endif %}
-<textarea name="body" id="comment_body_field" required>{{ posted("body") | fix(false, true) }}</textarea>
+<textarea name="body" id="comment_body_field" required{% if site.monospace_font %} class="monospace"{% endif %}>{{ posted("body") | fix(false, true) }}</textarea>
 {% if visitor.group.can("code_in_comments") and site.module_comments.allowed_comment_html is not empty %}
 <small>
 {% if site.enable_markdown %}
