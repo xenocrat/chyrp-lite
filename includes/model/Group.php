@@ -347,6 +347,7 @@
                 "view_site"         => __("View Site"),
                 "view_private"      => __("View Private Posts"),
                 "view_scheduled"    => __("View Scheduled Posts"),
+                "view_for_group"    => __("View Group Posts"),
                 "view_draft"        => __("View Drafts"),
                 "view_own_draft"    => __("View Own Drafts"),
                 "add_post"          => __("Add Posts"),

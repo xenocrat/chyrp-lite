@@ -875,6 +875,35 @@
     }
 
     /**
+     * Function: add_view_for_group
+     * Adds the view_for_group permission.
+     *
+     * Versions: 2026.03 => 2027.01
+     */
+    function add_view_for_group(
+    ): void {
+        $sql = SQL::current();
+
+        if (
+            !$sql->count(
+                "permissions",
+                array(
+                    "id" => "view_for_group",
+                    "group_id" => 0
+                )
+            )
+        )
+            $sql->insert(
+                "permissions",
+                array(
+                    "id" => "view_for_group",
+                    "name" => "View Group Posts",
+                    "group_id" => 0
+                )
+            );
+    }
+
+    /**
      * Function: remove_routes
      * Removes the routes config setting.
      *
@@ -1276,6 +1305,7 @@
         add_manage_caches();
         add_admin_group();
         remove_routes();
+        add_view_for_group();
 
         # Perform module upgrades.
         foreach ($config->enabled_modules as $module) {

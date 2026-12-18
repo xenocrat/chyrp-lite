@@ -1056,6 +1056,7 @@
                 "view_site" => "View Site",
                 "view_private" => "View Private Posts",
                 "view_scheduled" => "View Scheduled Posts",
+                "view_for_group" => "View Group Posts",
                 "view_draft" => "View Drafts",
                 "view_own_draft" => "View Own Drafts",
                 "add_post" => "Add Posts",
