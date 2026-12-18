@@ -224,31 +224,14 @@
                     __("The category you specified was not found.", "categorize")
                 );
 
-            $results = SQL::current()->select(
-                tables:"post_attributes",
-                fields:array("post_id"),
-                conds:array(
-                    "name" => "category_id",
-                    "value" => $category->id
-                )
-            )->fetchAll();
-
-            $ids = array();
-
-            foreach ($results as $result)
-                $ids[] = $result["post_id"];
-
-            if (empty($ids))
-                show_404(
-                    __("Not Found"),
-                    __("There are no posts in the category you specified.", "categorize")
-                );
-
             $posts = new Paginator(
                 Post::find(
                     array(
                         "placeholders" => true,
-                        "where" => array("id" => $ids)
+                        "where" => array(
+                            "post_attributes.name" => "category_id",
+                            "post_attributes.value" => $category->id
+                        )
                     )
                 ),
                 $main->post_limit
