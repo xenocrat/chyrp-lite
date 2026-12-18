@@ -2894,7 +2894,6 @@
                                       '</chyrp:'.$attr.'>'."\n";
                     }
 
-
                     $trigger->filter($pages_atom, "pages_export", $page);
                     $pages_atom.= '</entry>'."\n";
                 }
