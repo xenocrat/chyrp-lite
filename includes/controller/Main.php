@@ -621,7 +621,8 @@
                         "placeholders" => true,
                         "where" => array(
                             "status" => Post::STATUS_DRAFT,
-                            "user_id" => $visitor->id)
+                            "user_id" => $visitor->id
+                        )
                     )
                 ),
                 $this->post_limit
