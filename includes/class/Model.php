@@ -12,6 +12,10 @@
         # Stores dynamic attributes for the loaded model.
         private $data = array();
 
+        # Boolean: $updated
+        # Has the model been updated since it was created?
+        public $updated = false;
+
         # Boolean: $no_results
         # Did the query for this model return no results?
         public $no_results = false;
