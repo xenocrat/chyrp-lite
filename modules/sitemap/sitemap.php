@@ -122,7 +122,9 @@
             $posts = Post::find(
                 array(
                     "placeholders" => true,
-                    "where" => array("status" => "public"),
+                    "where" => array(
+                        "status" => "public"
+                    ),
                     "order" => "id DESC"
                 )
             );
@@ -130,7 +132,9 @@
             $pages = Page::find(
                 array(
                     "placeholders" => true,
-                    "where" => array("public" => true),
+                    "where" => array(
+                        "public" => true
+                    ),
                     "order" => "list_order ASC"
                 )
             );
