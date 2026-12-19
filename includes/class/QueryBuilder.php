@@ -823,7 +823,7 @@
          *     $tables - An array of tables. The first one will be used for prepending.
          *
          * Notes:
-         *     Supplied field names MUST follow the pattern: [a-z\*][a-z0-9_\.]*
+         *     Supplied field names MUST follow the pattern: [a-z\*][a-z0-9:_\.]*
          *     SQL keywords MUST be uppercase.
          *     Parameterize string literals if they could be mistaken for field names.
          */
@@ -836,7 +836,7 @@
                 return $field;
 
             return preg_replace_callback(
-                "/(\(|(?<!\sAS)[\s]+|^)([a-z\*][a-z0-9_\.]*)(\)|[\s]+|$)/",
+                "/(\(|(?<!\sAS)[\s]+|^)([a-z\*][a-z0-9:_\.]*)(\)|[\s]+|$)/",
                 function ($matches) use ($tables) {
                     $before = $matches[1];
                     $name   = $matches[2];
