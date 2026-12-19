@@ -64,30 +64,10 @@
 
             # Construct SQL query "chunks" for enabled feathers and user privileges.
             if ($options["redact"]) {
-                $visitor = Visitor::current();
                 $options["where"][] = self::feathers();
-
-                $redactions = (
-                    isset($options["drafts"]) and
-                    $options["drafts"] and
-                    $visitor->group->can("view_draft")
-                ) ?
-                    self::statuses(array(self::STATUS_DRAFT)) :
-                    self::statuses() ;
-
-                if (
-                    isset($options["drafts"]) and
-                    $options["drafts"] and
-                    $visitor->group->can("view_own_draft")
-                ) {
-                    $redactions.= " OR (status = '".
-                                  self::STATUS_DRAFT.
-                                  "' AND user_id = :visitor_id)";
-
-                    $options["params"][":visitor_id"] = $visitor->id;
-                }
-
-                $options["where"][] = $redactions;
+                $options["where"][] = self::statuses(
+                    drafts:(isset($options["drafts"]) and $options["drafts"])
+                );
             }
 
             $options["left_join"][] = array(
@@ -189,30 +169,10 @@
 
             # Construct SQL query "chunks" for enabled feathers and user privileges.
             if ($options["redact"]) {
-                $visitor = Visitor::current();
                 $options["where"][] = self::feathers();
-
-                $redactions = (
-                    isset($options["drafts"]) and
-                    $options["drafts"] and
-                    $visitor->group->can("view_draft")
-                ) ?
-                    self::statuses(array(self::STATUS_DRAFT)) :
-                    self::statuses() ;
-
-                if (
-                    isset($options["drafts"]) and
-                    $options["drafts"] and
-                    $visitor->group->can("view_own_draft")
-                ) {
-                    $redactions.= " OR (status = '".
-                                  self::STATUS_DRAFT.
-                                  "' AND user_id = :visitor_id)";
-
-                    $options["params"][":visitor_id"] = $visitor->id;
-                }
-
-                $options["where"][] = $redactions;
+                $options["where"][] = self::statuses(
+                    drafts:(isset($options["drafts"]) and $options["drafts"])
+                );
             }
 
             $options["left_join"][] = array(
@@ -1052,18 +1012,33 @@
 
         /**
          * Function: statuses
-         * Returns a SQL query "chunk" for the "status" column permissions of the current user.
+         * Returns a SQL query "chunk" for the "status" permissions of the <Visitor>.
          *
          * Parameters:
-         *     $start - An array of additional statuses to allow;
-         *              "registered_only", "private" and "scheduled" are added deterministically.
+         *     $drafts - Include drafts? Ignored if the <Visitor> cannot view drafts.
          */
         public static function statuses(
-            $start = array()
+            $drafts = false
         ): string {
             $visitor = Visitor::current();
+            $statuses = array(self::STATUS_PUBLIC);
+            $chunk = array();
 
-            $statuses = array_merge(array(self::STATUS_PUBLIC), $start);
+            if ($drafts) {
+                if (
+                    $visitor->group->can("view_draft")
+                ) {
+                    $statuses[] = self::STATUS_DRAFT;
+                } elseif (
+                    $visitor->group->can("view_own_draft")
+                ) {
+                    $chunk[] = "(".
+                                "posts.status = '".self::STATUS_DRAFT."'".
+                                " AND ".
+                                "posts.user_id = ".$visitor->group->id.
+                                ")";
+                }
+            }
 
             if (logged_in())
                 $statuses[] = self::STATUS_REG_ONLY;
@@ -1074,15 +1049,15 @@
             if ($visitor->group->can("view_scheduled"))
                 $statuses[] = self::STATUS_SCHEDULED;
 
-            $chunk = "posts.status IN ('".implode("', '", $statuses)."')";
+            $chunk[] = "posts.status IN ('".implode("', '", $statuses)."')";
 
             if ($visitor->group->can("view_for_group")) {
-                $chunk.= " OR posts.status LIKE '%{%'";
+                $chunk[] = "posts.status LIKE '%{%'";
             } else {
-                $chunk.= " OR posts.status LIKE '%{".$visitor->group->id."}%'";
+                $chunk[] = "posts.status LIKE '%{".$visitor->group->id."}%'";
             }
 
-            return "(".$chunk.")";
+            return implode(" OR ", $chunk);
         }
 
         /**
