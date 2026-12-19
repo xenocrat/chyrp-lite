@@ -1191,7 +1191,7 @@
      */
     function timer_stop(
         $precision = 3
-    ): float {
+    ): int|float {
         $elapsed = microtime(true) - timer_start();
         return round($elapsed, $precision);
     }
