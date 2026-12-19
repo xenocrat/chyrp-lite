@@ -345,9 +345,6 @@
                     $model->$key = $val;
             }
 
-            if (isset($query) and isset($query->queryString))
-                $model->queryString = $query->queryString;
-
             if (isset($model->updated_at))
                 $model->updated = (
                     !empty($model->updated_at) and
