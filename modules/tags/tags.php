@@ -894,12 +894,8 @@
                     fields:"post_attributes.*",
                     conds:array(
                         "post_attributes.name" => "tags",
-                        (
-                            $visitor->group->can("view_draft") ?
-                                Post::statuses(array(Post::STATUS_DRAFT)) :
-                                Post::statuses()
-                        ),
-                        Post::feathers()
+                        Post::feathers(),
+                        Post::statuses(drafts:true)
                     ),
                     left_join:array(
                         array(
