@@ -103,7 +103,7 @@ msgstr "المُتحكم بالمسار المُدخل غير صالح."
 #: includes/controller/Admin.php:3786 includes/controller/Admin.php:4175
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
-#: includes/controller/Ajax.php:298 includes/controller/Main.php:1375
+#: includes/controller/Ajax.php:298 includes/controller/Main.php:1376
 #: includes/download.php:14 includes/error.php:209 includes/helpers.php:2577
 #: includes/helpers.php:2584 includes/helpers.php:2591
 #: includes/helpers.php:2606 includes/helpers.php:2615
@@ -277,9 +277,9 @@ msgstr "الريشة غير موجودة."
 #: includes/controller/Admin.php:4063 includes/controller/Ajax.php:65
 #: includes/controller/Ajax.php:110 includes/controller/Ajax.php:141
 #: includes/controller/Ajax.php:237 includes/controller/Ajax.php:287
-#: includes/controller/Ajax.php:381 includes/controller/Main.php:839
-#: includes/controller/Main.php:1036 includes/controller/Main.php:1134
-#: includes/controller/Main.php:1236 includes/controller/Main.php:1320
+#: includes/controller/Ajax.php:381 includes/controller/Main.php:840
+#: includes/controller/Main.php:1037 includes/controller/Main.php:1135
+#: includes/controller/Main.php:1237 includes/controller/Main.php:1321
 msgid "Invalid authentication token."
 msgstr "رمز المصادقة غير صالح."
 
@@ -425,23 +425,23 @@ msgid "Please enter a username for the account."
 msgstr "الرجاء إدخال اسم المستخدم لهذا الحساب."
 
 #: includes/controller/Admin.php:1083 includes/controller/Admin.php:1289
-#: includes/controller/Main.php:856 install.php:891
+#: includes/controller/Main.php:857 install.php:891
 msgid "Invalid username."
 msgstr "اسم مستخدم غير صالح."
 
 #: includes/controller/Admin.php:1092 includes/controller/Admin.php:1303
-#: includes/controller/Main.php:865
+#: includes/controller/Main.php:866
 msgid "That username is already in use."
 msgstr "اسم المستخدم هذا مُسجل مسبقاً."
 
-#: includes/controller/Admin.php:1099 includes/controller/Main.php:870
-#: includes/controller/Main.php:1325 install.php:894
+#: includes/controller/Admin.php:1099 includes/controller/Main.php:871
+#: includes/controller/Main.php:1326 install.php:894
 msgid "Passwords cannot be blank."
 msgstr "لا يمكن أن تكون كلمات المرور فارغة."
 
 #: includes/controller/Admin.php:1106 includes/controller/Admin.php:1340
-#: includes/controller/Main.php:874 includes/controller/Main.php:1152
-#: includes/controller/Main.php:1329 install.php:811 install.php:896
+#: includes/controller/Main.php:875 includes/controller/Main.php:1153
+#: includes/controller/Main.php:1330 install.php:811 install.php:896
 msgid "Passwords do not match."
 msgstr "كلمة المرور غير متطابقة."
 
@@ -450,19 +450,19 @@ msgid "Please consider setting a stronger password for this user."
 msgstr "الرجاء وضع كلمة مرور أقوى لهذا المستخدم."
 
 #: includes/controller/Admin.php:1118 includes/controller/Admin.php:1355
-#: includes/controller/Admin.php:3773 includes/controller/Main.php:880
-#: includes/controller/Main.php:1159 install.php:899
+#: includes/controller/Admin.php:3773 includes/controller/Main.php:881
+#: includes/controller/Main.php:1160 install.php:899
 msgid "Email address cannot be blank."
 msgstr "لا يمكن أن يكون عنوان البريد الإلكتروني فارغاً."
 
 #: includes/controller/Admin.php:1125 includes/controller/Admin.php:1362
-#: includes/controller/Admin.php:3780 includes/controller/Main.php:884
-#: includes/controller/Main.php:1163 install.php:901
+#: includes/controller/Admin.php:3780 includes/controller/Main.php:885
+#: includes/controller/Main.php:1164 install.php:901
 msgid "Invalid email address."
 msgstr "عنوان البريد الإلكتروني غير صالح."
 
 #: includes/controller/Admin.php:1132 includes/controller/Admin.php:1369
-#: includes/controller/Main.php:891 includes/controller/Main.php:1170
+#: includes/controller/Main.php:892 includes/controller/Main.php:1171
 msgid "Invalid website URL."
 msgstr "رابط الموقع غير صالح."
 
@@ -502,7 +502,7 @@ msgstr "المستخدم غير موجود."
 msgid "You do not have sufficient privileges to edit this user."
 msgstr "ليس لديك صلاحيات كافية لتحرير هذا المستخدم."
 
-#: includes/controller/Admin.php:1332 includes/controller/Main.php:1146
+#: includes/controller/Admin.php:1332 includes/controller/Main.php:1147
 msgid "Password not confirmed."
 msgstr "كلمة المرور غير مؤكدة."
 
@@ -1008,145 +1008,145 @@ msgstr "نتائج البحث عن &#8220;%s&#8221;"
 msgid "You do not have sufficient privileges to view drafts."
 msgstr "ليس لديك الصلاحيات كافية لعرض المسودات."
 
-#: includes/controller/Main.php:637
+#: includes/controller/Main.php:638
 msgid "Drafts"
 msgstr "المسودات"
 
-#: includes/controller/Main.php:660
+#: includes/controller/Main.php:661
 msgid "This post is not published."
 msgstr "لم يتم نشر هذا المنشور."
 
-#: includes/controller/Main.php:665
+#: includes/controller/Main.php:666
 msgid "This post is scheduled to be published."
 msgstr "هذا المنشور مجدول للنشر."
 
-#: includes/controller/Main.php:776
+#: includes/controller/Main.php:777
 msgid "There aren't enough posts for random selection."
 msgstr "لا يوجد عدد كاف من المنشورات للاختيار العشوائي."
 
-#: includes/controller/Main.php:826
+#: includes/controller/Main.php:827
 msgid "This site does not allow registration."
 msgstr "التسجيل متوقف."
 
-#: includes/controller/Main.php:832
+#: includes/controller/Main.php:833
 msgid "You cannot register an account because you are already logged in."
 msgstr "لا يمكنك التسجيل لأنك بالفعل مُسجل الدخول."
 
-#: includes/controller/Main.php:844 includes/controller/Main.php:1041
+#: includes/controller/Main.php:845 includes/controller/Main.php:1042
 msgid "Incorrect captcha response."
 msgstr "كلمة التحقق غير صحيحة."
 
-#: includes/controller/Main.php:849 install.php:886
+#: includes/controller/Main.php:850 install.php:886
 msgid "Please enter a username for your account."
 msgstr "الرجاء إدخال اسم المستخدم للحساب الخاص بك."
 
-#: includes/controller/Main.php:917 includes/controller/Main.php:1347
+#: includes/controller/Main.php:918 includes/controller/Main.php:1348
 msgid "Please consider setting a stronger password for your account."
 msgstr "الرجاء وضع كلمة مرور أقوى لحسابك."
 
-#: includes/controller/Main.php:926
+#: includes/controller/Main.php:927
 msgid "We have emailed you an activation link."
 msgstr "تم إرسال رابط التفعيل بريدك الإلكتروني."
 
-#: includes/controller/Main.php:936 includes/controller/Main.php:1072
+#: includes/controller/Main.php:937 includes/controller/Main.php:1073
 msgid "The blog administrator must activate your account."
 msgstr "يجب على مسؤول المدونة تفعيل حسابك."
 
-#: includes/controller/Main.php:944
+#: includes/controller/Main.php:945
 msgid "Your account has been created."
 msgstr "تم إنشاء حسابك."
 
-#: includes/controller/Main.php:956 includes/controller/Main.php:1011
+#: includes/controller/Main.php:957 includes/controller/Main.php:1012
 msgid "Your account is now active."
 msgstr "حسابك مُفعل الآن."
 
-#: includes/controller/Main.php:965
+#: includes/controller/Main.php:966
 msgid "Register"
 msgstr "تسجيل"
 
-#: includes/controller/Main.php:977
+#: includes/controller/Main.php:978
 msgid "You cannot activate an account because you are already logged in."
 msgstr "لا يمكنك تفعيل الحساب لأنك مسجل الدخول مسبقاً."
 
-#: includes/controller/Main.php:990 includes/controller/Main.php:998
-#: includes/controller/Main.php:1229 includes/controller/Main.php:1305
-#: includes/controller/Main.php:1313
+#: includes/controller/Main.php:991 includes/controller/Main.php:999
+#: includes/controller/Main.php:1230 includes/controller/Main.php:1306
+#: includes/controller/Main.php:1314
 msgid "Please contact the blog administrator for help with your account."
 msgstr "الرجاء الاتصال بمسؤول المدونة للحصول على المساعدة بخصوص حسابك."
 
-#: includes/controller/Main.php:1004
+#: includes/controller/Main.php:1005
 msgid "Your account has already been activated."
 msgstr "تم تفعيل حسابك مسبقاً."
 
-#: includes/controller/Main.php:1029
+#: includes/controller/Main.php:1030
 msgid "You are already logged in."
 msgstr "أنت مُسجل الدخول بالفعل."
 
-#: includes/controller/Main.php:1052
+#: includes/controller/Main.php:1053
 msgid "Incorrect username and/or password."
 msgstr "خطأ في اسم المستخدم أو كلمة المرور."
 
-#: includes/controller/Main.php:1064
+#: includes/controller/Main.php:1065
 msgid "You must activate your account before you log in."
 msgstr "يجب عليك تفعيل حسابك قبل تسجيل الدخول."
 
-#: includes/controller/Main.php:1083
+#: includes/controller/Main.php:1084
 msgid "Logged in."
 msgstr "تم تسجيل الدخول."
 
-#: includes/controller/Main.php:1092 includes/error.php:285
+#: includes/controller/Main.php:1093 includes/error.php:285
 msgid "Log in"
 msgstr "تسجيل الدخول"
 
-#: includes/controller/Main.php:1104
+#: includes/controller/Main.php:1105
 msgid "You aren't logged in."
 msgstr "لم تقم بتسجيل الدخول."
 
-#: includes/controller/Main.php:1111
+#: includes/controller/Main.php:1112
 msgid "Logged out."
 msgstr "تم تسجيل الخروج."
 
-#: includes/controller/Main.php:1127
+#: includes/controller/Main.php:1128
 msgid "You must be logged in to access user controls."
 msgstr "يجب عليك تسجيل الدخول للوصول إلى الملف الشخصي."
 
-#: includes/controller/Main.php:1186
+#: includes/controller/Main.php:1187
 msgid "Incorrect password."
 msgstr "كلمة مرور غير صحيحة."
 
-#: includes/controller/Main.php:1200 includes/controller/Main.php:1351
+#: includes/controller/Main.php:1201 includes/controller/Main.php:1352
 msgid "Your profile has been updated."
 msgstr "تم تحديث ملفك الشخصي."
 
-#: includes/controller/Main.php:1209
+#: includes/controller/Main.php:1210
 msgid "Controls"
 msgstr "الملف الشخصي"
 
-#: includes/controller/Main.php:1223 includes/controller/Main.php:1277
+#: includes/controller/Main.php:1224 includes/controller/Main.php:1278
 msgid "You cannot reset your password because you are already logged in."
 msgstr "لا يمكنك إعادة تعيين كلمة المرور الخاصة بك لأنك مسجل الدخول مسبقاً."
 
-#: includes/controller/Main.php:1241
+#: includes/controller/Main.php:1242
 msgid "Please enter your username."
 msgstr "رجاءاً أدخل اسم المستخدم الخاص بك."
 
-#: includes/controller/Main.php:1253
+#: includes/controller/Main.php:1254
 msgid "We have emailed you a password reset link."
 msgstr "لقد أرسلنا إليك عبر البريد الإلكتروني رابط إعادة تعيين كلمة المرور."
 
-#: includes/controller/Main.php:1262
+#: includes/controller/Main.php:1263
 msgid "Lost password"
 msgstr "نسيت كلمة المرور"
 
-#: includes/controller/Main.php:1294
+#: includes/controller/Main.php:1295
 msgid "The link has expired. Please try again."
 msgstr "انتهت صلاحية الرابط. يرجى المحاولة مرة أخرى."
 
-#: includes/controller/Main.php:1363
+#: includes/controller/Main.php:1364
 msgid "Reset password"
 msgstr "إعادة تعيين كلمة المرور"
 
-#: includes/controller/Main.php:1376 includes/helpers.php:2578
+#: includes/controller/Main.php:1377 includes/helpers.php:2578
 msgid "Webmention support is disabled for this site."
 msgstr "تم تعطيل دعم Webmention لهذا الموقع."
 
@@ -1538,7 +1538,7 @@ msgstr "حذف التحميلات"
 msgid "Manage Caches"
 msgstr "إدارة التخزين المؤقت"
 
-#: includes/model/Page.php:555 includes/model/Post.php:1126
+#: includes/model/Page.php:555 includes/model/Post.php:1103
 msgid "[Guest]"
 msgstr "[ضيف]"
 

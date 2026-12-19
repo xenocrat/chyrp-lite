@@ -4209,11 +4209,10 @@ Parameters:
 
 Function: statuses
 ------------------
-Returns a SQL query "chunk" for the "status" column permissions of the current user.
+Returns a SQL query "chunk" for the "status" permissions of the <Visitor>.
 
 Parameters:
-    $start - An array of additional statuses to allow;
-             "registered_only", "private" and "scheduled" are added deterministically.
+    $drafts - Include drafts? Ignored if the <Visitor> cannot view drafts.
 
 
 Function: feathers

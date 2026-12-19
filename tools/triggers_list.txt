@@ -373,31 +373,31 @@ Arguments:
 user_registering
 ----------------
 Called from:
-	includes/controller/Main.php on line 902
+	includes/controller/Main.php on line 903
 
 
 user_authenticating
 -------------------
 Called from:
-	includes/controller/Main.php on line 1048
+	includes/controller/Main.php on line 1049
 
 
 user_updating
 -------------
 Called from:
-	includes/controller/Main.php on line 1182
+	includes/controller/Main.php on line 1183
 
 
 user_resetting_password
 -----------------------
 Called from:
-	includes/controller/Main.php on line 1334
+	includes/controller/Main.php on line 1335
 
 
 feed_item
 ---------
 Called from:
-	includes/controller/Main.php on line 1485
+	includes/controller/Main.php on line 1486
 
 Arguments:
 	$post
@@ -538,7 +538,7 @@ Arguments:
 add_post
 --------
 Called from:
-	includes/model/Post.php on line 348
+	includes/model/Post.php on line 308
 
 Arguments:
 	$post
@@ -548,7 +548,7 @@ Arguments:
 publish_post
 ------------
 Called from:
-	includes/model/Post.php on line 481
+	includes/model/Post.php on line 441
 
 Arguments:
 	$post
@@ -559,7 +559,7 @@ Arguments:
 update_post
 -----------
 Called from:
-	includes/model/Post.php on line 483
+	includes/model/Post.php on line 443
 
 Arguments:
 	$post
@@ -1199,7 +1199,7 @@ Target:
 twig_context_main
 -----------------
 Called from:
-	includes/controller/Main.php on line 1608
+	includes/controller/Main.php on line 1609
 
 Target:
 	$this->context
@@ -1352,7 +1352,7 @@ Target:
 post
 ----
 Called from:
-	includes/model/Post.php on line 167
+	includes/model/Post.php on line 147
 
 Target:
 	$this
@@ -1361,7 +1361,7 @@ Target:
 before_add_post
 ---------------
 Called from:
-	includes/model/Post.php on line 313
+	includes/model/Post.php on line 273
 
 Target:
 	$new_values
@@ -1370,7 +1370,7 @@ Target:
 before_add_post_attributes
 --------------------------
 Called from:
-	includes/model/Post.php on line 317
+	includes/model/Post.php on line 277
 
 Target:
 	$attributes
@@ -1379,7 +1379,7 @@ Target:
 before_update_post
 ------------------
 Called from:
-	includes/model/Post.php on line 426
+	includes/model/Post.php on line 386
 
 Target:
 	$new_values
@@ -1388,7 +1388,7 @@ Target:
 before_update_post_attributes
 -----------------------------
 Called from:
-	includes/model/Post.php on line 435
+	includes/model/Post.php on line 395
 
 Target:
 	$attributes
@@ -1397,7 +1397,7 @@ Target:
 title_from_excerpt
 ------------------
 Called from:
-	includes/model/Post.php on line 792
+	includes/model/Post.php on line 752
 
 Target:
 	$excerpt
@@ -1406,7 +1406,7 @@ Target:
 title
 -----
 Called from:
-	includes/model/Post.php on line 817
+	includes/model/Post.php on line 777
 
 Target:
 	$title
@@ -1418,7 +1418,7 @@ Arguments:
 excerpt
 -------
 Called from:
-	includes/model/Post.php on line 836
+	includes/model/Post.php on line 796
 
 Target:
 	$excerpt
@@ -1430,7 +1430,7 @@ Arguments:
 feed_content
 ------------
 Called from:
-	includes/model/Post.php on line 855
+	includes/model/Post.php on line 815
 
 Target:
 	$feed_content
@@ -1442,7 +1442,7 @@ Arguments:
 filter_post
 -----------
 Called from:
-	includes/model/Post.php on line 941
+	includes/model/Post.php on line 901
 
 Target:
 	$this
