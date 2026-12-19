@@ -513,7 +513,7 @@
          * Returns the total elapsed time for this page load.
          */
         public function load_time(
-        ): string {
+        ): int|float {
             return timer_stop();
         }
 
