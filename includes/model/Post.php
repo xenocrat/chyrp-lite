@@ -97,9 +97,7 @@
 
             $options["select"] = array_merge(
                 array(
-                    "posts.*",
-                    "post_attributes.name AS attribute_names",
-                    "post_attributes.value AS attribute_values"
+                    "posts.*"
                 ),
                 fallback($options["select"], array())
             );
@@ -222,23 +220,12 @@
                 "where" => "post_id = posts.id"
             );
 
-            if (isset($options["placeholders"]) and $options["placeholders"]) {
-                $options["select"] = array_merge(
-                    array(
-                        "posts.*"
-                    ),
-                    fallback($options["select"], array())
-                );
-            } else {
-                $options["select"] = array_merge(
-                    array(
-                        "posts.*",
-                        "post_attributes.name AS attribute_names",
-                        "post_attributes.value AS attribute_values"
-                    ),
-                    fallback($options["select"], array())
-                );
-            }
+            $options["select"] = array_merge(
+                array(
+                    "posts.*"
+                ),
+                fallback($options["select"], array())
+            );
 
             $options["ignore_dupes"] = array(
                 "attribute_names",
