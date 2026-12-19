@@ -98,18 +98,18 @@ msgstr "Route gestart met een ongeldige controller."
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
 #: includes/controller/Ajax.php:298 includes/controller/Main.php:1375
-#: includes/download.php:14 includes/error.php:209 includes/helpers.php:2574
-#: includes/helpers.php:2581 includes/helpers.php:2588
-#: includes/helpers.php:2603 includes/helpers.php:2612
-#: includes/helpers.php:2626 includes/helpers.php:2633
-#: includes/helpers.php:3064 includes/helpers.php:3077
-#: includes/helpers.php:3083 includes/helpers.php:3089
-#: includes/helpers.php:3130 includes/helpers.php:3136
-#: includes/helpers.php:3142 includes/helpers.php:3309
-#: includes/helpers.php:3315 includes/helpers.php:3321
-#: includes/helpers.php:3327 includes/helpers.php:3332
-#: includes/helpers.php:3337 includes/helpers.php:3342
-#: includes/helpers.php:3349 includes/lib/ThumbnailFile.php:323
+#: includes/download.php:14 includes/error.php:209 includes/helpers.php:2577
+#: includes/helpers.php:2584 includes/helpers.php:2591
+#: includes/helpers.php:2606 includes/helpers.php:2615
+#: includes/helpers.php:2629 includes/helpers.php:2636
+#: includes/helpers.php:3067 includes/helpers.php:3080
+#: includes/helpers.php:3086 includes/helpers.php:3092
+#: includes/helpers.php:3133 includes/helpers.php:3139
+#: includes/helpers.php:3145 includes/helpers.php:3312
+#: includes/helpers.php:3318 includes/helpers.php:3324
+#: includes/helpers.php:3330 includes/helpers.php:3335
+#: includes/helpers.php:3340 includes/helpers.php:3345
+#: includes/helpers.php:3352 includes/lib/ThumbnailFile.php:323
 #: includes/lib/ThumbnailFile.php:354 includes/lib/ThumbnailFile.php:408
 #: includes/lib/ThumbnailFile.php:469 includes/thumbnail.php:15
 #: install.php:1237 upgrade.php:183 upgrade.php:200 upgrade.php:217
@@ -177,7 +177,7 @@ msgstr "Ongeldige actie."
 #: includes/controller/Ajax.php:236 includes/controller/Ajax.php:242
 #: includes/controller/Ajax.php:286 includes/controller/Ajax.php:292
 #: includes/controller/Ajax.php:380 includes/controller/Ajax.php:386
-#: includes/controller/Main.php:614 includes/helpers.php:3071
+#: includes/controller/Main.php:614 includes/helpers.php:3074
 msgid "Access Denied"
 msgstr "Toegang geweigerd"
 
@@ -646,16 +646,16 @@ msgstr "Bestand niet gevonden."
 msgid "You did not select anything to upload."
 msgstr "Je hebt niets geselecteerd om te uploaden."
 
-#: includes/controller/Admin.php:2254 includes/helpers.php:3065
+#: includes/controller/Admin.php:2254 includes/helpers.php:3068
 msgid "Uploaded file is of an unsupported type."
 msgstr "Geupload bestand is een ongeldig type."
 
-#: includes/controller/Admin.php:2273 includes/helpers.php:3072
+#: includes/controller/Admin.php:2273 includes/helpers.php:3075
 msgid "Only uploaded files are accepted."
 msgstr "Alleen geuploade bestanden worden geaccepteerd."
 
-#: includes/controller/Admin.php:2279 includes/helpers.php:3090
-#: includes/helpers.php:3143 includes/helpers.php:3333
+#: includes/controller/Admin.php:2279 includes/helpers.php:3093
+#: includes/helpers.php:3146 includes/helpers.php:3336
 msgid "Failed to write file to disk."
 msgstr "Bestand naar schijf wegschrijven niet gelukt."
 
@@ -1138,7 +1138,7 @@ msgstr "De linkgeldigheid is verlopen. Probeer opnieuw."
 msgid "Reset password"
 msgstr "Wijzig wachtwoord"
 
-#: includes/controller/Main.php:1376 includes/helpers.php:2575
+#: includes/controller/Main.php:1376 includes/helpers.php:2578
 msgid "Webmention support is disabled for this site."
 msgstr "Webmention ondersteuning is uitgeschakeld voor deze website."
 
@@ -1175,72 +1175,72 @@ msgstr "Je hebt geen toestemming om deze bron te benaderen."
 msgid "The requested resource was not found."
 msgstr "De opgevraagde bron is niet gevonden."
 
-#: includes/helpers.php:2582
+#: includes/helpers.php:2585
 msgid "The URL for your page is not valid."
 msgstr "De URL voor je webpagina is ongeldig."
 
-#: includes/helpers.php:2589
+#: includes/helpers.php:2592
 msgid "The URL for our page is not valid."
 msgstr "De URL voor onze webpagina is ongeldig."
 
-#: includes/helpers.php:2604
+#: includes/helpers.php:2607
 msgid "The source and target URLs cannot be the same."
 msgstr "De bron- en doel- URLs kunnen niet gelijk zijn."
 
-#: includes/helpers.php:2613
+#: includes/helpers.php:2616
 msgid "We have not published at that URL."
 msgstr "We hebben niets onder deze URL gepubliceerd."
 
-#: includes/helpers.php:2627
+#: includes/helpers.php:2630
 msgid "You have not published at that URL."
 msgstr "Je hebt niets onder deze URL gepubliceerd."
 
-#: includes/helpers.php:2634
+#: includes/helpers.php:2637
 msgid "Your page does not link to our page."
 msgstr "Jouw pagina linkt niet naar onze pagina."
 
-#: includes/helpers.php:2837
+#: includes/helpers.php:2840
 msgid "Please create the uploads directory."
 msgstr "Maak alsjeblieft de uploadmap aan."
 
-#: includes/helpers.php:2839
+#: includes/helpers.php:2842
 msgid "Please make the uploads directory writable."
 msgstr "Maak alsjeblieft de uploadmap schrijfbaar."
 
-#: includes/helpers.php:2861
+#: includes/helpers.php:2864
 #, php-format
 msgid "%s module is missing."
 msgstr "%s module ontbreekt."
 
-#: includes/helpers.php:2874
+#: includes/helpers.php:2877
 #, php-format
 msgid "%s module is damaged."
 msgstr "%s module is beschadigd."
 
-#: includes/helpers.php:2893
+#: includes/helpers.php:2896
 #, php-format
 msgid "%s feather is missing."
 msgstr "%s feather ontbreekt."
 
-#: includes/helpers.php:2906
+#: includes/helpers.php:2909
 #, php-format
 msgid "%s feather is damaged."
 msgstr "%s feather is beschadigd."
 
-#: includes/helpers.php:2984 includes/helpers.php:3010
+#: includes/helpers.php:2987 includes/helpers.php:3013
 #, php-format
 msgid "Execution of %s has been canceled."
 msgstr "Start van %s is geannuleerd."
 
-#: includes/helpers.php:3078 includes/helpers.php:3131
+#: includes/helpers.php:3081 includes/helpers.php:3134
 msgid "Upload path does not exist."
 msgstr "Upload bestandspad bestaat niet."
 
-#: includes/helpers.php:3084 includes/helpers.php:3137
+#: includes/helpers.php:3087 includes/helpers.php:3140
 msgid "Upload path is not writable."
 msgstr "Upload bestandspad is niet schrijfbaar."
 
-#: includes/helpers.php:3310
+#: includes/helpers.php:3313
 msgid ""
 "The uploaded file exceeds the <code>upload_max_filesize</code> directive in "
 "php.ini."
@@ -1248,7 +1248,7 @@ msgstr ""
 "Het geuploade bestand overschrijdt <code>upload_max_filesize</code> grootte "
 "in php.ini."
 
-#: includes/helpers.php:3316
+#: includes/helpers.php:3319
 msgid ""
 "The uploaded file exceeds the <code>MAX_FILE_SIZE</code> directive in the "
 "HTML form."
@@ -1256,24 +1256,24 @@ msgstr ""
 "Het geuploade bestand overschrijdt de <code>MAX_FILE_SIZE</code> grootte in "
 "het HTML-formulier."
 
-#: includes/helpers.php:3322
+#: includes/helpers.php:3325
 msgid "The uploaded file was only partially uploaded."
 msgstr "Het bestand is slechts gedeeltelijk geupload."
 
-#: includes/helpers.php:3328
+#: includes/helpers.php:3331
 msgid "Missing a temporary folder."
 msgstr "Er ontbreekt een tijdelijke map."
 
-#: includes/helpers.php:3338
+#: includes/helpers.php:3341
 msgid "File upload was stopped by a PHP extension."
 msgstr "Bestandsupload is afgebroken door een PHP-extensie."
 
-#: includes/helpers.php:3343
+#: includes/helpers.php:3346
 #, php-format
 msgid "File upload failed with error %d."
 msgstr "Bestandsupload mislukt met fout %d."
 
-#: includes/helpers.php:3350
+#: includes/helpers.php:3353
 #, php-format
 msgid ""
 "The uploaded file exceeds the maximum size of %d Megabytes allowed by this "
@@ -1282,79 +1282,79 @@ msgstr ""
 "Het geuploade bestand overschrijdt de maximale grootte van %d Megabytes dat "
 "door deze website is toegestaan."
 
-#: includes/helpers.php:3957
+#: includes/helpers.php:3960
 #, php-format
 msgid "JSON encoding error: %s"
 msgstr "JSON codeer-fout: %s"
 
-#: includes/helpers.php:3987
+#: includes/helpers.php:3990
 #, php-format
 msgid "JSON decoding error: %s"
 msgstr "JSON decodeer-fout: %s"
 
-#: includes/helpers.php:4078
+#: includes/helpers.php:4081
 msgid "Failed to create Zip archive."
 msgstr "Zip-archief maken mislukt."
 
-#: includes/helpers.php:4188
+#: includes/helpers.php:4191
 #, php-format
 msgid "Activate your account at %s"
 msgstr "Activeer je account bij %s"
 
-#: includes/helpers.php:4189 includes/helpers.php:4231
-#: includes/helpers.php:4269
+#: includes/helpers.php:4192 includes/helpers.php:4234
+#: includes/helpers.php:4272
 #, php-format
 msgid "Hello, %s."
 msgstr "Hallo, %s."
 
-#: includes/helpers.php:4192 includes/helpers.php:4272
+#: includes/helpers.php:4195 includes/helpers.php:4275
 msgid "You are receiving this message because you registered a new account."
 msgstr "Je ontvangt dit bericht, omdat je een nieuwe account hebt aangemaakt."
 
-#: includes/helpers.php:4195
+#: includes/helpers.php:4198
 msgid "Visit this link to activate your account:"
 msgstr "Bezoek deze link om je account te activeren:"
 
-#: includes/helpers.php:4230
+#: includes/helpers.php:4233
 #, php-format
 msgid "Reset your password at %s"
 msgstr "Wijzig je wachtwoord van %s"
 
-#: includes/helpers.php:4234
+#: includes/helpers.php:4237
 msgid "You are receiving this message because you requested a new password."
 msgstr ""
 "Je ontangt dit bericht, omdat je een nieuw wachtwoord hebt aangevraagd."
 
-#: includes/helpers.php:4237
+#: includes/helpers.php:4240
 msgid "Visit this link to reset your password:"
 msgstr "Bezoek deze link om je wachtwoord te wijzigen:"
 
-#: includes/helpers.php:4268
+#: includes/helpers.php:4271
 #, php-format
 msgid "Welcome to %s"
 msgstr "Welkom bij %s"
 
-#: includes/helpers.php:4275
+#: includes/helpers.php:4278
 msgid "Visit this link to log in:"
 msgstr "Bezoek deze link om in te loggen:"
 
-#: includes/helpers.php:4306
+#: includes/helpers.php:4309
 #, php-format
 msgid "New user at %s"
 msgstr "Nieuwe gebruiker op %s"
 
-#: includes/helpers.php:4307
+#: includes/helpers.php:4310
 msgid "Hello, administrator."
 msgstr "Hallo, beheerder."
 
-#: includes/helpers.php:4310
+#: includes/helpers.php:4313
 msgid ""
 "You are receiving this message because a new user account was registered."
 msgstr ""
 "Je ontvangt dit bericht omdat er een nieuw gebruikersaccount is "
 "geregistreerd."
 
-#: includes/helpers.php:4313
+#: includes/helpers.php:4316
 msgid "Visit this link to activate the user account:"
 msgstr "Bezoek deze link om het gebruikersaccount te activeren:"
 

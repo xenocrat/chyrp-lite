@@ -98,18 +98,18 @@ msgstr "Il percorso è stato avviato con un Controller non valido."
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
 #: includes/controller/Ajax.php:298 includes/controller/Main.php:1375
-#: includes/download.php:14 includes/error.php:209 includes/helpers.php:2574
-#: includes/helpers.php:2581 includes/helpers.php:2588
-#: includes/helpers.php:2603 includes/helpers.php:2612
-#: includes/helpers.php:2626 includes/helpers.php:2633
-#: includes/helpers.php:3064 includes/helpers.php:3077
-#: includes/helpers.php:3083 includes/helpers.php:3089
-#: includes/helpers.php:3130 includes/helpers.php:3136
-#: includes/helpers.php:3142 includes/helpers.php:3309
-#: includes/helpers.php:3315 includes/helpers.php:3321
-#: includes/helpers.php:3327 includes/helpers.php:3332
-#: includes/helpers.php:3337 includes/helpers.php:3342
-#: includes/helpers.php:3349 includes/lib/ThumbnailFile.php:323
+#: includes/download.php:14 includes/error.php:209 includes/helpers.php:2577
+#: includes/helpers.php:2584 includes/helpers.php:2591
+#: includes/helpers.php:2606 includes/helpers.php:2615
+#: includes/helpers.php:2629 includes/helpers.php:2636
+#: includes/helpers.php:3067 includes/helpers.php:3080
+#: includes/helpers.php:3086 includes/helpers.php:3092
+#: includes/helpers.php:3133 includes/helpers.php:3139
+#: includes/helpers.php:3145 includes/helpers.php:3312
+#: includes/helpers.php:3318 includes/helpers.php:3324
+#: includes/helpers.php:3330 includes/helpers.php:3335
+#: includes/helpers.php:3340 includes/helpers.php:3345
+#: includes/helpers.php:3352 includes/lib/ThumbnailFile.php:323
 #: includes/lib/ThumbnailFile.php:354 includes/lib/ThumbnailFile.php:408
 #: includes/lib/ThumbnailFile.php:469 includes/thumbnail.php:15
 #: install.php:1237 upgrade.php:183 upgrade.php:200 upgrade.php:217
@@ -177,7 +177,7 @@ msgstr "Azione non valida."
 #: includes/controller/Ajax.php:236 includes/controller/Ajax.php:242
 #: includes/controller/Ajax.php:286 includes/controller/Ajax.php:292
 #: includes/controller/Ajax.php:380 includes/controller/Ajax.php:386
-#: includes/controller/Main.php:614 includes/helpers.php:3071
+#: includes/controller/Main.php:614 includes/helpers.php:3074
 msgid "Access Denied"
 msgstr "Accesso negato"
 
@@ -648,16 +648,16 @@ msgstr "File non trovato."
 msgid "You did not select anything to upload."
 msgstr "Non hai selezionato nulla da caricare."
 
-#: includes/controller/Admin.php:2254 includes/helpers.php:3065
+#: includes/controller/Admin.php:2254 includes/helpers.php:3068
 msgid "Uploaded file is of an unsupported type."
 msgstr "Il file caricato è di tipo non supportato."
 
-#: includes/controller/Admin.php:2273 includes/helpers.php:3072
+#: includes/controller/Admin.php:2273 includes/helpers.php:3075
 msgid "Only uploaded files are accepted."
 msgstr "Vengono accettati solo file giá caricati."
 
-#: includes/controller/Admin.php:2279 includes/helpers.php:3090
-#: includes/helpers.php:3143 includes/helpers.php:3333
+#: includes/controller/Admin.php:2279 includes/helpers.php:3093
+#: includes/helpers.php:3146 includes/helpers.php:3336
 msgid "Failed to write file to disk."
 msgstr "Impossibile scrivere il file su disco."
 
@@ -1146,7 +1146,7 @@ msgstr "Il collegamento è scaduto. Riprova."
 msgid "Reset password"
 msgstr "Ripristina password"
 
-#: includes/controller/Main.php:1376 includes/helpers.php:2575
+#: includes/controller/Main.php:1376 includes/helpers.php:2578
 msgid "Webmention support is disabled for this site."
 msgstr "Il supporto di Webmention è disabilitato per questo sito."
 
@@ -1183,72 +1183,72 @@ msgstr "Non si dispone dell'autorizzazione per accedere a questa risorsa."
 msgid "The requested resource was not found."
 msgstr "La risorsa richiesta non è stata trovata."
 
-#: includes/helpers.php:2582
+#: includes/helpers.php:2585
 msgid "The URL for your page is not valid."
 msgstr "L'URL della tua pagina non è valido."
 
-#: includes/helpers.php:2589
+#: includes/helpers.php:2592
 msgid "The URL for our page is not valid."
 msgstr "L'URL della nostra pagina non è valido."
 
-#: includes/helpers.php:2604
+#: includes/helpers.php:2607
 msgid "The source and target URLs cannot be the same."
 msgstr "Gli URL di origine e di destinazione non possono essere gli stessi."
 
-#: includes/helpers.php:2613
+#: includes/helpers.php:2616
 msgid "We have not published at that URL."
 msgstr "L'URL non è stato pubblicato sul nostro sito."
 
-#: includes/helpers.php:2627
+#: includes/helpers.php:2630
 msgid "You have not published at that URL."
 msgstr "L'URL non è stato pubblicato."
 
-#: includes/helpers.php:2634
+#: includes/helpers.php:2637
 msgid "Your page does not link to our page."
 msgstr "La tua pagina non si collega alla nostra pagina."
 
-#: includes/helpers.php:2837
+#: includes/helpers.php:2840
 msgid "Please create the uploads directory."
 msgstr "Si prega di creare la directory per il caricamento dati."
 
-#: includes/helpers.php:2839
+#: includes/helpers.php:2842
 msgid "Please make the uploads directory writable."
 msgstr "Si prega di rendere la directory per il caricamento dati scrivibile."
 
-#: includes/helpers.php:2861
+#: includes/helpers.php:2864
 #, php-format
 msgid "%s module is missing."
 msgstr "Modulo %s mancante."
 
-#: includes/helpers.php:2874
+#: includes/helpers.php:2877
 #, php-format
 msgid "%s module is damaged."
 msgstr "Il modulo %s è danneggiato."
 
-#: includes/helpers.php:2893
+#: includes/helpers.php:2896
 #, php-format
 msgid "%s feather is missing."
 msgstr "%s Feather mancante."
 
-#: includes/helpers.php:2906
+#: includes/helpers.php:2909
 #, php-format
 msgid "%s feather is damaged."
 msgstr "Feather %s è danneggiata."
 
-#: includes/helpers.php:2984 includes/helpers.php:3010
+#: includes/helpers.php:2987 includes/helpers.php:3013
 #, php-format
 msgid "Execution of %s has been canceled."
 msgstr "L'esecuzione di %s è stata annullata."
 
-#: includes/helpers.php:3078 includes/helpers.php:3131
+#: includes/helpers.php:3081 includes/helpers.php:3134
 msgid "Upload path does not exist."
 msgstr "Il percorso di caricamento non esiste."
 
-#: includes/helpers.php:3084 includes/helpers.php:3137
+#: includes/helpers.php:3087 includes/helpers.php:3140
 msgid "Upload path is not writable."
 msgstr "Il percorso di caricamento non è scrivibile."
 
-#: includes/helpers.php:3310
+#: includes/helpers.php:3313
 msgid ""
 "The uploaded file exceeds the <code>upload_max_filesize</code> directive in "
 "php.ini."
@@ -1256,7 +1256,7 @@ msgstr ""
 "Il file caricato supera la <code>upload_max_filesize</code> direttiva in "
 "php.ini."
 
-#: includes/helpers.php:3316
+#: includes/helpers.php:3319
 msgid ""
 "The uploaded file exceeds the <code>MAX_FILE_SIZE</code> directive in the "
 "HTML form."
@@ -1264,24 +1264,24 @@ msgstr ""
 "Il file caricato supera la direttiva <code>MAX_FILE_SIZE</code> nel modulo "
 "HTML."
 
-#: includes/helpers.php:3322
+#: includes/helpers.php:3325
 msgid "The uploaded file was only partially uploaded."
 msgstr "File caricato parzialmente."
 
-#: includes/helpers.php:3328
+#: includes/helpers.php:3331
 msgid "Missing a temporary folder."
 msgstr "Manca una cartella temporanea."
 
-#: includes/helpers.php:3338
+#: includes/helpers.php:3341
 msgid "File upload was stopped by a PHP extension."
 msgstr "Il caricamento dei file è stato interrotto da un'estensione PHP."
 
-#: includes/helpers.php:3343
+#: includes/helpers.php:3346
 #, php-format
 msgid "File upload failed with error %d."
 msgstr "Caricamento file non riuscito con errore %d."
 
-#: includes/helpers.php:3350
+#: includes/helpers.php:3353
 #, php-format
 msgid ""
 "The uploaded file exceeds the maximum size of %d Megabytes allowed by this "
@@ -1290,78 +1290,78 @@ msgstr ""
 "Il file caricato supera la dimensione massima di %d megabyte consentiti da "
 "questo sito."
 
-#: includes/helpers.php:3957
+#: includes/helpers.php:3960
 #, php-format
 msgid "JSON encoding error: %s"
 msgstr "Errore di codifica JSON: %s"
 
-#: includes/helpers.php:3987
+#: includes/helpers.php:3990
 #, php-format
 msgid "JSON decoding error: %s"
 msgstr "Errore di decodifica JSON: %s"
 
-#: includes/helpers.php:4078
+#: includes/helpers.php:4081
 msgid "Failed to create Zip archive."
 msgstr "Impossibile creare l'archivio Zip."
 
-#: includes/helpers.php:4188
+#: includes/helpers.php:4191
 #, php-format
 msgid "Activate your account at %s"
 msgstr "Attiva il tuo account %s"
 
-#: includes/helpers.php:4189 includes/helpers.php:4231
-#: includes/helpers.php:4269
+#: includes/helpers.php:4192 includes/helpers.php:4234
+#: includes/helpers.php:4272
 #, php-format
 msgid "Hello, %s."
 msgstr "Ciao, %s."
 
-#: includes/helpers.php:4192 includes/helpers.php:4272
+#: includes/helpers.php:4195 includes/helpers.php:4275
 msgid "You are receiving this message because you registered a new account."
 msgstr "Si riceve questo messaggio perché è stato registrato un nuovo account."
 
-#: includes/helpers.php:4195
+#: includes/helpers.php:4198
 msgid "Visit this link to activate your account:"
 msgstr "Visita questo link per attivare il tuo account:"
 
-#: includes/helpers.php:4230
+#: includes/helpers.php:4233
 #, php-format
 msgid "Reset your password at %s"
 msgstr "Reimpostare la password per %s"
 
-#: includes/helpers.php:4234
+#: includes/helpers.php:4237
 msgid "You are receiving this message because you requested a new password."
 msgstr ""
 "Si riceve questo messaggio perché è stata richiesta una nuova password."
 
-#: includes/helpers.php:4237
+#: includes/helpers.php:4240
 msgid "Visit this link to reset your password:"
 msgstr "Visita questo link per reimpostare la password:"
 
-#: includes/helpers.php:4268
+#: includes/helpers.php:4271
 #, php-format
 msgid "Welcome to %s"
 msgstr "Benvenuto su %s"
 
-#: includes/helpers.php:4275
+#: includes/helpers.php:4278
 msgid "Visit this link to log in:"
 msgstr "Visita questo link per accedere:"
 
-#: includes/helpers.php:4306
+#: includes/helpers.php:4309
 #, php-format
 msgid "New user at %s"
 msgstr "Nuovo utente a %s"
 
-#: includes/helpers.php:4307
+#: includes/helpers.php:4310
 msgid "Hello, administrator."
 msgstr "Salve, amministratore."
 
-#: includes/helpers.php:4310
+#: includes/helpers.php:4313
 msgid ""
 "You are receiving this message because a new user account was registered."
 msgstr ""
 "Ricevi questo messaggio perché è stato registrato un nuovo account utente."
 
-#: includes/helpers.php:4313
+#: includes/helpers.php:4316
 msgid "Visit this link to activate the user account:"
 msgstr "Visita questo link per attivare l'account utente:"
 

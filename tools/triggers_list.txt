@@ -413,7 +413,7 @@ Called from:
 webmention
 ----------
 Called from:
-	includes/helpers.php on line 2638
+	includes/helpers.php on line 2641
 
 Arguments:
 	$post
@@ -424,7 +424,7 @@ Arguments:
 before_delete_upload
 --------------------
 Called from:
-	includes/helpers.php on line 3503
+	includes/helpers.php on line 3506
 
 Arguments:
 	$filename
@@ -433,7 +433,7 @@ Arguments:
 delete_upload
 -------------
 Called from:
-	includes/helpers.php on line 3506
+	includes/helpers.php on line 3509
 
 Arguments:
 	$filename
@@ -442,19 +442,19 @@ Arguments:
 before_generate_captcha
 -----------------------
 Called from:
-	includes/helpers.php on line 3773
+	includes/helpers.php on line 3776
 
 
 before_check_captcha
 --------------------
 Called from:
-	includes/helpers.php on line 3794
+	includes/helpers.php on line 3797
 
 
 correspond_activate_account
 ---------------------------
 Called from:
-	includes/helpers.php on line 4180
+	includes/helpers.php on line 4183
 
 Arguments:
 	$user
@@ -464,7 +464,7 @@ Arguments:
 correspond_reset_password
 -------------------------
 Called from:
-	includes/helpers.php on line 4222
+	includes/helpers.php on line 4225
 
 Arguments:
 	$user
@@ -474,7 +474,7 @@ Arguments:
 correspond_acknowledge_user
 ---------------------------
 Called from:
-	includes/helpers.php on line 4260
+	includes/helpers.php on line 4263
 
 Arguments:
 	$user
@@ -484,7 +484,7 @@ Arguments:
 correspond_admin_activation
 ---------------------------
 Called from:
-	includes/helpers.php on line 4298
+	includes/helpers.php on line 4301
 
 Arguments:
 	$user
@@ -1208,7 +1208,7 @@ Target:
 keyword_search
 --------------
 Called from:
-	includes/helpers.php on line 1487
+	includes/helpers.php on line 1490
 
 Target:
 	$search
@@ -1223,7 +1223,7 @@ Arguments:
 uploaded
 --------
 Called from:
-	includes/helpers.php on line 3187
+	includes/helpers.php on line 3190
 
 Target:
 	$upload_url
@@ -1235,7 +1235,7 @@ Arguments:
 send_mail
 ---------
 Called from:
-	includes/helpers.php on line 4158
+	includes/helpers.php on line 4161
 
 Target:
 	$function
