@@ -1,3 +1,11 @@
+pre code.hljs {
+  display: block;
+  overflow-x: auto;
+  padding: 1em
+}
+code.hljs {
+  padding: 3px 5px
+}
 /*
 
 VS Dark theme based off the theme distributed with the Monaco editor by Twineee <twineee@tutamail.com>
@@ -5,24 +13,21 @@ VS Dark theme based off the theme distributed with the Monaco editor by Twineee 
 */
 .hljs {
   background: #202020;
-  color: #CCCCCC;
+  color: #CCCCCC
 }
-
 .hljs-comment,
 .hljs-doctag,
 .hljs-quote,
 .hljs-variable {
-  color: #6A9954;
+  color: #6A9954
 }
-
 .hljs-keyword,
 .hljs-selector-tag,
 .hljs-built_in,
 .hljs-name,
 .hljs-tag {
-  color: #579CD6;
+  color: #579CD6
 }
-
 .hljs-string,
 .hljs-title,
 .hljs-section,
@@ -32,31 +37,25 @@ VS Dark theme based off the theme distributed with the Monaco editor by Twineee 
 .hljs-template-variable,
 .hljs-type,
 .hljs-addition {
-  color: #CE9178;
+  color: #CE9178
 }
-
 .hljs-deletion,
 .hljs-selector-attr,
 .hljs-selector-pseudo,
 .hljs-meta {
-  color: #D4D4D4;
+  color: #D4D4D4
 }
-
 .hljs-attr {
-  color: #9DDCFE;
+  color: #9DDCFE
 }
-
 .hljs-symbol,
 .hljs-bullet,
 .hljs-link {
-  color: #00b0e8;
+  color: #00b0e8
 }
-
-
 .hljs-emphasis {
-  font-style: italic;
+  font-style: italic
 }
-
 .hljs-strong {
-  font-weight: bold;
+  font-weight: bold
 }
