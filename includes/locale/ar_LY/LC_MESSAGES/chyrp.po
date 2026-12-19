@@ -31,11 +31,11 @@ msgstr "لم يتم العثور على إعداد التكوين المطلوب
 msgid "Use Config::set() to set the configuration."
 msgstr "استخدم Config::set() لضبط الإعدادات."
 
-#: includes/class/Model.php:535
+#: includes/class/Model.php:536
 msgid "Edit"
 msgstr "تحرير"
 
-#: includes/class/Model.php:566
+#: includes/class/Model.php:567
 msgid "Delete"
 msgstr "حذف"
 
@@ -98,12 +98,12 @@ msgstr "المُتحكم بالمسار المُدخل غير صالح."
 #: includes/controller/Admin.php:2253 includes/controller/Admin.php:2278
 #: includes/controller/Admin.php:2304 includes/controller/Admin.php:2388
 #: includes/controller/Admin.php:2498 includes/controller/Admin.php:2556
-#: includes/controller/Admin.php:3531 includes/controller/Admin.php:3625
-#: includes/controller/Admin.php:3773 includes/controller/Admin.php:3780
-#: includes/controller/Admin.php:3787 includes/controller/Admin.php:4176
+#: includes/controller/Admin.php:3530 includes/controller/Admin.php:3624
+#: includes/controller/Admin.php:3772 includes/controller/Admin.php:3779
+#: includes/controller/Admin.php:3786 includes/controller/Admin.php:4175
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
-#: includes/controller/Ajax.php:298 includes/controller/Main.php:1374
+#: includes/controller/Ajax.php:298 includes/controller/Main.php:1375
 #: includes/download.php:14 includes/error.php:209 includes/helpers.php:2574
 #: includes/helpers.php:2581 includes/helpers.php:2588
 #: includes/helpers.php:2603 includes/helpers.php:2612
@@ -166,17 +166,17 @@ msgstr "إجراء غير صحيح."
 #: includes/controller/Admin.php:2492 includes/controller/Admin.php:2541
 #: includes/controller/Admin.php:2547 includes/controller/Admin.php:2620
 #: includes/controller/Admin.php:2658 includes/controller/Admin.php:2669
-#: includes/controller/Admin.php:3020 includes/controller/Admin.php:3031
-#: includes/controller/Admin.php:3302 includes/controller/Admin.php:3397
-#: includes/controller/Admin.php:3442 includes/controller/Admin.php:3484
-#: includes/controller/Admin.php:3490 includes/controller/Admin.php:3575
-#: includes/controller/Admin.php:3581 includes/controller/Admin.php:3662
-#: includes/controller/Admin.php:3668 includes/controller/Admin.php:3706
-#: includes/controller/Admin.php:3724 includes/controller/Admin.php:3749
-#: includes/controller/Admin.php:3767 includes/controller/Admin.php:3835
-#: includes/controller/Admin.php:3911 includes/controller/Admin.php:3971
-#: includes/controller/Admin.php:3986 includes/controller/Admin.php:4049
-#: includes/controller/Admin.php:4063 includes/controller/Admin.php:4125
+#: includes/controller/Admin.php:3019 includes/controller/Admin.php:3030
+#: includes/controller/Admin.php:3301 includes/controller/Admin.php:3396
+#: includes/controller/Admin.php:3441 includes/controller/Admin.php:3483
+#: includes/controller/Admin.php:3489 includes/controller/Admin.php:3574
+#: includes/controller/Admin.php:3580 includes/controller/Admin.php:3661
+#: includes/controller/Admin.php:3667 includes/controller/Admin.php:3705
+#: includes/controller/Admin.php:3723 includes/controller/Admin.php:3748
+#: includes/controller/Admin.php:3766 includes/controller/Admin.php:3834
+#: includes/controller/Admin.php:3910 includes/controller/Admin.php:3970
+#: includes/controller/Admin.php:3985 includes/controller/Admin.php:4048
+#: includes/controller/Admin.php:4062 includes/controller/Admin.php:4124
 #: includes/controller/Ajax.php:64 includes/controller/Ajax.php:87
 #: includes/controller/Ajax.php:103 includes/controller/Ajax.php:109
 #: includes/controller/Ajax.php:140 includes/controller/Ajax.php:155
@@ -248,8 +248,8 @@ msgstr "يجب عليك تمكين ريشة واحدة على الأقل من أ
 #: includes/controller/Admin.php:2401 includes/controller/Admin.php:2409
 #: includes/controller/Admin.php:2511 includes/controller/Admin.php:2519
 #: includes/controller/Admin.php:2569 includes/controller/Admin.php:2577
-#: includes/controller/Admin.php:3516 includes/controller/Admin.php:3538
-#: includes/controller/Admin.php:3609 includes/controller/Admin.php:3632
+#: includes/controller/Admin.php:3515 includes/controller/Admin.php:3537
+#: includes/controller/Admin.php:3608 includes/controller/Admin.php:3631
 #: includes/controller/Ajax.php:81 includes/controller/Ajax.php:124
 #: includes/controller/Ajax.php:193 includes/controller/Main.php:313
 #: includes/download.php:27 includes/download.php:35 includes/helpers.php:231
@@ -270,23 +270,23 @@ msgstr "الريشة غير موجودة."
 #: includes/controller/Admin.php:1815 includes/controller/Admin.php:1945
 #: includes/controller/Admin.php:2213 includes/controller/Admin.php:2380
 #: includes/controller/Admin.php:2548 includes/controller/Admin.php:2670
-#: includes/controller/Admin.php:3032 includes/controller/Admin.php:3491
-#: includes/controller/Admin.php:3582 includes/controller/Admin.php:3669
-#: includes/controller/Admin.php:3725 includes/controller/Admin.php:3768
-#: includes/controller/Admin.php:3912 includes/controller/Admin.php:3987
-#: includes/controller/Admin.php:4064 includes/controller/Ajax.php:65
+#: includes/controller/Admin.php:3031 includes/controller/Admin.php:3490
+#: includes/controller/Admin.php:3581 includes/controller/Admin.php:3668
+#: includes/controller/Admin.php:3724 includes/controller/Admin.php:3767
+#: includes/controller/Admin.php:3911 includes/controller/Admin.php:3986
+#: includes/controller/Admin.php:4063 includes/controller/Ajax.php:65
 #: includes/controller/Ajax.php:110 includes/controller/Ajax.php:141
 #: includes/controller/Ajax.php:237 includes/controller/Ajax.php:287
-#: includes/controller/Ajax.php:381 includes/controller/Main.php:838
-#: includes/controller/Main.php:1035 includes/controller/Main.php:1133
-#: includes/controller/Main.php:1235 includes/controller/Main.php:1319
+#: includes/controller/Ajax.php:381 includes/controller/Main.php:839
+#: includes/controller/Main.php:1036 includes/controller/Main.php:1134
+#: includes/controller/Main.php:1236 includes/controller/Main.php:1320
 msgid "Invalid authentication token."
 msgstr "رمز المصادقة غير صالح."
 
 #: includes/controller/Admin.php:304 includes/controller/Admin.php:2163
 #: includes/controller/Admin.php:2219 includes/controller/Admin.php:2305
 #: includes/controller/Admin.php:2389 includes/controller/Admin.php:2499
-#: includes/controller/Admin.php:2557 includes/controller/Admin.php:4177
+#: includes/controller/Admin.php:2557 includes/controller/Admin.php:4176
 #: includes/controller/Ajax.php:39 includes/controller/Ajax.php:166
 #: includes/controller/Ajax.php:187 includes/controller/Ajax.php:252
 #: includes/controller/Ajax.php:299 includes/download.php:15
@@ -372,7 +372,7 @@ msgid "Page created!"
 msgstr "تم إنشاء الصفحة!"
 
 #: includes/controller/Admin.php:738 includes/controller/Admin.php:878
-#: includes/controller/Admin.php:2354 includes/controller/Admin.php:4086
+#: includes/controller/Admin.php:2354 includes/controller/Admin.php:4085
 msgid "View page!"
 msgstr "عرض الصفحة!"
 
@@ -425,23 +425,23 @@ msgid "Please enter a username for the account."
 msgstr "الرجاء إدخال اسم المستخدم لهذا الحساب."
 
 #: includes/controller/Admin.php:1083 includes/controller/Admin.php:1289
-#: includes/controller/Main.php:855 install.php:891
+#: includes/controller/Main.php:856 install.php:891
 msgid "Invalid username."
 msgstr "اسم مستخدم غير صالح."
 
 #: includes/controller/Admin.php:1092 includes/controller/Admin.php:1303
-#: includes/controller/Main.php:864
+#: includes/controller/Main.php:865
 msgid "That username is already in use."
 msgstr "اسم المستخدم هذا مُسجل مسبقاً."
 
-#: includes/controller/Admin.php:1099 includes/controller/Main.php:869
-#: includes/controller/Main.php:1324 install.php:894
+#: includes/controller/Admin.php:1099 includes/controller/Main.php:870
+#: includes/controller/Main.php:1325 install.php:894
 msgid "Passwords cannot be blank."
 msgstr "لا يمكن أن تكون كلمات المرور فارغة."
 
 #: includes/controller/Admin.php:1106 includes/controller/Admin.php:1340
-#: includes/controller/Main.php:873 includes/controller/Main.php:1151
-#: includes/controller/Main.php:1328 install.php:811 install.php:896
+#: includes/controller/Main.php:874 includes/controller/Main.php:1152
+#: includes/controller/Main.php:1329 install.php:811 install.php:896
 msgid "Passwords do not match."
 msgstr "كلمة المرور غير متطابقة."
 
@@ -450,19 +450,19 @@ msgid "Please consider setting a stronger password for this user."
 msgstr "الرجاء وضع كلمة مرور أقوى لهذا المستخدم."
 
 #: includes/controller/Admin.php:1118 includes/controller/Admin.php:1355
-#: includes/controller/Admin.php:3774 includes/controller/Main.php:879
-#: includes/controller/Main.php:1158 install.php:899
+#: includes/controller/Admin.php:3773 includes/controller/Main.php:880
+#: includes/controller/Main.php:1159 install.php:899
 msgid "Email address cannot be blank."
 msgstr "لا يمكن أن يكون عنوان البريد الإلكتروني فارغاً."
 
 #: includes/controller/Admin.php:1125 includes/controller/Admin.php:1362
-#: includes/controller/Admin.php:3781 includes/controller/Main.php:883
-#: includes/controller/Main.php:1162 install.php:901
+#: includes/controller/Admin.php:3780 includes/controller/Main.php:884
+#: includes/controller/Main.php:1163 install.php:901
 msgid "Invalid email address."
 msgstr "عنوان البريد الإلكتروني غير صالح."
 
 #: includes/controller/Admin.php:1132 includes/controller/Admin.php:1369
-#: includes/controller/Main.php:890 includes/controller/Main.php:1169
+#: includes/controller/Main.php:891 includes/controller/Main.php:1170
 msgid "Invalid website URL."
 msgstr "رابط الموقع غير صالح."
 
@@ -502,7 +502,7 @@ msgstr "المستخدم غير موجود."
 msgid "You do not have sufficient privileges to edit this user."
 msgstr "ليس لديك صلاحيات كافية لتحرير هذا المستخدم."
 
-#: includes/controller/Admin.php:1332 includes/controller/Main.php:1145
+#: includes/controller/Admin.php:1332 includes/controller/Main.php:1146
 msgid "Password not confirmed."
 msgstr "كلمة المرور غير مؤكدة."
 
@@ -529,8 +529,8 @@ msgstr "لا يمكنك حذف حسابك الخاص."
 #: includes/controller/Admin.php:1574 includes/controller/Admin.php:1606
 #: includes/controller/Admin.php:1979 includes/controller/Admin.php:2008
 #: includes/controller/Admin.php:2030 includes/controller/Admin.php:2052
-#: includes/controller/Admin.php:3999 includes/controller/Admin.php:4008
-#: includes/controller/Admin.php:4017
+#: includes/controller/Admin.php:3998 includes/controller/Admin.php:4007
+#: includes/controller/Admin.php:4016
 msgid "Gone"
 msgstr "ذهب"
 
@@ -602,7 +602,7 @@ msgstr "مجموعة الأعضاء الجديدة غير موجودة."
 msgid "New member group must be specified."
 msgstr "يجب تحديد مجموعة الأعضاء الجديدة."
 
-#: includes/controller/Admin.php:2009 includes/controller/Admin.php:4000
+#: includes/controller/Admin.php:2009 includes/controller/Admin.php:3999
 msgid "New administrator group does not exist."
 msgstr "مجموعة إداريين جديدة غير موجودة."
 
@@ -610,7 +610,7 @@ msgstr "مجموعة إداريين جديدة غير موجودة."
 msgid "New administrator group must be specified."
 msgstr "يجب تحديد مجموعة إدارية جديدة."
 
-#: includes/controller/Admin.php:2031 includes/controller/Admin.php:4009
+#: includes/controller/Admin.php:2031 includes/controller/Admin.php:4008
 msgid "New default group does not exist."
 msgstr "المجموعة الافتراضية الجديدة غير موجودة."
 
@@ -618,7 +618,7 @@ msgstr "المجموعة الافتراضية الجديدة غير موجودة
 msgid "New default group must be specified."
 msgstr "يجب تحديد مجموعة افتراضية جديدة."
 
-#: includes/controller/Admin.php:2053 includes/controller/Admin.php:4018
+#: includes/controller/Admin.php:2053 includes/controller/Admin.php:4017
 msgid "New guest group does not exist."
 msgstr "مجموعة الزوار الجديدة غير موجودة."
 
@@ -730,225 +730,225 @@ msgstr "فشل في حذف ذاكرة التخزين المؤقت."
 msgid "You do not have sufficient privileges to export content."
 msgstr "ليس لديك الصلاحيات كافية لتصدير المحتوى."
 
-#: includes/controller/Admin.php:2992
+#: includes/controller/Admin.php:2991
 msgid "You did not select anything to export."
 msgstr "لم تقم باختيار مُحتوى لتصديره."
 
-#: includes/controller/Admin.php:3021
+#: includes/controller/Admin.php:3020
 msgid "You do not have sufficient privileges to import content."
 msgstr "ليس لديك الصلاحيات كافية لإستيراد المحتوى."
 
-#: includes/controller/Admin.php:3045
+#: includes/controller/Admin.php:3044
 msgid "Posts export file is invalid."
 msgstr "ملف تصدير المنشورات غير صالح."
 
-#: includes/controller/Admin.php:3060
+#: includes/controller/Admin.php:3059
 msgid "Pages export file is invalid."
 msgstr "ملف تصدير الصفحات غير صالح."
 
-#: includes/controller/Admin.php:3076
+#: includes/controller/Admin.php:3075
 msgid "Groups export file is invalid."
 msgstr "ملف تصدير المجموعات غير صالح."
 
-#: includes/controller/Admin.php:3092
+#: includes/controller/Admin.php:3091
 msgid "Users export file is invalid."
 msgstr "ملف تصدير المستخدمين غير صالح."
 
-#: includes/controller/Admin.php:3108
+#: includes/controller/Admin.php:3107
 msgid "You did not select anything to import."
 msgstr "لم تقم باختيار مُحتوى لاستيراده."
 
-#: includes/controller/Admin.php:3289
+#: includes/controller/Admin.php:3288
 msgid "Chyrp Lite content successfully imported!"
 msgstr "تم استيراد محتوى Chyrp Lite بنجاح!"
 
-#: includes/controller/Admin.php:3303 includes/controller/Admin.php:3398
-#: includes/controller/Admin.php:3443 includes/controller/Admin.php:3485
-#: includes/controller/Admin.php:3576 includes/controller/Admin.php:3707
+#: includes/controller/Admin.php:3302 includes/controller/Admin.php:3397
+#: includes/controller/Admin.php:3442 includes/controller/Admin.php:3484
+#: includes/controller/Admin.php:3575 includes/controller/Admin.php:3706
 msgid "You do not have sufficient privileges to toggle extensions."
 msgstr "ليس لديك الصلاحيات كافية لتبديل الإضافات."
 
-#: includes/controller/Admin.php:3448
+#: includes/controller/Admin.php:3447
 msgid "You are currently previewing a theme."
 msgstr "أنت حالياً تقوم بمعاينة السمة."
 
-#: includes/controller/Admin.php:3449
+#: includes/controller/Admin.php:3448
 msgid "Stop!"
 msgstr "إيقاف!"
 
-#: includes/controller/Admin.php:3496 includes/controller/Admin.php:3587
+#: includes/controller/Admin.php:3495 includes/controller/Admin.php:3586
 msgid "No Extension Specified"
 msgstr "لم يتم تحديد ملحقات"
 
-#: includes/controller/Admin.php:3497
+#: includes/controller/Admin.php:3496
 msgid "You did not specify an extension to enable."
 msgstr "لم تقم بتحديد ملحق لتفعيله."
 
-#: includes/controller/Admin.php:3517 includes/controller/Admin.php:3539
-#: includes/controller/Admin.php:3610 includes/controller/Admin.php:3633
+#: includes/controller/Admin.php:3516 includes/controller/Admin.php:3538
+#: includes/controller/Admin.php:3609 includes/controller/Admin.php:3632
 msgid "Extension not found."
 msgstr "لم يتم العثور على الملحق."
 
-#: includes/controller/Admin.php:3532
+#: includes/controller/Admin.php:3531
 msgid "Extension already enabled."
 msgstr "الملحق مفعل مسبقاً."
 
-#: includes/controller/Admin.php:3559
+#: includes/controller/Admin.php:3558
 msgid "Extension enabled."
 msgstr "تم تفعيل المُلحق."
 
-#: includes/controller/Admin.php:3588
+#: includes/controller/Admin.php:3587
 msgid "You did not specify an extension to disable."
 msgstr "لم تقم بتحديد ملحق لتعطيله."
 
-#: includes/controller/Admin.php:3626
+#: includes/controller/Admin.php:3625
 msgid "Extension already disabled."
 msgstr "الملحق معطل مسبقاً."
 
-#: includes/controller/Admin.php:3649
+#: includes/controller/Admin.php:3648
 msgid "Extension disabled."
 msgstr "تم تعطيل الملحق."
 
-#: includes/controller/Admin.php:3663 includes/controller/Admin.php:3750
-#: includes/controller/Admin.php:3836 includes/controller/Admin.php:3972
-#: includes/controller/Admin.php:4050 includes/controller/Admin.php:4126
+#: includes/controller/Admin.php:3662 includes/controller/Admin.php:3749
+#: includes/controller/Admin.php:3835 includes/controller/Admin.php:3971
+#: includes/controller/Admin.php:4049 includes/controller/Admin.php:4125
 msgid "You do not have sufficient privileges to change settings."
 msgstr "ليس لديك الصلاحيات كافية لتغيير الإعدادات."
 
-#: includes/controller/Admin.php:3674
+#: includes/controller/Admin.php:3673
 msgid "No Theme Specified"
 msgstr "لا يوجد سمة محددة"
 
-#: includes/controller/Admin.php:3675
+#: includes/controller/Admin.php:3674
 msgid "You did not specify which theme to select."
 msgstr "لم تقم بإختيار السمة التي تريد تحديدها."
 
-#: includes/controller/Admin.php:3693
+#: includes/controller/Admin.php:3692
 msgid "Theme changed."
 msgstr "تم تغيير السمة."
 
-#: includes/controller/Admin.php:3717
+#: includes/controller/Admin.php:3716
 msgid "Preview stopped."
 msgstr "تم إيقاف المعاينة."
 
-#: includes/controller/Admin.php:3736
+#: includes/controller/Admin.php:3735
 msgid "Preview started."
 msgstr "تم بدء المعاينة."
 
-#: includes/controller/Admin.php:3788
+#: includes/controller/Admin.php:3787
 msgid "Invalid canonical URL."
 msgstr "عنوان URL الأساسي غير صالح."
 
-#: includes/controller/Admin.php:3822 includes/controller/Admin.php:3958
-#: includes/controller/Admin.php:4036 includes/controller/Admin.php:4112
+#: includes/controller/Admin.php:3821 includes/controller/Admin.php:3957
+#: includes/controller/Admin.php:4035 includes/controller/Admin.php:4111
 msgid "Settings updated."
 msgstr "تم تحديث الإعدادات."
 
-#: includes/controller/Admin.php:3883
+#: includes/controller/Admin.php:3882
 msgid "Atom"
 msgstr ""
 
-#: includes/controller/Admin.php:3887
+#: includes/controller/Admin.php:3886
 msgid "RSS"
 msgstr ""
 
-#: includes/controller/Admin.php:3891
+#: includes/controller/Admin.php:3890
 msgid "JSON"
 msgstr ""
 
-#: includes/controller/Admin.php:4076
+#: includes/controller/Admin.php:4075
 msgid "My Awesome Homepage"
 msgstr "موقعي الرائع"
 
-#: includes/controller/Admin.php:4077
+#: includes/controller/Admin.php:4076
 msgid "Nothing here yet!"
 msgstr "لا شيء هنا بعد!"
 
-#: includes/controller/Admin.php:4085
+#: includes/controller/Admin.php:4084
 msgid "Page created."
 msgstr "تم إنشاء الصفحة."
 
-#: includes/controller/Admin.php:4106
+#: includes/controller/Admin.php:4105
 msgid "Clean URLs have been disabled because URL rewriting is not active."
 msgstr "تم تعطيل عناوين URL النظيفة لأن إعادة كتابة عنوان URL غير نشطة."
 
-#: includes/controller/Admin.php:4190
+#: includes/controller/Admin.php:4189
 msgid "Help"
 msgstr "مساعدة"
 
-#: includes/controller/Admin.php:4229
+#: includes/controller/Admin.php:4228
 msgid "Write"
 msgstr "الكتابة"
 
-#: includes/controller/Admin.php:4234
+#: includes/controller/Admin.php:4233
 msgid "Manage"
 msgstr "الإدارة"
 
-#: includes/controller/Admin.php:4239
+#: includes/controller/Admin.php:4238
 msgid "Settings"
 msgstr "الإعدادات"
 
-#: includes/controller/Admin.php:4244
+#: includes/controller/Admin.php:4243
 msgid "Extend"
 msgstr "التخصيص"
 
-#: includes/controller/Admin.php:4255
+#: includes/controller/Admin.php:4254
 msgid "Page"
 msgstr "الصفحة"
 
-#: includes/controller/Admin.php:4295
+#: includes/controller/Admin.php:4294
 msgid "Posts"
 msgstr "المنشورات"
 
-#: includes/controller/Admin.php:4307
+#: includes/controller/Admin.php:4306
 msgid "Pages"
 msgstr "الصفحات"
 
-#: includes/controller/Admin.php:4319 includes/controller/Admin.php:4390
+#: includes/controller/Admin.php:4318 includes/controller/Admin.php:4389
 msgid "Users"
 msgstr "المستخدمون"
 
-#: includes/controller/Admin.php:4332
+#: includes/controller/Admin.php:4331
 msgid "Groups"
 msgstr "المجموعات"
 
-#: includes/controller/Admin.php:4345
+#: includes/controller/Admin.php:4344
 msgid "Uploads"
 msgstr "التحميلات"
 
-#: includes/controller/Admin.php:4357
+#: includes/controller/Admin.php:4356
 msgid "Caches"
 msgstr "التخزين المؤقت"
 
-#: includes/controller/Admin.php:4367
+#: includes/controller/Admin.php:4366
 msgid "Import"
 msgstr "استيراد"
 
-#: includes/controller/Admin.php:4370
+#: includes/controller/Admin.php:4369
 msgid "Export"
 msgstr "تصدير"
 
-#: includes/controller/Admin.php:4388
+#: includes/controller/Admin.php:4387
 msgid "General"
 msgstr "عام"
 
-#: includes/controller/Admin.php:4389
+#: includes/controller/Admin.php:4388
 msgid "Content"
 msgstr "المحتوى"
 
-#: includes/controller/Admin.php:4391
+#: includes/controller/Admin.php:4390
 msgid "Routes"
 msgstr "المسارات"
 
-#: includes/controller/Admin.php:4412
+#: includes/controller/Admin.php:4411
 msgid "Modules"
 msgstr "الملحقات"
 
-#: includes/controller/Admin.php:4413
+#: includes/controller/Admin.php:4412
 msgid "Feathers"
 msgstr "الريش"
 
-#: includes/controller/Admin.php:4414
+#: includes/controller/Admin.php:4413
 msgid "Themes"
 msgstr "السمات"
 
@@ -1008,145 +1008,145 @@ msgstr "نتائج البحث عن &#8220;%s&#8221;"
 msgid "You do not have sufficient privileges to view drafts."
 msgstr "ليس لديك الصلاحيات كافية لعرض المسودات."
 
-#: includes/controller/Main.php:636
+#: includes/controller/Main.php:637
 msgid "Drafts"
 msgstr "المسودات"
 
-#: includes/controller/Main.php:659
+#: includes/controller/Main.php:660
 msgid "This post is not published."
 msgstr "لم يتم نشر هذا المنشور."
 
-#: includes/controller/Main.php:664
+#: includes/controller/Main.php:665
 msgid "This post is scheduled to be published."
 msgstr "هذا المنشور مجدول للنشر."
 
-#: includes/controller/Main.php:775
+#: includes/controller/Main.php:776
 msgid "There aren't enough posts for random selection."
 msgstr "لا يوجد عدد كاف من المنشورات للاختيار العشوائي."
 
-#: includes/controller/Main.php:825
+#: includes/controller/Main.php:826
 msgid "This site does not allow registration."
 msgstr "التسجيل متوقف."
 
-#: includes/controller/Main.php:831
+#: includes/controller/Main.php:832
 msgid "You cannot register an account because you are already logged in."
 msgstr "لا يمكنك التسجيل لأنك بالفعل مُسجل الدخول."
 
-#: includes/controller/Main.php:843 includes/controller/Main.php:1040
+#: includes/controller/Main.php:844 includes/controller/Main.php:1041
 msgid "Incorrect captcha response."
 msgstr "كلمة التحقق غير صحيحة."
 
-#: includes/controller/Main.php:848 install.php:886
+#: includes/controller/Main.php:849 install.php:886
 msgid "Please enter a username for your account."
 msgstr "الرجاء إدخال اسم المستخدم للحساب الخاص بك."
 
-#: includes/controller/Main.php:916 includes/controller/Main.php:1346
+#: includes/controller/Main.php:917 includes/controller/Main.php:1347
 msgid "Please consider setting a stronger password for your account."
 msgstr "الرجاء وضع كلمة مرور أقوى لحسابك."
 
-#: includes/controller/Main.php:925
+#: includes/controller/Main.php:926
 msgid "We have emailed you an activation link."
 msgstr "تم إرسال رابط التفعيل بريدك الإلكتروني."
 
-#: includes/controller/Main.php:935 includes/controller/Main.php:1071
+#: includes/controller/Main.php:936 includes/controller/Main.php:1072
 msgid "The blog administrator must activate your account."
 msgstr "يجب على مسؤول المدونة تفعيل حسابك."
 
-#: includes/controller/Main.php:943
+#: includes/controller/Main.php:944
 msgid "Your account has been created."
 msgstr "تم إنشاء حسابك."
 
-#: includes/controller/Main.php:955 includes/controller/Main.php:1010
+#: includes/controller/Main.php:956 includes/controller/Main.php:1011
 msgid "Your account is now active."
 msgstr "حسابك مُفعل الآن."
 
-#: includes/controller/Main.php:964
+#: includes/controller/Main.php:965
 msgid "Register"
 msgstr "تسجيل"
 
-#: includes/controller/Main.php:976
+#: includes/controller/Main.php:977
 msgid "You cannot activate an account because you are already logged in."
 msgstr "لا يمكنك تفعيل الحساب لأنك مسجل الدخول مسبقاً."
 
-#: includes/controller/Main.php:989 includes/controller/Main.php:997
-#: includes/controller/Main.php:1228 includes/controller/Main.php:1304
-#: includes/controller/Main.php:1312
+#: includes/controller/Main.php:990 includes/controller/Main.php:998
+#: includes/controller/Main.php:1229 includes/controller/Main.php:1305
+#: includes/controller/Main.php:1313
 msgid "Please contact the blog administrator for help with your account."
 msgstr "الرجاء الاتصال بمسؤول المدونة للحصول على المساعدة بخصوص حسابك."
 
-#: includes/controller/Main.php:1003
+#: includes/controller/Main.php:1004
 msgid "Your account has already been activated."
 msgstr "تم تفعيل حسابك مسبقاً."
 
-#: includes/controller/Main.php:1028
+#: includes/controller/Main.php:1029
 msgid "You are already logged in."
 msgstr "أنت مُسجل الدخول بالفعل."
 
-#: includes/controller/Main.php:1051
+#: includes/controller/Main.php:1052
 msgid "Incorrect username and/or password."
 msgstr "خطأ في اسم المستخدم أو كلمة المرور."
 
-#: includes/controller/Main.php:1063
+#: includes/controller/Main.php:1064
 msgid "You must activate your account before you log in."
 msgstr "يجب عليك تفعيل حسابك قبل تسجيل الدخول."
 
-#: includes/controller/Main.php:1082
+#: includes/controller/Main.php:1083
 msgid "Logged in."
 msgstr "تم تسجيل الدخول."
 
-#: includes/controller/Main.php:1091 includes/error.php:285
+#: includes/controller/Main.php:1092 includes/error.php:285
 msgid "Log in"
 msgstr "تسجيل الدخول"
 
-#: includes/controller/Main.php:1103
+#: includes/controller/Main.php:1104
 msgid "You aren't logged in."
 msgstr "لم تقم بتسجيل الدخول."
 
-#: includes/controller/Main.php:1110
+#: includes/controller/Main.php:1111
 msgid "Logged out."
 msgstr "تم تسجيل الخروج."
 
-#: includes/controller/Main.php:1126
+#: includes/controller/Main.php:1127
 msgid "You must be logged in to access user controls."
 msgstr "يجب عليك تسجيل الدخول للوصول إلى الملف الشخصي."
 
-#: includes/controller/Main.php:1185
+#: includes/controller/Main.php:1186
 msgid "Incorrect password."
 msgstr "كلمة مرور غير صحيحة."
 
-#: includes/controller/Main.php:1199 includes/controller/Main.php:1350
+#: includes/controller/Main.php:1200 includes/controller/Main.php:1351
 msgid "Your profile has been updated."
 msgstr "تم تحديث ملفك الشخصي."
 
-#: includes/controller/Main.php:1208
+#: includes/controller/Main.php:1209
 msgid "Controls"
 msgstr "الملف الشخصي"
 
-#: includes/controller/Main.php:1222 includes/controller/Main.php:1276
+#: includes/controller/Main.php:1223 includes/controller/Main.php:1277
 msgid "You cannot reset your password because you are already logged in."
 msgstr "لا يمكنك إعادة تعيين كلمة المرور الخاصة بك لأنك مسجل الدخول مسبقاً."
 
-#: includes/controller/Main.php:1240
+#: includes/controller/Main.php:1241
 msgid "Please enter your username."
 msgstr "رجاءاً أدخل اسم المستخدم الخاص بك."
 
-#: includes/controller/Main.php:1252
+#: includes/controller/Main.php:1253
 msgid "We have emailed you a password reset link."
 msgstr "لقد أرسلنا إليك عبر البريد الإلكتروني رابط إعادة تعيين كلمة المرور."
 
-#: includes/controller/Main.php:1261
+#: includes/controller/Main.php:1262
 msgid "Lost password"
 msgstr "نسيت كلمة المرور"
 
-#: includes/controller/Main.php:1293
+#: includes/controller/Main.php:1294
 msgid "The link has expired. Please try again."
 msgstr "انتهت صلاحية الرابط. يرجى المحاولة مرة أخرى."
 
-#: includes/controller/Main.php:1362
+#: includes/controller/Main.php:1363
 msgid "Reset password"
 msgstr "إعادة تعيين كلمة المرور"
 
-#: includes/controller/Main.php:1375 includes/helpers.php:2575
+#: includes/controller/Main.php:1376 includes/helpers.php:2575
 msgid "Webmention support is disabled for this site."
 msgstr "تم تعطيل دعم Webmention لهذا الموقع."
 
@@ -1538,7 +1538,7 @@ msgstr "حذف التحميلات"
 msgid "Manage Caches"
 msgstr "إدارة التخزين المؤقت"
 
-#: includes/model/Page.php:555 includes/model/Post.php:1139
+#: includes/model/Page.php:555 includes/model/Post.php:1126
 msgid "[Guest]"
 msgstr "[ضيف]"
 

@@ -88,32 +88,32 @@ msgstr "Je hebt onvoldoende rechten om blogposts leuk te vinden."
 msgid "Post unliked."
 msgstr "Blogpost niet meer leuk gevonden."
 
-#: modules/likes/likes.php:231 modules/likes/likes.php:444
+#: modules/likes/likes.php:231 modules/likes/likes.php:456
 msgid "You like this."
 msgstr "Je vindt dit leuk."
 
-#: modules/likes/likes.php:233 modules/likes/likes.php:441
+#: modules/likes/likes.php:233 modules/likes/likes.php:453
 #, php-format
 msgid "You and %d person like this."
 msgid_plural "You and %d people like this."
 msgstr[0] "Jij en %d persoon vindt dit leuk."
 msgstr[1] "Jij en %d personen vinden dit leuk."
 
-#: modules/likes/likes.php:267 modules/likes/likes.php:413
+#: modules/likes/likes.php:267 modules/likes/likes.php:425
 msgid "No likes yet."
 msgstr "Nog geen likes."
 
-#: modules/likes/likes.php:269 modules/likes/likes.php:410
+#: modules/likes/likes.php:269 modules/likes/likes.php:422
 #, php-format
 msgid "%d person likes this."
 msgid_plural "%d people like this."
 msgstr[0] "%d persoon vindt dit leuk."
 msgstr[1] "%d personen vinden dit leuk."
 
-#: modules/likes/likes.php:395 modules/likes/likes.php:426
+#: modules/likes/likes.php:407 modules/likes/likes.php:438
 msgid "Like!"
 msgstr "Vind dit leuk!"
 
-#: modules/likes/likes.php:399 modules/likes/likes.php:430
+#: modules/likes/likes.php:411 modules/likes/likes.php:442
 msgid "Unlike!"
 msgstr "Vind dit niet meer leuk!"

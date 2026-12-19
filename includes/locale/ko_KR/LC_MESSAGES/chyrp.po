@@ -25,11 +25,11 @@ msgstr "요청한 구성 사항을 찾을 수 없습니다."
 msgid "Use Config::set() to set the configuration."
 msgstr "Config::set()을 사용해 설정을 설정하세요."
 
-#: includes/class/Model.php:535
+#: includes/class/Model.php:536
 msgid "Edit"
 msgstr "편집"
 
-#: includes/class/Model.php:566
+#: includes/class/Model.php:567
 msgid "Delete"
 msgstr "삭제"
 
@@ -92,12 +92,12 @@ msgstr "경로가 잘못된 컨트롤러로 시작되었습니다."
 #: includes/controller/Admin.php:2253 includes/controller/Admin.php:2278
 #: includes/controller/Admin.php:2304 includes/controller/Admin.php:2388
 #: includes/controller/Admin.php:2498 includes/controller/Admin.php:2556
-#: includes/controller/Admin.php:3531 includes/controller/Admin.php:3625
-#: includes/controller/Admin.php:3773 includes/controller/Admin.php:3780
-#: includes/controller/Admin.php:3787 includes/controller/Admin.php:4176
+#: includes/controller/Admin.php:3530 includes/controller/Admin.php:3624
+#: includes/controller/Admin.php:3772 includes/controller/Admin.php:3779
+#: includes/controller/Admin.php:3786 includes/controller/Admin.php:4175
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
-#: includes/controller/Ajax.php:298 includes/controller/Main.php:1374
+#: includes/controller/Ajax.php:298 includes/controller/Main.php:1375
 #: includes/download.php:14 includes/error.php:209 includes/helpers.php:2574
 #: includes/helpers.php:2581 includes/helpers.php:2588
 #: includes/helpers.php:2603 includes/helpers.php:2612
@@ -160,17 +160,17 @@ msgstr "올바르지 않은 액션입니다."
 #: includes/controller/Admin.php:2492 includes/controller/Admin.php:2541
 #: includes/controller/Admin.php:2547 includes/controller/Admin.php:2620
 #: includes/controller/Admin.php:2658 includes/controller/Admin.php:2669
-#: includes/controller/Admin.php:3020 includes/controller/Admin.php:3031
-#: includes/controller/Admin.php:3302 includes/controller/Admin.php:3397
-#: includes/controller/Admin.php:3442 includes/controller/Admin.php:3484
-#: includes/controller/Admin.php:3490 includes/controller/Admin.php:3575
-#: includes/controller/Admin.php:3581 includes/controller/Admin.php:3662
-#: includes/controller/Admin.php:3668 includes/controller/Admin.php:3706
-#: includes/controller/Admin.php:3724 includes/controller/Admin.php:3749
-#: includes/controller/Admin.php:3767 includes/controller/Admin.php:3835
-#: includes/controller/Admin.php:3911 includes/controller/Admin.php:3971
-#: includes/controller/Admin.php:3986 includes/controller/Admin.php:4049
-#: includes/controller/Admin.php:4063 includes/controller/Admin.php:4125
+#: includes/controller/Admin.php:3019 includes/controller/Admin.php:3030
+#: includes/controller/Admin.php:3301 includes/controller/Admin.php:3396
+#: includes/controller/Admin.php:3441 includes/controller/Admin.php:3483
+#: includes/controller/Admin.php:3489 includes/controller/Admin.php:3574
+#: includes/controller/Admin.php:3580 includes/controller/Admin.php:3661
+#: includes/controller/Admin.php:3667 includes/controller/Admin.php:3705
+#: includes/controller/Admin.php:3723 includes/controller/Admin.php:3748
+#: includes/controller/Admin.php:3766 includes/controller/Admin.php:3834
+#: includes/controller/Admin.php:3910 includes/controller/Admin.php:3970
+#: includes/controller/Admin.php:3985 includes/controller/Admin.php:4048
+#: includes/controller/Admin.php:4062 includes/controller/Admin.php:4124
 #: includes/controller/Ajax.php:64 includes/controller/Ajax.php:87
 #: includes/controller/Ajax.php:103 includes/controller/Ajax.php:109
 #: includes/controller/Ajax.php:140 includes/controller/Ajax.php:155
@@ -242,8 +242,8 @@ msgstr "게시물을 작성하려면 하나 이상의 깃털을 활성화해야 
 #: includes/controller/Admin.php:2401 includes/controller/Admin.php:2409
 #: includes/controller/Admin.php:2511 includes/controller/Admin.php:2519
 #: includes/controller/Admin.php:2569 includes/controller/Admin.php:2577
-#: includes/controller/Admin.php:3516 includes/controller/Admin.php:3538
-#: includes/controller/Admin.php:3609 includes/controller/Admin.php:3632
+#: includes/controller/Admin.php:3515 includes/controller/Admin.php:3537
+#: includes/controller/Admin.php:3608 includes/controller/Admin.php:3631
 #: includes/controller/Ajax.php:81 includes/controller/Ajax.php:124
 #: includes/controller/Ajax.php:193 includes/controller/Main.php:313
 #: includes/download.php:27 includes/download.php:35 includes/helpers.php:231
@@ -264,23 +264,23 @@ msgstr "깃털을 찾을 수 없습니다."
 #: includes/controller/Admin.php:1815 includes/controller/Admin.php:1945
 #: includes/controller/Admin.php:2213 includes/controller/Admin.php:2380
 #: includes/controller/Admin.php:2548 includes/controller/Admin.php:2670
-#: includes/controller/Admin.php:3032 includes/controller/Admin.php:3491
-#: includes/controller/Admin.php:3582 includes/controller/Admin.php:3669
-#: includes/controller/Admin.php:3725 includes/controller/Admin.php:3768
-#: includes/controller/Admin.php:3912 includes/controller/Admin.php:3987
-#: includes/controller/Admin.php:4064 includes/controller/Ajax.php:65
+#: includes/controller/Admin.php:3031 includes/controller/Admin.php:3490
+#: includes/controller/Admin.php:3581 includes/controller/Admin.php:3668
+#: includes/controller/Admin.php:3724 includes/controller/Admin.php:3767
+#: includes/controller/Admin.php:3911 includes/controller/Admin.php:3986
+#: includes/controller/Admin.php:4063 includes/controller/Ajax.php:65
 #: includes/controller/Ajax.php:110 includes/controller/Ajax.php:141
 #: includes/controller/Ajax.php:237 includes/controller/Ajax.php:287
-#: includes/controller/Ajax.php:381 includes/controller/Main.php:838
-#: includes/controller/Main.php:1035 includes/controller/Main.php:1133
-#: includes/controller/Main.php:1235 includes/controller/Main.php:1319
+#: includes/controller/Ajax.php:381 includes/controller/Main.php:839
+#: includes/controller/Main.php:1036 includes/controller/Main.php:1134
+#: includes/controller/Main.php:1236 includes/controller/Main.php:1320
 msgid "Invalid authentication token."
 msgstr "잘못된 인증 토큰입니다."
 
 #: includes/controller/Admin.php:304 includes/controller/Admin.php:2163
 #: includes/controller/Admin.php:2219 includes/controller/Admin.php:2305
 #: includes/controller/Admin.php:2389 includes/controller/Admin.php:2499
-#: includes/controller/Admin.php:2557 includes/controller/Admin.php:4177
+#: includes/controller/Admin.php:2557 includes/controller/Admin.php:4176
 #: includes/controller/Ajax.php:39 includes/controller/Ajax.php:166
 #: includes/controller/Ajax.php:187 includes/controller/Ajax.php:252
 #: includes/controller/Ajax.php:299 includes/download.php:15
@@ -366,7 +366,7 @@ msgid "Page created!"
 msgstr "페이지가 생성되었습니다."
 
 #: includes/controller/Admin.php:738 includes/controller/Admin.php:878
-#: includes/controller/Admin.php:2354 includes/controller/Admin.php:4086
+#: includes/controller/Admin.php:2354 includes/controller/Admin.php:4085
 msgid "View page!"
 msgstr "페이지 보기."
 
@@ -419,23 +419,23 @@ msgid "Please enter a username for the account."
 msgstr "계정의 사용자명을 입력하세요."
 
 #: includes/controller/Admin.php:1083 includes/controller/Admin.php:1289
-#: includes/controller/Main.php:855 install.php:891
+#: includes/controller/Main.php:856 install.php:891
 msgid "Invalid username."
 msgstr "유효하지 않은 아이디형식"
 
 #: includes/controller/Admin.php:1092 includes/controller/Admin.php:1303
-#: includes/controller/Main.php:864
+#: includes/controller/Main.php:865
 msgid "That username is already in use."
 msgstr "이미 사용 중인 이름입니다."
 
-#: includes/controller/Admin.php:1099 includes/controller/Main.php:869
-#: includes/controller/Main.php:1324 install.php:894
+#: includes/controller/Admin.php:1099 includes/controller/Main.php:870
+#: includes/controller/Main.php:1325 install.php:894
 msgid "Passwords cannot be blank."
 msgstr "비밀번호는 비워둘 수 없습니다."
 
 #: includes/controller/Admin.php:1106 includes/controller/Admin.php:1340
-#: includes/controller/Main.php:873 includes/controller/Main.php:1151
-#: includes/controller/Main.php:1328 install.php:811 install.php:896
+#: includes/controller/Main.php:874 includes/controller/Main.php:1152
+#: includes/controller/Main.php:1329 install.php:811 install.php:896
 msgid "Passwords do not match."
 msgstr "비밀번호가 일치하지 않습니다."
 
@@ -444,19 +444,19 @@ msgid "Please consider setting a stronger password for this user."
 msgstr "보안을 위하여 더욱 강력한 암호를 설정하는 것이 좋습니다."
 
 #: includes/controller/Admin.php:1118 includes/controller/Admin.php:1355
-#: includes/controller/Admin.php:3774 includes/controller/Main.php:879
-#: includes/controller/Main.php:1158 install.php:899
+#: includes/controller/Admin.php:3773 includes/controller/Main.php:880
+#: includes/controller/Main.php:1159 install.php:899
 msgid "Email address cannot be blank."
 msgstr "이메일 주소는 비워둘 수 없습니다."
 
 #: includes/controller/Admin.php:1125 includes/controller/Admin.php:1362
-#: includes/controller/Admin.php:3781 includes/controller/Main.php:883
-#: includes/controller/Main.php:1162 install.php:901
+#: includes/controller/Admin.php:3780 includes/controller/Main.php:884
+#: includes/controller/Main.php:1163 install.php:901
 msgid "Invalid email address."
 msgstr "올바르지 않은 이메일 주소입니다."
 
 #: includes/controller/Admin.php:1132 includes/controller/Admin.php:1369
-#: includes/controller/Main.php:890 includes/controller/Main.php:1169
+#: includes/controller/Main.php:891 includes/controller/Main.php:1170
 msgid "Invalid website URL."
 msgstr "올바르지 않은 사이트 주소입니다."
 
@@ -496,7 +496,7 @@ msgstr "사용자를 찾을 수 없습니다."
 msgid "You do not have sufficient privileges to edit this user."
 msgstr "이 사용자를 편집할 충분한 권한이 없습니다."
 
-#: includes/controller/Admin.php:1332 includes/controller/Main.php:1145
+#: includes/controller/Admin.php:1332 includes/controller/Main.php:1146
 msgid "Password not confirmed."
 msgstr "비밀번호가 확인되지 않음."
 
@@ -523,8 +523,8 @@ msgstr "자신의 계정을 삭제할 수 없습니다."
 #: includes/controller/Admin.php:1574 includes/controller/Admin.php:1606
 #: includes/controller/Admin.php:1979 includes/controller/Admin.php:2008
 #: includes/controller/Admin.php:2030 includes/controller/Admin.php:2052
-#: includes/controller/Admin.php:3999 includes/controller/Admin.php:4008
-#: includes/controller/Admin.php:4017
+#: includes/controller/Admin.php:3998 includes/controller/Admin.php:4007
+#: includes/controller/Admin.php:4016
 msgid "Gone"
 msgstr "끝남"
 
@@ -596,7 +596,7 @@ msgstr "새 구성원의 그룹이 존재하지 않습니다."
 msgid "New member group must be specified."
 msgstr "새 구성원의 그룹을 지정해야 합니다."
 
-#: includes/controller/Admin.php:2009 includes/controller/Admin.php:4000
+#: includes/controller/Admin.php:2009 includes/controller/Admin.php:3999
 msgid "New administrator group does not exist."
 msgstr "새로운 관리자 그룹은 존재하지 않습니다."
 
@@ -604,7 +604,7 @@ msgstr "새로운 관리자 그룹은 존재하지 않습니다."
 msgid "New administrator group must be specified."
 msgstr "새로운 관리자 그룹을 지정해야 합니다."
 
-#: includes/controller/Admin.php:2031 includes/controller/Admin.php:4009
+#: includes/controller/Admin.php:2031 includes/controller/Admin.php:4008
 msgid "New default group does not exist."
 msgstr "기본 그룹이 존재하지 않습니다."
 
@@ -612,7 +612,7 @@ msgstr "기본 그룹이 존재하지 않습니다."
 msgid "New default group must be specified."
 msgstr "기본 그룹을 지정해야 합니다."
 
-#: includes/controller/Admin.php:2053 includes/controller/Admin.php:4018
+#: includes/controller/Admin.php:2053 includes/controller/Admin.php:4017
 msgid "New guest group does not exist."
 msgstr "게스트 그룹이 존재하지 않습니다."
 
@@ -712,225 +712,225 @@ msgstr "캐시 삭제에 실패했습니다."
 msgid "You do not have sufficient privileges to export content."
 msgstr "콘텐츠를 내보낼 권한이 없습니다."
 
-#: includes/controller/Admin.php:2992
+#: includes/controller/Admin.php:2991
 msgid "You did not select anything to export."
 msgstr "내보낼 항목을 선택하지 않았습니다."
 
-#: includes/controller/Admin.php:3021
+#: includes/controller/Admin.php:3020
 msgid "You do not have sufficient privileges to import content."
 msgstr "콘텐츠를 가져올 수 있는 권한이 없습니다."
 
-#: includes/controller/Admin.php:3045
+#: includes/controller/Admin.php:3044
 msgid "Posts export file is invalid."
 msgstr "게시물을 내보내기 위한 파일이 유효하지 않습니다."
 
-#: includes/controller/Admin.php:3060
+#: includes/controller/Admin.php:3059
 msgid "Pages export file is invalid."
 msgstr "페이지를 내보내기 위한 파일이 유효하지 않습니다."
 
-#: includes/controller/Admin.php:3076
+#: includes/controller/Admin.php:3075
 msgid "Groups export file is invalid."
 msgstr "그룹을 내보내기 위한 파일이 유효하지 않습니다."
 
-#: includes/controller/Admin.php:3092
+#: includes/controller/Admin.php:3091
 msgid "Users export file is invalid."
 msgstr "사용자를 내보내기 위한 파일이 유효하지 않습니다."
 
-#: includes/controller/Admin.php:3108
+#: includes/controller/Admin.php:3107
 msgid "You did not select anything to import."
 msgstr "가져올 항목을 선택하지 않았습니다."
 
-#: includes/controller/Admin.php:3289
+#: includes/controller/Admin.php:3288
 msgid "Chyrp Lite content successfully imported!"
 msgstr "Chyrp Lite 콘텐츠를 성공적으로 가져왔습니다."
 
-#: includes/controller/Admin.php:3303 includes/controller/Admin.php:3398
-#: includes/controller/Admin.php:3443 includes/controller/Admin.php:3485
-#: includes/controller/Admin.php:3576 includes/controller/Admin.php:3707
+#: includes/controller/Admin.php:3302 includes/controller/Admin.php:3397
+#: includes/controller/Admin.php:3442 includes/controller/Admin.php:3484
+#: includes/controller/Admin.php:3575 includes/controller/Admin.php:3706
 msgid "You do not have sufficient privileges to toggle extensions."
 msgstr "확장 프로그램을 전환할 권한이 없습니다."
 
-#: includes/controller/Admin.php:3448
+#: includes/controller/Admin.php:3447
 msgid "You are currently previewing a theme."
 msgstr "현재 미리 보기 중입니다."
 
-#: includes/controller/Admin.php:3449
+#: includes/controller/Admin.php:3448
 msgid "Stop!"
 msgstr "멈춤."
 
-#: includes/controller/Admin.php:3496 includes/controller/Admin.php:3587
+#: includes/controller/Admin.php:3495 includes/controller/Admin.php:3586
 msgid "No Extension Specified"
 msgstr "확장 기능이 지정되지 않았습니다"
 
-#: includes/controller/Admin.php:3497
+#: includes/controller/Admin.php:3496
 msgid "You did not specify an extension to enable."
 msgstr "활성화할 확장 기능을 지정하지 않았습니다."
 
-#: includes/controller/Admin.php:3517 includes/controller/Admin.php:3539
-#: includes/controller/Admin.php:3610 includes/controller/Admin.php:3633
+#: includes/controller/Admin.php:3516 includes/controller/Admin.php:3538
+#: includes/controller/Admin.php:3609 includes/controller/Admin.php:3632
 msgid "Extension not found."
 msgstr "확장 기능을 찾을 수 없습니다."
 
-#: includes/controller/Admin.php:3532
+#: includes/controller/Admin.php:3531
 msgid "Extension already enabled."
 msgstr "확장 기능이 이미 활성화되었습니다."
 
-#: includes/controller/Admin.php:3559
+#: includes/controller/Admin.php:3558
 msgid "Extension enabled."
 msgstr "확장 기능이 활성화되었습니다."
 
-#: includes/controller/Admin.php:3588
+#: includes/controller/Admin.php:3587
 msgid "You did not specify an extension to disable."
 msgstr "사용 중지할 확장 기능을 지정하지 않았습니다."
 
-#: includes/controller/Admin.php:3626
+#: includes/controller/Admin.php:3625
 msgid "Extension already disabled."
 msgstr "확장 기능이 이미 사용 중지되었습니다."
 
-#: includes/controller/Admin.php:3649
+#: includes/controller/Admin.php:3648
 msgid "Extension disabled."
 msgstr "확장 기능이 사용 중지되었습니다."
 
-#: includes/controller/Admin.php:3663 includes/controller/Admin.php:3750
-#: includes/controller/Admin.php:3836 includes/controller/Admin.php:3972
-#: includes/controller/Admin.php:4050 includes/controller/Admin.php:4126
+#: includes/controller/Admin.php:3662 includes/controller/Admin.php:3749
+#: includes/controller/Admin.php:3835 includes/controller/Admin.php:3971
+#: includes/controller/Admin.php:4049 includes/controller/Admin.php:4125
 msgid "You do not have sufficient privileges to change settings."
 msgstr "설정을 변경할 권한이 없습니다."
 
-#: includes/controller/Admin.php:3674
+#: includes/controller/Admin.php:3673
 msgid "No Theme Specified"
 msgstr "지정된 테마 없음"
 
-#: includes/controller/Admin.php:3675
+#: includes/controller/Admin.php:3674
 msgid "You did not specify which theme to select."
 msgstr "선택할 테마를 지정하지 않았습니다."
 
-#: includes/controller/Admin.php:3693
+#: includes/controller/Admin.php:3692
 msgid "Theme changed."
 msgstr "테마가 변경되었습니다."
 
-#: includes/controller/Admin.php:3717
+#: includes/controller/Admin.php:3716
 msgid "Preview stopped."
 msgstr "미리 보기가 중지되었습니다."
 
-#: includes/controller/Admin.php:3736
+#: includes/controller/Admin.php:3735
 msgid "Preview started."
 msgstr "미리 보기를 시작합니다."
 
-#: includes/controller/Admin.php:3788
+#: includes/controller/Admin.php:3787
 msgid "Invalid canonical URL."
 msgstr "올바르지 않은 표준 URL입니다."
 
-#: includes/controller/Admin.php:3822 includes/controller/Admin.php:3958
-#: includes/controller/Admin.php:4036 includes/controller/Admin.php:4112
+#: includes/controller/Admin.php:3821 includes/controller/Admin.php:3957
+#: includes/controller/Admin.php:4035 includes/controller/Admin.php:4111
 msgid "Settings updated."
 msgstr "설정이 업데이트되었습니다."
 
-#: includes/controller/Admin.php:3883
+#: includes/controller/Admin.php:3882
 msgid "Atom"
 msgstr ""
 
-#: includes/controller/Admin.php:3887
+#: includes/controller/Admin.php:3886
 msgid "RSS"
 msgstr ""
 
-#: includes/controller/Admin.php:3891
+#: includes/controller/Admin.php:3890
 msgid "JSON"
 msgstr ""
 
-#: includes/controller/Admin.php:4076
+#: includes/controller/Admin.php:4075
 msgid "My Awesome Homepage"
 msgstr "나의 멋진 홈페이지"
 
-#: includes/controller/Admin.php:4077
+#: includes/controller/Admin.php:4076
 msgid "Nothing here yet!"
 msgstr "아직 아무것도 없습니다."
 
-#: includes/controller/Admin.php:4085
+#: includes/controller/Admin.php:4084
 msgid "Page created."
 msgstr "페이지가 생성되었습니다."
 
-#: includes/controller/Admin.php:4106
+#: includes/controller/Admin.php:4105
 msgid "Clean URLs have been disabled because URL rewriting is not active."
 msgstr "URL 다시 쓰기가 활성화되지 않았으므로 클린 URL을 사용할 수 없습니다."
 
-#: includes/controller/Admin.php:4190
+#: includes/controller/Admin.php:4189
 msgid "Help"
 msgstr "도움말"
 
-#: includes/controller/Admin.php:4229
+#: includes/controller/Admin.php:4228
 msgid "Write"
 msgstr "글"
 
-#: includes/controller/Admin.php:4234
+#: includes/controller/Admin.php:4233
 msgid "Manage"
 msgstr "관리"
 
-#: includes/controller/Admin.php:4239
+#: includes/controller/Admin.php:4238
 msgid "Settings"
 msgstr "설정"
 
-#: includes/controller/Admin.php:4244
+#: includes/controller/Admin.php:4243
 msgid "Extend"
 msgstr "확장 기능"
 
-#: includes/controller/Admin.php:4255
+#: includes/controller/Admin.php:4254
 msgid "Page"
 msgstr "페이지"
 
-#: includes/controller/Admin.php:4295
+#: includes/controller/Admin.php:4294
 msgid "Posts"
 msgstr "게시물"
 
-#: includes/controller/Admin.php:4307
+#: includes/controller/Admin.php:4306
 msgid "Pages"
 msgstr "페이지"
 
-#: includes/controller/Admin.php:4319 includes/controller/Admin.php:4390
+#: includes/controller/Admin.php:4318 includes/controller/Admin.php:4389
 msgid "Users"
 msgstr "사용자"
 
-#: includes/controller/Admin.php:4332
+#: includes/controller/Admin.php:4331
 msgid "Groups"
 msgstr "그룹"
 
-#: includes/controller/Admin.php:4345
+#: includes/controller/Admin.php:4344
 msgid "Uploads"
 msgstr "파일"
 
-#: includes/controller/Admin.php:4357
+#: includes/controller/Admin.php:4356
 msgid "Caches"
 msgstr "캐시"
 
-#: includes/controller/Admin.php:4367
+#: includes/controller/Admin.php:4366
 msgid "Import"
 msgstr "가져오기"
 
-#: includes/controller/Admin.php:4370
+#: includes/controller/Admin.php:4369
 msgid "Export"
 msgstr "내보내기"
 
-#: includes/controller/Admin.php:4388
+#: includes/controller/Admin.php:4387
 msgid "General"
 msgstr "일반"
 
-#: includes/controller/Admin.php:4389
+#: includes/controller/Admin.php:4388
 msgid "Content"
 msgstr "내용"
 
-#: includes/controller/Admin.php:4391
+#: includes/controller/Admin.php:4390
 msgid "Routes"
 msgstr "고유주소"
 
-#: includes/controller/Admin.php:4412
+#: includes/controller/Admin.php:4411
 msgid "Modules"
 msgstr "모듈"
 
-#: includes/controller/Admin.php:4413
+#: includes/controller/Admin.php:4412
 msgid "Feathers"
 msgstr "깃털"
 
-#: includes/controller/Admin.php:4414
+#: includes/controller/Admin.php:4413
 msgid "Themes"
 msgstr "테마"
 
@@ -990,145 +990,145 @@ msgstr "&#8220;%s&#8221;에 대한 검색 결과"
 msgid "You do not have sufficient privileges to view drafts."
 msgstr "초안을 볼 수 있는 권한이 없습니다."
 
-#: includes/controller/Main.php:636
+#: includes/controller/Main.php:637
 msgid "Drafts"
 msgstr "초안"
 
-#: includes/controller/Main.php:659
+#: includes/controller/Main.php:660
 msgid "This post is not published."
 msgstr "아직 공개되지 않은 내용입니다."
 
-#: includes/controller/Main.php:664
+#: includes/controller/Main.php:665
 msgid "This post is scheduled to be published."
 msgstr "게시일이 존재하는 내용입니다."
 
-#: includes/controller/Main.php:775
+#: includes/controller/Main.php:776
 msgid "There aren't enough posts for random selection."
 msgstr "임의 선택을 위한 게시물이 충분하지 않습니다."
 
-#: includes/controller/Main.php:825
+#: includes/controller/Main.php:826
 msgid "This site does not allow registration."
 msgstr "계정 등록이 불가능합니다."
 
-#: includes/controller/Main.php:831
+#: includes/controller/Main.php:832
 msgid "You cannot register an account because you are already logged in."
 msgstr "이미 로그인되어 있기 때문에 계정을 등록할 수 없습니다."
 
-#: includes/controller/Main.php:843 includes/controller/Main.php:1040
+#: includes/controller/Main.php:844 includes/controller/Main.php:1041
 msgid "Incorrect captcha response."
 msgstr "잘못된 보안 문자 응답입니다."
 
-#: includes/controller/Main.php:848 install.php:886
+#: includes/controller/Main.php:849 install.php:886
 msgid "Please enter a username for your account."
 msgstr "사용자명을 입력하세요."
 
-#: includes/controller/Main.php:916 includes/controller/Main.php:1346
+#: includes/controller/Main.php:917 includes/controller/Main.php:1347
 msgid "Please consider setting a stronger password for your account."
 msgstr "보안을 위하여 더욱 강력한 암호를 설정하는 것이 좋습니다."
 
-#: includes/controller/Main.php:925
+#: includes/controller/Main.php:926
 msgid "We have emailed you an activation link."
 msgstr "활성화 링크를 이메일로 보냈습니다."
 
-#: includes/controller/Main.php:935 includes/controller/Main.php:1071
+#: includes/controller/Main.php:936 includes/controller/Main.php:1072
 msgid "The blog administrator must activate your account."
 msgstr "블로그 관리자가 반드시 귀하의 계정을 활성화해야 합니다."
 
-#: includes/controller/Main.php:943
+#: includes/controller/Main.php:944
 msgid "Your account has been created."
 msgstr "계정이 만들어졌습니다."
 
-#: includes/controller/Main.php:955 includes/controller/Main.php:1010
+#: includes/controller/Main.php:956 includes/controller/Main.php:1011
 msgid "Your account is now active."
 msgstr "계정이 활성화되었습니다."
 
-#: includes/controller/Main.php:964
+#: includes/controller/Main.php:965
 msgid "Register"
 msgstr "회원가입"
 
-#: includes/controller/Main.php:976
+#: includes/controller/Main.php:977
 msgid "You cannot activate an account because you are already logged in."
 msgstr "이미 로그인되어 있기 때문에 계정을 활성화할 수 없습니다."
 
-#: includes/controller/Main.php:989 includes/controller/Main.php:997
-#: includes/controller/Main.php:1228 includes/controller/Main.php:1304
-#: includes/controller/Main.php:1312
+#: includes/controller/Main.php:990 includes/controller/Main.php:998
+#: includes/controller/Main.php:1229 includes/controller/Main.php:1305
+#: includes/controller/Main.php:1313
 msgid "Please contact the blog administrator for help with your account."
 msgstr "계정에 대한 도움이 필요하면 사이트 관리자에게 문의하세요."
 
-#: includes/controller/Main.php:1003
+#: includes/controller/Main.php:1004
 msgid "Your account has already been activated."
 msgstr "계정이 이미 활성화되었습니다."
 
-#: includes/controller/Main.php:1028
+#: includes/controller/Main.php:1029
 msgid "You are already logged in."
 msgstr "이미 로그인했습니다."
 
-#: includes/controller/Main.php:1051
+#: includes/controller/Main.php:1052
 msgid "Incorrect username and/or password."
 msgstr "아이디 또는 비밀번호가 일치하지 않습니다."
 
-#: includes/controller/Main.php:1063
+#: includes/controller/Main.php:1064
 msgid "You must activate your account before you log in."
 msgstr "로그인하기 전에 계정을 활성화해야 합니다."
 
-#: includes/controller/Main.php:1082
+#: includes/controller/Main.php:1083
 msgid "Logged in."
 msgstr "로그인되었습니다."
 
-#: includes/controller/Main.php:1091 includes/error.php:285
+#: includes/controller/Main.php:1092 includes/error.php:285
 msgid "Log in"
 msgstr "로그인"
 
-#: includes/controller/Main.php:1103
+#: includes/controller/Main.php:1104
 msgid "You aren't logged in."
 msgstr "로그인할 수 없습니다."
 
-#: includes/controller/Main.php:1110
+#: includes/controller/Main.php:1111
 msgid "Logged out."
 msgstr "로그아웃되었습니다."
 
-#: includes/controller/Main.php:1126
+#: includes/controller/Main.php:1127
 msgid "You must be logged in to access user controls."
 msgstr "사용자 설정을 위하여 로그인해야 합니다."
 
-#: includes/controller/Main.php:1185
+#: includes/controller/Main.php:1186
 msgid "Incorrect password."
 msgstr "잘못된 비밀번호."
 
-#: includes/controller/Main.php:1199 includes/controller/Main.php:1350
+#: includes/controller/Main.php:1200 includes/controller/Main.php:1351
 msgid "Your profile has been updated."
 msgstr "프로필이 업데이트되었습니다."
 
-#: includes/controller/Main.php:1208
+#: includes/controller/Main.php:1209
 msgid "Controls"
 msgstr "사용자 관리"
 
-#: includes/controller/Main.php:1222 includes/controller/Main.php:1276
+#: includes/controller/Main.php:1223 includes/controller/Main.php:1277
 msgid "You cannot reset your password because you are already logged in."
 msgstr "이미 로그인되어 있으므로 비밀번호를 재설정할 수 없습니다."
 
-#: includes/controller/Main.php:1240
+#: includes/controller/Main.php:1241
 msgid "Please enter your username."
 msgstr "사용자명을 입력하세요."
 
-#: includes/controller/Main.php:1252
+#: includes/controller/Main.php:1253
 msgid "We have emailed you a password reset link."
 msgstr "비밀번호 재설정 링크를 이메일로 보냈습니다."
 
-#: includes/controller/Main.php:1261
+#: includes/controller/Main.php:1262
 msgid "Lost password"
 msgstr "비밀번호 분실"
 
-#: includes/controller/Main.php:1293
+#: includes/controller/Main.php:1294
 msgid "The link has expired. Please try again."
 msgstr "링크가 만료되었습니다. 다시 시도해 주세요."
 
-#: includes/controller/Main.php:1362
+#: includes/controller/Main.php:1363
 msgid "Reset password"
 msgstr "비밀번호 변경"
 
-#: includes/controller/Main.php:1375 includes/helpers.php:2575
+#: includes/controller/Main.php:1376 includes/helpers.php:2575
 msgid "Webmention support is disabled for this site."
 msgstr "사이트에 대한 Webmention 지원이 비활성화되었습니다."
 
@@ -1519,7 +1519,7 @@ msgstr "업로드 삭제"
 msgid "Manage Caches"
 msgstr "캐시 관리"
 
-#: includes/model/Page.php:555 includes/model/Post.php:1139
+#: includes/model/Page.php:555 includes/model/Post.php:1126
 msgid "[Guest]"
 msgstr "[손님]"
 

@@ -432,19 +432,19 @@ msgstr "Tylko zarejestrowani"
 msgid "Comment Status"
 msgstr "Status komentarzy"
 
-#: modules/comments/comments.php:1904 modules/comments/comments.php:1932
-#: modules/comments/comments.php:1965
+#: modules/comments/comments.php:1928 modules/comments/comments.php:1956
+#: modules/comments/comments.php:1989
 #, php-format
 msgid "New Comment at %s"
 msgstr "Nowy komentarz na %s"
 
-#: modules/comments/comments.php:1905 modules/comments/comments.php:1933
-#: modules/comments/comments.php:1966
+#: modules/comments/comments.php:1929 modules/comments/comments.php:1957
+#: modules/comments/comments.php:1990
 #, php-format
 msgid "%s commented on a blog post:"
 msgstr "%s skomentował wpis:"
 
-#: modules/comments/comments.php:1974
+#: modules/comments/comments.php:1998
 msgid "Unsubscribe from this conversation:"
 msgstr "Wypisz się z tej rozmowy:"
 

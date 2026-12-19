@@ -204,7 +204,7 @@ msgstr "Podany tag nie został znaleziony."
 msgid "There are no posts with the tag you specified."
 msgstr "Nie ma wpisów z podanym tagiem."
 
-#: modules/tags/tags.php:970
+#: modules/tags/tags.php:971
 #, php-format
 msgid "%d post tagged with &#8220;%s&#8221;"
 msgid_plural "%d posts tagged with &#8220;%s&#8221;"
