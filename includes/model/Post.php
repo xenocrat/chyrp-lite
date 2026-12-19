@@ -1066,11 +1066,13 @@
          */
         public static function feathers(
         ): string {
+            $config = Config::current();
             $feathers = array();
 
-            foreach (Config::current()->enabled_feathers as $feather)
+            foreach ($config->enabled_feathers as $feather) {
                 if (feather_enabled($feather))
                     $feathers[] = $feather;
+            }
 
             return "posts.feather IN ('".implode("', '", $feathers)."')";
         }
