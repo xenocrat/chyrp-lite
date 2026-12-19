@@ -619,6 +619,7 @@
                 Post::find(
                     array(
                         "placeholders" => true,
+                        "drafts" => true,
                         "where" => array(
                             "status" => Post::STATUS_DRAFT,
                             "user_id" => $visitor->id
