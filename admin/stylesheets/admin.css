@@ -827,7 +827,6 @@ table tbody tr td.filename {
 }
 table tbody tr td.placeholder {
     display: block;
-    border: none;
 }
 table tbody tr td.status {
     background-color: var(--chyrp-fill-blue);
