@@ -41,6 +41,7 @@
 <option value="{{ status_constant }}"{{ status_constant | selected(page_status) }}>
 {{ "Public" | translate }}
 </option>
+{% if visitor.group.can("view_pages") %}
 {% set status_constant = constant("Page::STATUS_TEASED") %}
 <option value="{{ status_constant }}"{{ status_constant | selected(page_status) }}>
 {{ "Private and visible in pages list" | translate }}
@@ -49,6 +50,7 @@
 <option value="{{ status_constant }}"{{ status_constant | selected(page_status) }}>
 {{ "Private" | translate }}
 </option>
+{% endif %}
 </select>
 </p>
 <p class="more_options_option">
