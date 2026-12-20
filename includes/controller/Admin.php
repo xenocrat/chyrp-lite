@@ -317,9 +317,6 @@
             if (!$visitor->group->can("add_post"))
                 $_POST['status'] = Post::STATUS_DRAFT;
 
-            if (!$visitor->group->can("add_draft"))
-                $_POST['status'] = Post::STATUS_PRIVATE;
-
             $post = Feathers::$instances[$_POST['feather']]->submit();
 
             $redirect_to = (Post::any_editable() or Post::any_deletable()) ?
