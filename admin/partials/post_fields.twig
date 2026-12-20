@@ -77,38 +77,71 @@
 {% endfor %}
 {{ trigger.call("after_post_fields", feather) }}
 <div id="more_options" class="more_options">
-{% if visitor.group.can("add_post") %}
+{% if
+    (
+        post is not defined and
+        visitor.group.can("add_post")
+    ) or (
+        post is defined and
+        (
+            visitor.group.can("edit_post") or
+            (
+                post.user_id == visitor.id and
+                visitor.group.can("edit_own_post")
+            )
+        )
+    )
+%}
 <p class="more_options_option">
 <label for="status">{{ "Status" | translate }}</label>
 <select id="status" name="status">
 {% set post_status = post is defined ? post.status : site.default_post_status %}
+{% if 
+    visitor.group.can("view_draft") or 
+    (
+        visitor.group.can("view_own_draft") and
+        (
+            post is not defined or
+            post.user_id == visitor.id
+        )
+    )
+%}
 {% set status_constant = constant("Post::STATUS_DRAFT") %}
 <option value="{{ status_constant }}"{{ status_constant | selected(post_status) }}>
 {{ "Draft" | translate }}
 </option>
+{% endif %}
 {% set status_constant = constant("Post::STATUS_PUBLIC") %}
 <option value="{{ status_constant }}"{{ status_constant | selected(post_status) }}>
 {{ "Public" | translate }}
 </option>
+{% if visitor.group.can("view_private") %}
 {% set status_constant = constant("Post::STATUS_PRIVATE") %}
 <option value="{{ status_constant }}"{{ status_constant | selected(post_status) }}>
 {{ "Private" | translate }}
 </option>
+{% endif %}
+{% if visitor.group.can("view_scheduled") %}
 {% set status_constant = constant("Post::STATUS_SCHEDULED") %}
 <option value="{{ status_constant }}"{{ status_constant | selected(post_status) }}>
 {{ "Scheduled" | translate }}
 </option>
+{% endif %}
 <optgroup label="{{ 'Visible only to a group of users:' | translate }}">
+{% if visitor.logged_in %}
 {% set status_constant = constant("Post::STATUS_REG_ONLY") %}
 <option value="{{ status_constant }}"{{ status_constant | selected(post_status) }}>
 {{ "All registered users" | translate }}
 </option>
+{% endif %}
 {% if groups is not empty %}
 {% for group in groups %}
+{% if visitor.group.can("view_for_group") or visitor.group.id == group.id %}
 {% set group_id = "{" ~ group.id ~ "}" %}
 <option value="{{ group_id }}"{{ group_id | selected(post_status) }}>
 {{ group.name | fix(false, true) }}
 </option>
+{% endif %}
 {% endfor %}
 {% endif %}
 </optgroup>
@@ -183,7 +216,16 @@
 </div>
 <div class="buttons confirmation">
 {% if route.action == "edit_post" %}
-{% if visitor.group.can("add_post") and post.status == "draft" %}
+{% if
+    post.status == constant("Post::STATUS_DRAFT") and
+    (
+        visitor.group.can("edit_post") or
+        (
+            post.user_id == visitor.id and
+            visitor.group.can("edit_own_post")
+        )
+    )
+%}
 <button type="submit" class="yay" name="publish" value="true">
 {{ "Publish" | translate }}
 </button>
