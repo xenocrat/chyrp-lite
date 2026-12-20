@@ -101,12 +101,14 @@ var Page = {
         $(".page_delete_link:not(.no_ajax)").on(
             "click",
             function(e) {
-                var m = '<?php esce(__("Are you sure you want to delete this page and its child pages?"));?>';
+                var message = '<?php esce(
+                    __("Are you sure you want to delete this page and its child pages?")
+                );?>';
 
                 if (!Page.failed) {
                     e.preventDefault();
 
-                    if (confirm(m)) {
+                    if (confirm(message)) {
                         var id = $(this).attr("id");
                         var page_id = (!!id) ? id.replace(/^page_delete_/, "") : "0" ;
                         Page.destroy(page_id);
