@@ -179,8 +179,9 @@ function confirm_submit(
     $("form[data-confirm]").on(
         "submit.confirm",
         function(e) {
-            var text = $(this).attr("data-confirm") ||
-                       '<?php esce(__("Are you sure you want to proceed?", "admin")); ?>' ;
+            var text =
+                $(this).attr("data-confirm") ||
+                '<?php esce(__("Are you sure you want to proceed?", "admin")); ?>' ;
 
             if (!confirm(text.replace(/<[^>]+>/g, "")))
                 e.preventDefault();
@@ -190,8 +191,9 @@ function confirm_submit(
     $("button[data-confirm]").on(
         "click.confirm",
         function(e) {
-            var text = $(this).attr("data-confirm") ||
-                       '<?php esce(__("Are you sure you want to proceed?", "admin")); ?>' ;
+            var text =
+                $(this).attr("data-confirm") ||
+                '<?php esce(__("Are you sure you want to proceed?", "admin")); ?>' ;
 
             if (!confirm(text.replace(/<[^>]+>/g, "")))
                 e.preventDefault();
