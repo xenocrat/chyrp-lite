@@ -46,7 +46,7 @@ msgid "Manage Webmentions"
 msgstr "管理Webmention"
 
 #: modules/pingable/admin/pages/manage_pingbacks.twig:16
-#: modules/pingable/pingable.php:272 modules/pingable/pingable.php:296
+#: modules/pingable/pingable.php:272 modules/pingable/pingable.php:297
 msgid "Webmentions"
 msgstr "引用"
 

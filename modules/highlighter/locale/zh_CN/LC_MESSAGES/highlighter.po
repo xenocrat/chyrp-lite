@@ -30,7 +30,7 @@ msgstr "复制按钮"
 msgid "Add a button for copying to the clipboard."
 msgstr "添加用于复制到剪贴板的按钮。"
 
-#: modules/highlighter/highlighter.php:99 modules/highlighter/info.php:3
+#: modules/highlighter/highlighter.php:101 modules/highlighter/info.php:3
 msgid "Syntax Highlighting"
 msgstr "语法高亮"
 

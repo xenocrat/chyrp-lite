@@ -66,6 +66,6 @@ msgstr "%d&nbsp;&#x02212;&nbsp;%d&nbsp; 等于多少？"
 msgid "How much is %d&nbsp;&#x000D7;&nbsp;%d&nbsp;?"
 msgstr "%d&nbsp;&#x000D7;&nbsp;%d&nbsp; 等于多少？"
 
-#: modules/maptcha/maptcha.php:130
+#: modules/maptcha/maptcha.php:131
 msgid "Yay mathemetics!"
 msgstr "耶！数学！"

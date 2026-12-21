@@ -87,11 +87,11 @@ msgstr "Nie masz wystarczających uprawnień, aby cofnąć polubienie wpisów."
 msgid "Post unliked."
 msgstr "Polubienie wpisu cofnięte."
 
-#: modules/likes/likes.php:231 modules/likes/likes.php:456
+#: modules/likes/likes.php:231 modules/likes/likes.php:462
 msgid "You like this."
 msgstr "Podoba Ci się to."
 
-#: modules/likes/likes.php:233 modules/likes/likes.php:453
+#: modules/likes/likes.php:233 modules/likes/likes.php:459
 #, php-format
 msgid "You and %d person like this."
 msgid_plural "You and %d people like this."
@@ -99,11 +99,11 @@ msgstr[0] "Ty i %d osoba lubicie to."
 msgstr[1] "Ty i %d osób lubicie to."
 msgstr[2] "Ty i %d osób lubicie to."
 
-#: modules/likes/likes.php:267 modules/likes/likes.php:425
+#: modules/likes/likes.php:267 modules/likes/likes.php:428
 msgid "No likes yet."
 msgstr "Brak polubień."
 
-#: modules/likes/likes.php:269 modules/likes/likes.php:422
+#: modules/likes/likes.php:269 modules/likes/likes.php:425
 #, php-format
 msgid "%d person likes this."
 msgid_plural "%d people like this."
@@ -111,10 +111,10 @@ msgstr[0] "%d osoba lubi to."
 msgstr[1] "%d osób lubi to."
 msgstr[2] "%d osób lubi to."
 
-#: modules/likes/likes.php:407 modules/likes/likes.php:438
+#: modules/likes/likes.php:409 modules/likes/likes.php:443
 msgid "Like!"
 msgstr "Polub!"
 
-#: modules/likes/likes.php:411 modules/likes/likes.php:442
+#: modules/likes/likes.php:414 modules/likes/likes.php:448
 msgid "Unlike!"
 msgstr "Cofnij polubienie!"

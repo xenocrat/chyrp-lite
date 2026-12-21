@@ -25,7 +25,7 @@ msgstr "TeX und LaTeX Unterstützung"
 msgid "MathML Support"
 msgstr "MathML Unterstützung"
 
-#: modules/mathjax/info.php:3 modules/mathjax/mathjax.php:85
+#: modules/mathjax/info.php:3 modules/mathjax/mathjax.php:86
 msgid "MathJax"
 msgstr "Mathjax"
 

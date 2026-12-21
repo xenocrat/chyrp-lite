@@ -67,6 +67,6 @@ msgstr "Hoe veel is %d&nbsp;&#x02212;&nbsp;%d&nbsp;?"
 msgid "How much is %d&nbsp;&#x000D7;&nbsp;%d&nbsp;?"
 msgstr "Hoe veel is %d&nbsp;&#x000D7;&nbsp;%d&nbsp;?"
 
-#: modules/maptcha/maptcha.php:130
+#: modules/maptcha/maptcha.php:131
 msgid "Yay mathemetics!"
 msgstr "Jippie, rekenkunde!"

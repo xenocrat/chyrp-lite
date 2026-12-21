@@ -44,6 +44,6 @@ msgstr "Beschreibung"
 msgid "You did not select a video to upload."
 msgstr "Sie haben keine Dateien zum hochladen selektiert."
 
-#: feathers/video/video.php:309
+#: feathers/video/video.php:311
 msgid "Your web browser does not support the <code>video</code> element."
 msgstr "Ihr Webbrowser unterstützt das <code>video</code>-Element nicht."

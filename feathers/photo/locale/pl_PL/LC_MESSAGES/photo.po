@@ -12,17 +12,24 @@ msgstr ""
 "X-Generator: Poedit 3.6\n"
 
 #. This file is distributed under the same license as the Chyrp Lite package.
-#: feathers/photo/admin/help/photo_alt_text.twig:3 feathers/photo/admin/help/photo_alt_text.twig:6 feathers/photo/photo.php:197
+#: feathers/photo/admin/help/photo_alt_text.twig:3
+#: feathers/photo/admin/help/photo_alt_text.twig:6 feathers/photo/photo.php:199
 msgid "Alternative Text"
 msgstr "Tekst alternatywny"
 
 #: feathers/photo/admin/help/photo_alt_text.twig:8
 msgid ""
-"This text provides a brief description of the photo; it is useful for visually impaired visitors, and it will be displayed if the image format is not supported by the visitor's web browser "
-"or if the image has not yet downloaded."
-msgstr "Ten tekst zawiera krótki opis zdjęcia; jest przydatny dla osób niedowidzących i będzie wyświetlany, gdy przeglądarka nie obsługuje formatu obrazu lub obraz nie został jeszcze pobrany."
+"This text provides a brief description of the photo; it is useful for "
+"visually impaired visitors, and it will be displayed if the image format is "
+"not supported by the visitor's web browser or if the image has not yet "
+"downloaded."
+msgstr ""
+"Ten tekst zawiera krótki opis zdjęcia; jest przydatny dla osób "
+"niedowidzących i będzie wyświetlany, gdy przeglądarka nie obsługuje formatu "
+"obrazu lub obraz nie został jeszcze pobrany."
 
-#: feathers/photo/admin/help/photo_source.twig:3 feathers/photo/admin/help/photo_source.twig:6
+#: feathers/photo/admin/help/photo_source.twig:3
+#: feathers/photo/admin/help/photo_source.twig:6
 msgid "Photo Source"
 msgstr "Źródło zdjęcia"
 
@@ -50,6 +57,6 @@ msgstr "Podgląd"
 msgid "You did not select a photo to upload."
 msgstr "Nie wybrałeś żadnego zdjęcia do przesłania."
 
-#: feathers/photo/photo.php:205
+#: feathers/photo/photo.php:207
 msgid "Source"
 msgstr "Źródło"

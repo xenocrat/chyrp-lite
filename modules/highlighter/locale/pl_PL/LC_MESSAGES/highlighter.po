@@ -29,7 +29,7 @@ msgstr "Przycisk kopiowania"
 msgid "Add a button for copying to the clipboard."
 msgstr "Dodaj przycisk kopiowania do schowka."
 
-#: modules/highlighter/highlighter.php:99 modules/highlighter/info.php:3
+#: modules/highlighter/highlighter.php:101 modules/highlighter/info.php:3
 msgid "Syntax Highlighting"
 msgstr "Podświetlanie składni"
 

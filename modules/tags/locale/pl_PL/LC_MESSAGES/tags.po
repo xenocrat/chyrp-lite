@@ -53,7 +53,7 @@ msgid "Renaming Tag &#8220;%s&#8221;"
 msgstr "Zmiana nazwy tagu &#8222;%s&#8221;"
 
 #: modules/tags/admin/pages/edit_tag.twig:9
-#: modules/tags/admin/pages/manage_tags.twig:20 modules/tags/tags.php:336
+#: modules/tags/admin/pages/manage_tags.twig:20 modules/tags/tags.php:341
 msgid "Name"
 msgstr "Nazwa"
 
@@ -73,8 +73,8 @@ msgstr "Edycja tagów dla &#8222;%s&#8221;"
 #: modules/tags/admin/pages/edit_tags.twig:9
 #: modules/tags/admin/pages/manage_tags.twig:16
 #: modules/tags/admin/pages/posts_tagged.twig:29 modules/tags/tags.php:186
-#: modules/tags/tags.php:269 modules/tags/tags.php:284
-#: modules/tags/tags.php:841
+#: modules/tags/tags.php:272 modules/tags/tags.php:288
+#: modules/tags/tags.php:845
 msgid "Tags"
 msgstr "Tagi"
 
@@ -88,7 +88,7 @@ msgid "Add Tags"
 msgstr "Dodaj tagi"
 
 #: modules/tags/admin/pages/manage_tags.twig:21
-#: modules/tags/admin/pages/posts_tagged.twig:3 modules/tags/tags.php:337
+#: modules/tags/admin/pages/posts_tagged.twig:3 modules/tags/tags.php:342
 msgid "Posts Tagged"
 msgstr "Oznaczone wpisy"
 
@@ -96,7 +96,7 @@ msgstr "Oznaczone wpisy"
 msgid "Sort results by:"
 msgstr "Sortuj wyniki według:"
 
-#: modules/tags/admin/pages/posts_tagged.twig:18 modules/tags/tags.php:831
+#: modules/tags/admin/pages/posts_tagged.twig:18 modules/tags/tags.php:835
 #, php-format
 msgid "Posts tagged with &#8220;%s&#8221;"
 msgstr "Wpisy oznaczone tagiem &#8222;%s&#8221;"
@@ -121,90 +121,90 @@ msgstr "Czy chcesz usunąć tagi z bazy danych?"
 msgid "(comma separated)"
 msgstr "(oddzielone przecinkami)"
 
-#: modules/tags/tags.php:311 modules/tags/tags.php:372
+#: modules/tags/tags.php:316 modules/tags/tags.php:377
 msgid "You do not have sufficient privileges to manage tags."
 msgstr "Nie masz wystarczających uprawnień, aby zarządzać tagami."
 
-#: modules/tags/tags.php:405 modules/tags/tags.php:589
-#: modules/tags/tags.php:632 modules/tags/tags.php:679
-#: modules/tags/tags.php:719
+#: modules/tags/tags.php:410 modules/tags/tags.php:593
+#: modules/tags/tags.php:636 modules/tags/tags.php:683
+#: modules/tags/tags.php:723
 msgid "Tag not found."
 msgstr "Tag nie został znaleziony."
 
-#: modules/tags/tags.php:500
+#: modules/tags/tags.php:504
 msgid "An ID is required to edit tags."
 msgstr "Do edycji tagów wymagane jest ID."
 
-#: modules/tags/tags.php:539
+#: modules/tags/tags.php:543
 msgid "An ID is required to update tags."
 msgstr "Do aktualizacji tagów wymagane jest ID."
 
-#: modules/tags/tags.php:563
+#: modules/tags/tags.php:567
 msgid "Tags updated."
 msgstr "Tagi zaktualizowane."
 
-#: modules/tags/tags.php:574 modules/tags/tags.php:604
+#: modules/tags/tags.php:578 modules/tags/tags.php:608
 msgid "You do not have sufficient privileges to rename tags."
 msgstr "Nie masz wystarczających uprawnień, aby zmieniać nazwy tagów."
 
-#: modules/tags/tags.php:579 modules/tags/tags.php:615
-#: modules/tags/tags.php:669 modules/tags/tags.php:706
+#: modules/tags/tags.php:583 modules/tags/tags.php:619
+#: modules/tags/tags.php:673 modules/tags/tags.php:710
 msgid "No Tag Specified"
 msgstr "Nie podano tagu"
 
-#: modules/tags/tags.php:580 modules/tags/tags.php:616
+#: modules/tags/tags.php:584 modules/tags/tags.php:620
 msgid "Please specify the tag you want to rename."
 msgstr "Proszę podać tag, którego chcesz zmienić nazwę."
 
-#: modules/tags/tags.php:623
+#: modules/tags/tags.php:627
 msgid "Name cannot be blank."
 msgstr "Nazwa nie może być pusta."
 
-#: modules/tags/tags.php:653
+#: modules/tags/tags.php:657
 msgid "Tag renamed."
 msgstr "Tag zmieniony."
 
-#: modules/tags/tags.php:664 modules/tags/tags.php:695
+#: modules/tags/tags.php:668 modules/tags/tags.php:699
 msgid "You do not have sufficient privileges to delete tags."
 msgstr "Nie masz wystarczających uprawnień, aby usuwać tagi."
 
-#: modules/tags/tags.php:670 modules/tags/tags.php:707
+#: modules/tags/tags.php:674 modules/tags/tags.php:711
 msgid "Please specify the tag you want to delete."
 msgstr "Proszę podać tag, który chcesz usunąć."
 
-#: modules/tags/tags.php:739
+#: modules/tags/tags.php:743
 msgid "Tag deleted."
 msgstr "Tag usunięty."
 
-#: modules/tags/tags.php:750
+#: modules/tags/tags.php:754
 msgid "You do not have sufficient privileges to add tags."
 msgstr "Nie masz wystarczających uprawnień, aby dodawać tagi."
 
-#: modules/tags/tags.php:761
+#: modules/tags/tags.php:765
 msgid "No posts selected."
 msgstr "Nie wybrano żadnych wpisów."
 
-#: modules/tags/tags.php:767
+#: modules/tags/tags.php:771
 msgid "No tags specified."
 msgstr "Nie podano tagów."
 
-#: modules/tags/tags.php:788
+#: modules/tags/tags.php:792
 msgid "Posts tagged."
 msgstr "Wpisy oznaczone tagami."
 
-#: modules/tags/tags.php:798
+#: modules/tags/tags.php:802
 msgid "You did not specify a tag."
 msgstr "Nie określono tagu."
 
-#: modules/tags/tags.php:807
+#: modules/tags/tags.php:811
 msgid "The tag you specified was not found."
 msgstr "Podany tag nie został znaleziony."
 
-#: modules/tags/tags.php:825
+#: modules/tags/tags.php:829
 msgid "There are no posts with the tag you specified."
 msgstr "Nie ma wpisów z podanym tagiem."
 
-#: modules/tags/tags.php:967
+#: modules/tags/tags.php:971
 #, php-format
 msgid "%d post tagged with &#8220;%s&#8221;"
 msgid_plural "%d posts tagged with &#8220;%s&#8221;"

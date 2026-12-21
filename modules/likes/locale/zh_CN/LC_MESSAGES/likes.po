@@ -86,30 +86,30 @@ msgstr "你没有权限不喜欢这篇帖子。"
 msgid "Post unliked."
 msgstr "帖子已不喜欢。"
 
-#: modules/likes/likes.php:231 modules/likes/likes.php:456
+#: modules/likes/likes.php:231 modules/likes/likes.php:462
 msgid "You like this."
 msgstr "你不喜欢这个。"
 
-#: modules/likes/likes.php:233 modules/likes/likes.php:453
+#: modules/likes/likes.php:233 modules/likes/likes.php:459
 #, php-format
 msgid "You and %d person like this."
 msgid_plural "You and %d people like this."
 msgstr[0] "你和 %d 个人一样喜欢这篇。"
 
-#: modules/likes/likes.php:267 modules/likes/likes.php:425
+#: modules/likes/likes.php:267 modules/likes/likes.php:428
 msgid "No likes yet."
 msgstr "过去没有人喜欢。"
 
-#: modules/likes/likes.php:269 modules/likes/likes.php:422
+#: modules/likes/likes.php:269 modules/likes/likes.php:425
 #, php-format
 msgid "%d person likes this."
 msgid_plural "%d people like this."
 msgstr[0] "%d 个人喜欢这篇。"
 
-#: modules/likes/likes.php:407 modules/likes/likes.php:438
+#: modules/likes/likes.php:409 modules/likes/likes.php:443
 msgid "Like!"
 msgstr "喜欢！"
 
-#: modules/likes/likes.php:411 modules/likes/likes.php:442
+#: modules/likes/likes.php:414 modules/likes/likes.php:448
 msgid "Unlike!"
 msgstr "不喜欢！"

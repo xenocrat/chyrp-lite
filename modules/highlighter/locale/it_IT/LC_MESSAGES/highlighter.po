@@ -30,7 +30,7 @@ msgstr "Pulsante Copia"
 msgid "Add a button for copying to the clipboard."
 msgstr "Aggiungi un pulsante per la copia negli appunti."
 
-#: modules/highlighter/highlighter.php:99 modules/highlighter/info.php:3
+#: modules/highlighter/highlighter.php:101 modules/highlighter/info.php:3
 msgid "Syntax Highlighting"
 msgstr "Evidenziazione della sintassi"
 

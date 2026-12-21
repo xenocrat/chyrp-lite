@@ -13,7 +13,7 @@ msgstr ""
 
 #. This file is distributed under the same license as the Chyrp Lite package.
 #: feathers/photo/admin/help/photo_alt_text.twig:3
-#: feathers/photo/admin/help/photo_alt_text.twig:6 feathers/photo/photo.php:197
+#: feathers/photo/admin/help/photo_alt_text.twig:6 feathers/photo/photo.php:199
 msgid "Alternative Text"
 msgstr "Alternatieve tekst"
 
@@ -58,6 +58,6 @@ msgstr "Toelichting"
 msgid "You did not select a photo to upload."
 msgstr "Je hebt geen afbeelding geslecteerd om te uploaden."
 
-#: feathers/photo/photo.php:205
+#: feathers/photo/photo.php:207
 msgid "Source"
 msgstr "Bron"

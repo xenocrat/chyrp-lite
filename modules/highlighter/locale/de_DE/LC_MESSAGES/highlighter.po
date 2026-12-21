@@ -29,7 +29,7 @@ msgstr "Schaltfläche Kopieren"
 msgid "Add a button for copying to the clipboard."
 msgstr "Fügen Sie eine Schaltfläche zum Kopieren in die Zwischenablage hinzu."
 
-#: modules/highlighter/highlighter.php:99 modules/highlighter/info.php:3
+#: modules/highlighter/highlighter.php:101 modules/highlighter/info.php:3
 msgid "Syntax Highlighting"
 msgstr "Syntaxhervorhebung"
 

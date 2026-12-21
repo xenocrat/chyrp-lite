@@ -53,7 +53,7 @@ msgstr ""
 msgid "How much is %d&nbsp;&#x000D7;&nbsp;%d&nbsp;?"
 msgstr ""
 
-#: modules/maptcha/maptcha.php:130
+#: modules/maptcha/maptcha.php:131
 msgid "Yay mathemetics!"
 msgstr ""
 

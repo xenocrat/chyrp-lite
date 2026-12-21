@@ -193,8 +193,8 @@ msgstr "Resultaat"
 msgid "### Heading"
 msgstr "### Kop"
 
-#: admin/help/markdown.twig:20 admin/javascripts/admin.js.php:680
-#: admin/javascripts/admin.js.php:681
+#: admin/help/markdown.twig:20 admin/javascripts/admin.js.php:688
+#: admin/javascripts/admin.js.php:689
 msgid "Heading"
 msgstr "Kop"
 
@@ -202,8 +202,8 @@ msgstr "Kop"
 msgid "**Strong**"
 msgstr "**Sterk**"
 
-#: admin/help/markdown.twig:24 admin/javascripts/admin.js.php:699
-#: admin/javascripts/admin.js.php:700
+#: admin/help/markdown.twig:24 admin/javascripts/admin.js.php:707
+#: admin/javascripts/admin.js.php:708
 msgid "Strong"
 msgstr "Sterk"
 
@@ -211,8 +211,8 @@ msgstr "Sterk"
 msgid "*Emphasis*"
 msgstr "*Vet*"
 
-#: admin/help/markdown.twig:28 admin/javascripts/admin.js.php:718
-#: admin/javascripts/admin.js.php:719
+#: admin/help/markdown.twig:28 admin/javascripts/admin.js.php:726
+#: admin/javascripts/admin.js.php:727
 msgid "Emphasis"
 msgstr "Vet"
 
@@ -228,8 +228,8 @@ msgstr "Citaat"
 msgid "~~Strikethrough~~"
 msgstr "~~Doorhalen~~"
 
-#: admin/help/markdown.twig:36 admin/javascripts/admin.js.php:737
-#: admin/javascripts/admin.js.php:738
+#: admin/help/markdown.twig:36 admin/javascripts/admin.js.php:745
+#: admin/javascripts/admin.js.php:746
 msgid "Strikethrough"
 msgstr "Doorhalen"
 
@@ -237,8 +237,8 @@ msgstr "Doorhalen"
 msgid "`Code`"
 msgstr "`Code`"
 
-#: admin/help/markdown.twig:40 admin/javascripts/admin.js.php:756
-#: admin/javascripts/admin.js.php:757
+#: admin/help/markdown.twig:40 admin/javascripts/admin.js.php:764
+#: admin/javascripts/admin.js.php:765
 msgid "Code"
 msgstr "Code"
 
@@ -278,8 +278,8 @@ msgstr "Nieuwe paragraaf"
 msgid "[title](URL)"
 msgstr "[titel](URL)"
 
-#: admin/help/markdown.twig:61 admin/javascripts/admin.js.php:775
-#: admin/javascripts/admin.js.php:776
+#: admin/help/markdown.twig:61 admin/javascripts/admin.js.php:783
+#: admin/javascripts/admin.js.php:784
 msgid "Hyperlink"
 msgstr "Hyperlink"
 
@@ -287,8 +287,8 @@ msgstr "Hyperlink"
 msgid "![description](URL)"
 msgstr "![beschrijving](URL)"
 
-#: admin/help/markdown.twig:65 admin/javascripts/admin.js.php:851
-#: admin/javascripts/admin.js.php:852
+#: admin/help/markdown.twig:65 admin/javascripts/admin.js.php:859
+#: admin/javascripts/admin.js.php:860
 msgid "Image"
 msgstr "Afbeelding"
 
@@ -308,8 +308,8 @@ msgstr "1. Geordende lijst"
 msgid "> Blockquote"
 msgstr "> Blockquote"
 
-#: admin/help/markdown.twig:77 admin/javascripts/admin.js.php:813
-#: admin/javascripts/admin.js.php:814
+#: admin/help/markdown.twig:77 admin/javascripts/admin.js.php:821
+#: admin/javascripts/admin.js.php:822
 msgid "Blockquote"
 msgstr "Blockquote"
 
@@ -317,8 +317,8 @@ msgstr "Blockquote"
 msgid "< Aside"
 msgstr "< Aside"
 
-#: admin/help/markdown.twig:81 admin/javascripts/admin.js.php:832
-#: admin/javascripts/admin.js.php:833
+#: admin/help/markdown.twig:81 admin/javascripts/admin.js.php:840
+#: admin/javascripts/admin.js.php:841
 msgid "Aside"
 msgstr "Aside"
 
@@ -402,72 +402,72 @@ msgstr "Emoji"
 msgid "Toggle All"
 msgstr "Alles selecteren"
 
-#: admin/javascripts/admin.js.php:183 admin/javascripts/admin.js.php:194
+#: admin/javascripts/admin.js.php:184 admin/javascripts/admin.js.php:196
 msgid "Are you sure you want to proceed?"
 msgstr "Weet je zeker dat je wilt doorgaan?"
 
-#: admin/javascripts/admin.js.php:259
+#: admin/javascripts/admin.js.php:262
 msgid "File upload failed."
 msgstr "Het uploaden van bestanden is mislukt."
 
-#: admin/javascripts/admin.js.php:260
+#: admin/javascripts/admin.js.php:265
 msgid "File type not supported."
 msgstr "Bestandstype wordt niet ondersteund."
 
-#: admin/javascripts/admin.js.php:261
+#: admin/javascripts/admin.js.php:268
 #, php-format
 msgid "Maximum file size: %d Megabytes."
 msgstr "Maximale bestandsgrootte: %d Megabytes."
 
-#: admin/javascripts/admin.js.php:325 admin/javascripts/admin.js.php:473
-#: admin/javascripts/admin.js.php:1567
+#: admin/javascripts/admin.js.php:333 admin/javascripts/admin.js.php:481
+#: admin/javascripts/admin.js.php:1575
 msgid "Modal window"
 msgstr "Voorscherm"
 
-#: admin/javascripts/admin.js.php:334 admin/pages/manage_uploads.twig:16
+#: admin/javascripts/admin.js.php:342 admin/pages/manage_uploads.twig:16
 msgid "Uploads"
 msgstr "Uploads"
 
-#: admin/javascripts/admin.js.php:360 admin/javascripts/admin.js.php:499
-#: admin/javascripts/admin.js.php:1599
+#: admin/javascripts/admin.js.php:368 admin/javascripts/admin.js.php:507
+#: admin/javascripts/admin.js.php:1607
 msgid "Close"
 msgstr "Sluit"
 
-#: admin/javascripts/admin.js.php:482
+#: admin/javascripts/admin.js.php:490
 msgid "Help content"
 msgstr "Help inhoud"
 
-#: admin/javascripts/admin.js.php:544 admin/javascripts/admin.js.php:545
+#: admin/javascripts/admin.js.php:552 admin/javascripts/admin.js.php:553
 #: admin/pages/manage_groups.twig:56 admin/pages/manage_pages.twig:67
 #: admin/pages/manage_posts.twig:55 admin/pages/manage_uploads.twig:71
 #: admin/pages/manage_users.twig:58
 msgid "Edit"
 msgstr "Bewerken"
 
-#: admin/javascripts/admin.js.php:565 admin/javascripts/admin.js.php:566
-#: admin/javascripts/admin.js.php:872 admin/javascripts/admin.js.php:873
+#: admin/javascripts/admin.js.php:573 admin/javascripts/admin.js.php:574
+#: admin/javascripts/admin.js.php:880 admin/javascripts/admin.js.php:881
 msgid "Insert"
 msgstr "Invoegen"
 
-#: admin/javascripts/admin.js.php:611 admin/javascripts/admin.js.php:612
-#: admin/javascripts/admin.js.php:918 admin/javascripts/admin.js.php:919
+#: admin/javascripts/admin.js.php:619 admin/javascripts/admin.js.php:620
+#: admin/javascripts/admin.js.php:926 admin/javascripts/admin.js.php:927
 msgid "Upload"
 msgstr "Upload"
 
-#: admin/javascripts/admin.js.php:794 admin/javascripts/admin.js.php:795
+#: admin/javascripts/admin.js.php:802 admin/javascripts/admin.js.php:803
 msgid "Horizontal rule"
 msgstr "Horizontale regel"
 
-#: admin/javascripts/admin.js.php:992 admin/javascripts/admin.js.php:993
+#: admin/javascripts/admin.js.php:1000 admin/javascripts/admin.js.php:1001
 #: admin/pages/themes.twig:25
 msgid "Preview"
 msgstr "Vooruitblik"
 
-#: admin/javascripts/admin.js.php:1047
+#: admin/javascripts/admin.js.php:1055
 msgid "Words:"
 msgstr "Woorden:"
 
-#: admin/javascripts/admin.js.php:1577
+#: admin/javascripts/admin.js.php:1585
 msgid "Preview content"
 msgstr "Vooruitblik inhoud"
 
@@ -550,8 +550,8 @@ msgstr "Verzend en ontvang meldingen wanneer URL's worden genoemd."
 #: admin/pages/general_settings.twig:37 admin/pages/manage_pages.twig:10
 #: admin/pages/manage_posts.twig:10 admin/pages/manage_users.twig:10
 #: admin/pages/route_settings.twig:12 admin/partials/page_fields.twig:27
-#: admin/partials/post_fields.twig:32 admin/partials/post_fields.twig:129
-#: admin/partials/post_fields.twig:153
+#: admin/partials/post_fields.twig:32 admin/partials/post_fields.twig:162
+#: admin/partials/post_fields.twig:186
 msgid "Help"
 msgstr "Hulp"
 
@@ -596,7 +596,7 @@ msgstr "Verwijder!"
 #: admin/pages/delete_cache.twig:16 admin/pages/delete_group.twig:55
 #: admin/pages/delete_page.twig:23 admin/pages/delete_post.twig:16
 #: admin/pages/delete_upload.twig:16 admin/pages/delete_user.twig:49
-#: admin/partials/page_fields.twig:100 admin/partials/post_fields.twig:198
+#: admin/partials/page_fields.twig:102 admin/partials/post_fields.twig:240
 msgid "Cancel"
 msgstr "Annuleer"
 
@@ -1090,11 +1090,11 @@ msgid "Posted"
 msgstr "Geplaatst"
 
 #: admin/pages/manage_posts.twig:27 admin/partials/page_fields.twig:33
-#: admin/partials/post_fields.twig:82
+#: admin/partials/post_fields.twig:96
 msgid "Status"
 msgstr "Status"
 
-#: admin/pages/manage_posts.twig:46 admin/partials/page_fields.twig:72
+#: admin/pages/manage_posts.twig:46 admin/partials/page_fields.twig:74
 msgid "[None]"
 msgstr "[Geen]"
 
@@ -1328,7 +1328,7 @@ msgstr "Schrijf"
 msgid "Body"
 msgstr "Body"
 
-#: admin/partials/page_fields.twig:25 admin/partials/post_fields.twig:127
+#: admin/partials/page_fields.twig:25 admin/partials/post_fields.twig:160
 msgid "Slug"
 msgstr "Slug"
 
@@ -1336,73 +1336,73 @@ msgstr "Slug"
 msgid "Public and visible in pages list"
 msgstr "Openbaar en zichtbaar in pagina-lijst"
 
-#: admin/partials/page_fields.twig:42 admin/partials/post_fields.twig:91
+#: admin/partials/page_fields.twig:42 admin/partials/post_fields.twig:116
 msgid "Public"
 msgstr "Openbaar"
 
-#: admin/partials/page_fields.twig:46
+#: admin/partials/page_fields.twig:47
 msgid "Private and visible in pages list"
 msgstr "Privé en zichtbaar in pagina-lijst"
 
-#: admin/partials/page_fields.twig:50 admin/partials/post_fields.twig:95
+#: admin/partials/page_fields.twig:51 admin/partials/post_fields.twig:121
 msgid "Private"
 msgstr "Privé"
 
-#: admin/partials/page_fields.twig:55
+#: admin/partials/page_fields.twig:57
 msgid "Priority in pages list"
 msgstr "Rangorde in pagina-lijst"
 
-#: admin/partials/page_fields.twig:59
+#: admin/partials/page_fields.twig:61
 msgid "High"
 msgstr "Hoog"
 
-#: admin/partials/page_fields.twig:62
+#: admin/partials/page_fields.twig:64
 msgid "Medium"
 msgstr "Gemiddeld"
 
-#: admin/partials/page_fields.twig:65
+#: admin/partials/page_fields.twig:67
 msgid "Low"
 msgstr "Laag"
 
-#: admin/partials/page_fields.twig:70
+#: admin/partials/page_fields.twig:72
 msgid "Parent"
 msgstr "Bovenliggend"
 
-#: admin/partials/page_fields.twig:90 admin/partials/post_fields.twig:188
-#: admin/partials/post_fields.twig:204
+#: admin/partials/page_fields.twig:92 admin/partials/post_fields.twig:230
+#: admin/partials/post_fields.twig:246
 msgid "Publish"
 msgstr "Publiceer"
 
-#: admin/partials/page_fields.twig:93 admin/partials/page_fields.twig:97
-#: admin/partials/post_fields.twig:191 admin/partials/post_fields.twig:195
-#: admin/partials/post_fields.twig:208
+#: admin/partials/page_fields.twig:95 admin/partials/page_fields.twig:99
+#: admin/partials/post_fields.twig:233 admin/partials/post_fields.twig:237
+#: admin/partials/post_fields.twig:250
 msgid "Save"
 msgstr "Opslaan"
 
-#: admin/partials/post_fields.twig:87
+#: admin/partials/post_fields.twig:111
 msgid "Draft"
 msgstr "Concept"
 
-#: admin/partials/post_fields.twig:99
+#: admin/partials/post_fields.twig:127
 msgid "Scheduled"
 msgstr "Geagendeerd"
 
-#: admin/partials/post_fields.twig:101
+#: admin/partials/post_fields.twig:130
 msgid "Visible only to a group of users:"
 msgstr "Alleen zichtbaar voor een bepaalde groep gebruikers:"
 
-#: admin/partials/post_fields.twig:104
+#: admin/partials/post_fields.twig:134
 msgid "All registered users"
 msgstr "Alle geregistreerde gebruikers"
 
-#: admin/partials/post_fields.twig:120
+#: admin/partials/post_fields.twig:153
 msgid "Pinned?"
 msgstr "Vastgezet?"
 
-#: admin/partials/post_fields.twig:121
+#: admin/partials/post_fields.twig:154
 msgid "(shows this post above all others)"
 msgstr "(toon deze blogpost helemaal bovenaan)"
 
-#: admin/partials/post_fields.twig:135
+#: admin/partials/post_fields.twig:168
 msgid "Timestamp"
 msgstr "Tijdstempel"

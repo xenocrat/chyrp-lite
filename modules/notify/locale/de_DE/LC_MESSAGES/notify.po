@@ -56,11 +56,11 @@ msgstr ""
 msgid "User Key"
 msgstr "Nutzer Key"
 
-#: modules/notify/info.php:4
+#: modules/notify/info.php:3
 msgid "Notify"
 msgstr "Benachrichtigen"
 
-#: modules/notify/info.php:5
+#: modules/notify/info.php:4
 msgid "Send notifications after events."
 msgstr "Senden Sie Benachrichtigungen nach Ereignissen."
 

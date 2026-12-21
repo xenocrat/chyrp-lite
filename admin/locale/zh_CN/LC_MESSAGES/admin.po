@@ -181,8 +181,8 @@ msgstr "结果"
 msgid "### Heading"
 msgstr ""
 
-#: admin/help/markdown.twig:20 admin/javascripts/admin.js.php:680
-#: admin/javascripts/admin.js.php:681
+#: admin/help/markdown.twig:20 admin/javascripts/admin.js.php:688
+#: admin/javascripts/admin.js.php:689
 msgid "Heading"
 msgstr ""
 
@@ -190,8 +190,8 @@ msgstr ""
 msgid "**Strong**"
 msgstr ""
 
-#: admin/help/markdown.twig:24 admin/javascripts/admin.js.php:699
-#: admin/javascripts/admin.js.php:700
+#: admin/help/markdown.twig:24 admin/javascripts/admin.js.php:707
+#: admin/javascripts/admin.js.php:708
 msgid "Strong"
 msgstr ""
 
@@ -199,8 +199,8 @@ msgstr ""
 msgid "*Emphasis*"
 msgstr ""
 
-#: admin/help/markdown.twig:28 admin/javascripts/admin.js.php:718
-#: admin/javascripts/admin.js.php:719
+#: admin/help/markdown.twig:28 admin/javascripts/admin.js.php:726
+#: admin/javascripts/admin.js.php:727
 msgid "Emphasis"
 msgstr ""
 
@@ -216,8 +216,8 @@ msgstr ""
 msgid "~~Strikethrough~~"
 msgstr ""
 
-#: admin/help/markdown.twig:36 admin/javascripts/admin.js.php:737
-#: admin/javascripts/admin.js.php:738
+#: admin/help/markdown.twig:36 admin/javascripts/admin.js.php:745
+#: admin/javascripts/admin.js.php:746
 msgid "Strikethrough"
 msgstr ""
 
@@ -225,8 +225,8 @@ msgstr ""
 msgid "`Code`"
 msgstr ""
 
-#: admin/help/markdown.twig:40 admin/javascripts/admin.js.php:756
-#: admin/javascripts/admin.js.php:757
+#: admin/help/markdown.twig:40 admin/javascripts/admin.js.php:764
+#: admin/javascripts/admin.js.php:765
 msgid "Code"
 msgstr ""
 
@@ -266,8 +266,8 @@ msgstr "新行"
 msgid "[title](URL)"
 msgstr ""
 
-#: admin/help/markdown.twig:61 admin/javascripts/admin.js.php:775
-#: admin/javascripts/admin.js.php:776
+#: admin/help/markdown.twig:61 admin/javascripts/admin.js.php:783
+#: admin/javascripts/admin.js.php:784
 msgid "Hyperlink"
 msgstr ""
 
@@ -275,8 +275,8 @@ msgstr ""
 msgid "![description](URL)"
 msgstr ""
 
-#: admin/help/markdown.twig:65 admin/javascripts/admin.js.php:851
-#: admin/javascripts/admin.js.php:852
+#: admin/help/markdown.twig:65 admin/javascripts/admin.js.php:859
+#: admin/javascripts/admin.js.php:860
 msgid "Image"
 msgstr "图像"
 
@@ -296,8 +296,8 @@ msgstr ""
 msgid "> Blockquote"
 msgstr ""
 
-#: admin/help/markdown.twig:77 admin/javascripts/admin.js.php:813
-#: admin/javascripts/admin.js.php:814
+#: admin/help/markdown.twig:77 admin/javascripts/admin.js.php:821
+#: admin/javascripts/admin.js.php:822
 msgid "Blockquote"
 msgstr ""
 
@@ -305,8 +305,8 @@ msgstr ""
 msgid "< Aside"
 msgstr ""
 
-#: admin/help/markdown.twig:81 admin/javascripts/admin.js.php:832
-#: admin/javascripts/admin.js.php:833
+#: admin/help/markdown.twig:81 admin/javascripts/admin.js.php:840
+#: admin/javascripts/admin.js.php:841
 msgid "Aside"
 msgstr ""
 
@@ -386,72 +386,72 @@ msgstr "表情符号"
 msgid "Toggle All"
 msgstr "全部切换"
 
-#: admin/javascripts/admin.js.php:183 admin/javascripts/admin.js.php:194
+#: admin/javascripts/admin.js.php:184 admin/javascripts/admin.js.php:196
 msgid "Are you sure you want to proceed?"
 msgstr "确定继续？"
 
-#: admin/javascripts/admin.js.php:259
+#: admin/javascripts/admin.js.php:262
 msgid "File upload failed."
 msgstr "文件上传失败。"
 
-#: admin/javascripts/admin.js.php:260
+#: admin/javascripts/admin.js.php:265
 msgid "File type not supported."
 msgstr "不支持文件类型。"
 
-#: admin/javascripts/admin.js.php:261
+#: admin/javascripts/admin.js.php:268
 #, php-format
 msgid "Maximum file size: %d Megabytes."
 msgstr "最大文件大小：%d兆字节。"
 
-#: admin/javascripts/admin.js.php:325 admin/javascripts/admin.js.php:473
-#: admin/javascripts/admin.js.php:1567
+#: admin/javascripts/admin.js.php:333 admin/javascripts/admin.js.php:481
+#: admin/javascripts/admin.js.php:1575
 msgid "Modal window"
 msgstr "模态窗口"
 
-#: admin/javascripts/admin.js.php:334 admin/pages/manage_uploads.twig:16
+#: admin/javascripts/admin.js.php:342 admin/pages/manage_uploads.twig:16
 msgid "Uploads"
 msgstr "上传"
 
-#: admin/javascripts/admin.js.php:360 admin/javascripts/admin.js.php:499
-#: admin/javascripts/admin.js.php:1599
+#: admin/javascripts/admin.js.php:368 admin/javascripts/admin.js.php:507
+#: admin/javascripts/admin.js.php:1607
 msgid "Close"
 msgstr "关闭"
 
-#: admin/javascripts/admin.js.php:482
+#: admin/javascripts/admin.js.php:490
 msgid "Help content"
 msgstr "帮助内容"
 
-#: admin/javascripts/admin.js.php:544 admin/javascripts/admin.js.php:545
+#: admin/javascripts/admin.js.php:552 admin/javascripts/admin.js.php:553
 #: admin/pages/manage_groups.twig:56 admin/pages/manage_pages.twig:67
 #: admin/pages/manage_posts.twig:55 admin/pages/manage_uploads.twig:71
 #: admin/pages/manage_users.twig:58
 msgid "Edit"
 msgstr "编辑"
 
-#: admin/javascripts/admin.js.php:565 admin/javascripts/admin.js.php:566
-#: admin/javascripts/admin.js.php:872 admin/javascripts/admin.js.php:873
+#: admin/javascripts/admin.js.php:573 admin/javascripts/admin.js.php:574
+#: admin/javascripts/admin.js.php:880 admin/javascripts/admin.js.php:881
 msgid "Insert"
 msgstr "插入"
 
-#: admin/javascripts/admin.js.php:611 admin/javascripts/admin.js.php:612
-#: admin/javascripts/admin.js.php:918 admin/javascripts/admin.js.php:919
+#: admin/javascripts/admin.js.php:619 admin/javascripts/admin.js.php:620
+#: admin/javascripts/admin.js.php:926 admin/javascripts/admin.js.php:927
 msgid "Upload"
 msgstr "上传"
 
-#: admin/javascripts/admin.js.php:794 admin/javascripts/admin.js.php:795
+#: admin/javascripts/admin.js.php:802 admin/javascripts/admin.js.php:803
 msgid "Horizontal rule"
 msgstr "水平规则"
 
-#: admin/javascripts/admin.js.php:992 admin/javascripts/admin.js.php:993
+#: admin/javascripts/admin.js.php:1000 admin/javascripts/admin.js.php:1001
 #: admin/pages/themes.twig:25
 msgid "Preview"
 msgstr "预览"
 
-#: admin/javascripts/admin.js.php:1047
+#: admin/javascripts/admin.js.php:1055
 msgid "Words:"
 msgstr "字数："
 
-#: admin/javascripts/admin.js.php:1577
+#: admin/javascripts/admin.js.php:1585
 msgid "Preview content"
 msgstr "预览内容"
 
@@ -533,8 +533,8 @@ msgstr "在提及 URL 时发送和接收通知。"
 #: admin/pages/general_settings.twig:37 admin/pages/manage_pages.twig:10
 #: admin/pages/manage_posts.twig:10 admin/pages/manage_users.twig:10
 #: admin/pages/route_settings.twig:12 admin/partials/page_fields.twig:27
-#: admin/partials/post_fields.twig:32 admin/partials/post_fields.twig:129
-#: admin/partials/post_fields.twig:153
+#: admin/partials/post_fields.twig:32 admin/partials/post_fields.twig:162
+#: admin/partials/post_fields.twig:186
 msgid "Help"
 msgstr "帮助"
 
@@ -579,7 +579,7 @@ msgstr "删除！"
 #: admin/pages/delete_cache.twig:16 admin/pages/delete_group.twig:55
 #: admin/pages/delete_page.twig:23 admin/pages/delete_post.twig:16
 #: admin/pages/delete_upload.twig:16 admin/pages/delete_user.twig:49
-#: admin/partials/page_fields.twig:100 admin/partials/post_fields.twig:198
+#: admin/partials/page_fields.twig:102 admin/partials/post_fields.twig:240
 msgid "Cancel"
 msgstr "取消"
 
@@ -1067,11 +1067,11 @@ msgid "Posted"
 msgstr "已发布的"
 
 #: admin/pages/manage_posts.twig:27 admin/partials/page_fields.twig:33
-#: admin/partials/post_fields.twig:82
+#: admin/partials/post_fields.twig:96
 msgid "Status"
 msgstr "状态"
 
-#: admin/pages/manage_posts.twig:46 admin/partials/page_fields.twig:72
+#: admin/pages/manage_posts.twig:46 admin/partials/page_fields.twig:74
 msgid "[None]"
 msgstr "[空]"
 
@@ -1303,7 +1303,7 @@ msgstr "写作"
 msgid "Body"
 msgstr "正文"
 
-#: admin/partials/page_fields.twig:25 admin/partials/post_fields.twig:127
+#: admin/partials/page_fields.twig:25 admin/partials/post_fields.twig:160
 msgid "Slug"
 msgstr ""
 
@@ -1311,73 +1311,73 @@ msgstr ""
 msgid "Public and visible in pages list"
 msgstr "公共并在页面列表中显示"
 
-#: admin/partials/page_fields.twig:42 admin/partials/post_fields.twig:91
+#: admin/partials/page_fields.twig:42 admin/partials/post_fields.twig:116
 msgid "Public"
 msgstr "公共"
 
-#: admin/partials/page_fields.twig:46
+#: admin/partials/page_fields.twig:47
 msgid "Private and visible in pages list"
 msgstr "隐藏并在页面列表中显示"
 
-#: admin/partials/page_fields.twig:50 admin/partials/post_fields.twig:95
+#: admin/partials/page_fields.twig:51 admin/partials/post_fields.twig:121
 msgid "Private"
 msgstr "隐藏"
 
-#: admin/partials/page_fields.twig:55
+#: admin/partials/page_fields.twig:57
 msgid "Priority in pages list"
 msgstr "页面列表中的优先级"
 
-#: admin/partials/page_fields.twig:59
+#: admin/partials/page_fields.twig:61
 msgid "High"
 msgstr "高"
 
-#: admin/partials/page_fields.twig:62
+#: admin/partials/page_fields.twig:64
 msgid "Medium"
 msgstr "中"
 
-#: admin/partials/page_fields.twig:65
+#: admin/partials/page_fields.twig:67
 msgid "Low"
 msgstr "低"
 
-#: admin/partials/page_fields.twig:70
+#: admin/partials/page_fields.twig:72
 msgid "Parent"
 msgstr "父级"
 
-#: admin/partials/page_fields.twig:90 admin/partials/post_fields.twig:188
-#: admin/partials/post_fields.twig:204
+#: admin/partials/page_fields.twig:92 admin/partials/post_fields.twig:230
+#: admin/partials/post_fields.twig:246
 msgid "Publish"
 msgstr "发布"
 
-#: admin/partials/page_fields.twig:93 admin/partials/page_fields.twig:97
-#: admin/partials/post_fields.twig:191 admin/partials/post_fields.twig:195
-#: admin/partials/post_fields.twig:208
+#: admin/partials/page_fields.twig:95 admin/partials/page_fields.twig:99
+#: admin/partials/post_fields.twig:233 admin/partials/post_fields.twig:237
+#: admin/partials/post_fields.twig:250
 msgid "Save"
 msgstr "保存"
 
-#: admin/partials/post_fields.twig:87
+#: admin/partials/post_fields.twig:111
 msgid "Draft"
 msgstr "草稿"
 
-#: admin/partials/post_fields.twig:99
+#: admin/partials/post_fields.twig:127
 msgid "Scheduled"
 msgstr "定时发布"
 
-#: admin/partials/post_fields.twig:101
+#: admin/partials/post_fields.twig:130
 msgid "Visible only to a group of users:"
 msgstr "仅可见于一组用户："
 
-#: admin/partials/post_fields.twig:104
+#: admin/partials/post_fields.twig:134
 msgid "All registered users"
 msgstr "所有注册的用户"
 
-#: admin/partials/post_fields.twig:120
+#: admin/partials/post_fields.twig:153
 msgid "Pinned?"
 msgstr "置顶？"
 
-#: admin/partials/post_fields.twig:121
+#: admin/partials/post_fields.twig:154
 msgid "(shows this post above all others)"
 msgstr "（置顶显示）"
 
-#: admin/partials/post_fields.twig:135
+#: admin/partials/post_fields.twig:168
 msgid "Timestamp"
 msgstr "时间戳"
