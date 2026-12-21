@@ -30,7 +30,7 @@
             $a,
             $b
         ): int {
-            return $this->mb_strcasecmp(
+            return $this->utf8_strcasecmp(
                 $a["name"],
                 $b["name"]
             );
@@ -40,7 +40,7 @@
             $a,
             $b
         ): int {
-            return $this->mb_strcasecmp(
+            return $this->utf8_strcasecmp(
                 $b["name"],
                 $a["name"]
             );
@@ -66,17 +66,16 @@
             return ($a["popularity"] > $b["popularity"]) ? -1 : 1 ;
         }
 
-        private function mb_strcasecmp(
+        private function utf8_strcasecmp(
             $str1,
-            $str2,
-            $encoding = "UTF-8"
+            $str2
         ): int {
             $str1 = preg_replace("/[^\p{L}\p{N}]+/u", "", $str1);
             $str2 = preg_replace("/[^\p{L}\p{N}]+/u", "", $str2);
 
             return substr_compare(
-                mb_strtoupper($str1, $encoding),
-                mb_strtoupper($str2, $encoding),
+                mb_convert_case($str1, MB_CASE_FOLD, "UTF-8"),
+                mb_convert_case($str2, MB_CASE_FOLD, "UTF-8"),
                 0
             );
         }
@@ -202,9 +201,11 @@
                 array() :
                 $this->tags_unserialize($post->tags) ;
 
-            uksort($post->tags, function($a, $b) {
-                return $this->mb_strcasecmp($a, $b);
-            });
+            uksort(
+                $post->tags, function($a, $b) {
+                    return $this->utf8_strcasecmp($a, $b);
+                }
+            );
         }
 
         public function post_tags_link_attr(
