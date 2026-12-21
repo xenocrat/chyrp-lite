@@ -57,7 +57,10 @@
         ): string|false {
             $result = SQL::current()->select(
                 tables:"sessions",
-                fields:array("data", "created_at"),
+                fields:array(
+                    "data",
+                    "created_at"
+                ),
                 conds:array("id" => $id)
             )->fetch();
 
@@ -206,7 +209,7 @@
             return token(
                 array(
                     $id,
-                    str_rot13($id)
+                    Session::$instance?->created_at
                 )
             );
         }
