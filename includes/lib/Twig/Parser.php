@@ -61,6 +61,7 @@ class Parser
     private $varNameSalt = 0;
     private $ignoreUnknownTwigCallables = false;
     private ?AbstractExpression $embeddedTemplateParent = null;
+    private array $autoescapeStack = [];
     private ExpressionParsers $parsers;
 
     public function __construct(
@@ -97,6 +98,11 @@ class Parser
         $vars = get_object_vars($this);
         unset($vars['stack'], $vars['env'], $vars['handlers'], $vars['visitors'], $vars['expressionParser'], $vars['reservedMacroNames'], $vars['lastEmbedIndex'], $vars['varNameSalt']);
         $this->stack[] = $vars;
+
+        // templates embedded in the current one are parsed from the same stream and keep the enclosing autoescape strategy
+        if ($stream !== $this->stream) {
+            $this->autoescapeStack = [];
+        }
 
         // node visitors
         if (null === $this->visitors) {
@@ -148,6 +154,10 @@ class Parser
             $stream->getSourceContext(),
         );
 
+        if ($this->autoescapeStack) {
+            $node->setAttribute('autoescape', end($this->autoescapeStack));
+        }
+
         $traverser = new NodeTraverser($this->env, $this->visitors);
 
         /**
@@ -176,6 +186,24 @@ class Parser
         } finally {
             $this->embeddedTemplateParent = $previousEmbeddedTemplateParent;
         }
+    }
+
+    /**
+     * @param string|false $strategy
+     *
+     * @internal
+     */
+    public function pushAutoescapeStrategy($strategy): void
+    {
+        $this->autoescapeStack[] = $strategy;
+    }
+
+    /**
+     * @internal
+     */
+    public function popAutoescapeStrategy(): void
+    {
+        array_pop($this->autoescapeStack);
     }
 
     public function shouldIgnoreUnknownTwigCallables(): bool
@@ -338,6 +366,10 @@ class Parser
             throw new SyntaxError(\sprintf("The block '%s' has already been defined line %d.", $name, $this->blocks[$name]->getTemplateLine()), $this->getCurrentToken()->getLine(), $this->blocks[$name]->getSourceContext());
         }
 
+        if ($this->autoescapeStack) {
+            $value->setAttribute('autoescape', end($this->autoescapeStack));
+        }
+
         $this->blocks[$name] = new BodyNode([$value], [], $value->getTemplateLine());
     }
 
@@ -364,6 +396,10 @@ class Parser
     {
         if (isset($this->macros[$name])) {
             trigger_deprecation('twig/twig', '3.29', 'Defining the macro "%s" more than once in "%s" is deprecated and will throw a SyntaxError in Twig 4.0 (previous definition at line %d, new definition at line %d). The last definition is used in Twig 3.', $name, $this->stream->getSourceContext()->getName(), $this->macros[$name]->getTemplateLine(), $node->getTemplateLine());
+        }
+
+        if ($this->autoescapeStack) {
+            $node->setAttribute('autoescape', end($this->autoescapeStack));
         }
 
         $this->macros[$name] = $node;
