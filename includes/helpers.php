@@ -4183,7 +4183,13 @@
         $url =
             $config->url."/?action=activate".
             "&amp;login=".urlencode($user->login).
-            "&amp;token=".token($user->login);
+            "&amp;token=".
+            token(
+                array(
+                    $user->id,
+                    $user->login
+                )
+            );
 
         if ($trigger->exists("correspond_activate_account"))
             return $trigger->call("correspond_activate_account", $user, $url);
@@ -4227,7 +4233,14 @@
             $config->url."/?action=reset_password".
             "&amp;login=".urlencode($user->login).
             "&amp;token=".dechex($created_at).
-            "-".token(array($created_at, $user->login));
+            "-".
+            token(
+                array(
+                    $created_at,
+                    $user->id,
+                    $user->login
+                )
+            );
 
         if ($trigger->exists("correspond_reset_password"))
             return $trigger->call("correspond_reset_password", $user, $url);

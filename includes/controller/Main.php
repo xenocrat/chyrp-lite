@@ -992,7 +992,12 @@
                     "/"
                 );
 
-            $hash = token($user->login);
+            $hash = token(
+                array(
+                    $user->id,
+                    $user->login
+                )
+            );
 
             if (!hash_equals($hash, $_GET['token']))
                 Flash::warning(
@@ -1307,7 +1312,13 @@
                     "/"
                 );
 
-            $auth_check = token(array($created_at, $user->login));
+            $auth_check = token(
+                array(
+                    $created_at,
+                    $user->id,
+                    $user->login
+                )
+            );
 
             if (!hash_equals($auth_check, $auth_token))
                 Flash::warning(
