@@ -203,7 +203,12 @@
             if ($id === "")
                 return false;
 
-            return token($id);
+            return token(
+                array(
+                    $id,
+                    str_rot13($id)
+                )
+            );
         }
 
         /**
