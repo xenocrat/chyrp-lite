@@ -117,7 +117,11 @@
         public function destroy(
             $id
         ): bool {
-            SQL::current()->delete("sessions", array("id" => $id));
+            SQL::current()->delete(
+                "sessions",
+                array("id" => $id)
+            );
+
             return true;
         }
 
