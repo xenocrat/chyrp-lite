@@ -184,7 +184,7 @@
          *     $discard - Discard the session data?
          */
         public static function set_discard(
-            $discard = false
+            $discard
         ): bool {
             return self::$discard = (bool) $discard;
         }
