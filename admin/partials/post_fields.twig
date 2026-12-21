@@ -97,7 +97,7 @@
 <select id="status" name="status">
 {% set post_status = post is defined ? post.status : site.default_post_status %}
 {% if 
-    visitor.group.can("view_draft") or 
+    visitor.group.can("view_draft") or
     (
         visitor.group.can("view_own_draft") and
         (
@@ -229,25 +229,27 @@
 <button type="submit" class="yay" name="publish" value="true">
 {{ "Publish" | translate }}
 </button>
-<button type="submit">
-{{ "Save" | translate }}
-</button>
-{% else %}
+{% endif %}
 <button type="submit">
 {{ "Save" | translate }}
 </button>
 <button type="submit" class="boo" name="cancel" value="true" data-confirm="">
 {{ "Cancel" | translate }}
 </button>
-{% endif %}
 {% else %}
 {% if visitor.group.can("add_post") %}
 <button type="submit" class="yay">
 {{ "Publish" | translate }}
 </button>
-{% endif %}
+{% if visitor.group.can("view_draft") or visitor.group.can("view_own_draft") %}
 <button type="submit" name="draft" value="true">
 {{ "Save" | translate }}
 </button>
+{% endif %}
+{% else %}
+<button type="submit" name="draft" value="true">
+{{ "Save" | translate }}
+</button>
+{% endif %}
 {% endif %}
 </div>
