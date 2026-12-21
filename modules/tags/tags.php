@@ -410,7 +410,6 @@
                         __("Tag not found.", "tags")
                     );
 
-                $where["post_attributes.name"] = "tags";
                 $where["posts.id"] = $tag["post_ids"];
             } else {
                 $tag = false;
