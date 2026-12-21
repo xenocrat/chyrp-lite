@@ -649,8 +649,9 @@
                             $param = self::paramify($key, $params);
 
                             if (is_array($val)) {
-                                $cond = $key." NOT IN ".
-                                        self::build_list($sql, $val, $params);
+                                $cond =
+                                    $key." NOT IN ".
+                                    self::build_list($sql, $val, $params);
                             } elseif ($val === null) {
                                 $cond = $key." IS NOT NULL";
                             } else {
@@ -739,8 +740,9 @@
                             $key = self::tablefy($sql, $key, $tables);
 
                             if (is_array($val)) {
-                                $cond = $key." IN ".
-                                self::build_list($sql, $val, $params);
+                                $cond = 
+                                    $key." IN ".
+                                    self::build_list($sql, $val, $params);
                             } elseif ($val === null and $insert) {
                                 $cond = $key." = ''";
                             } elseif ($val === null) {

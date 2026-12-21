@@ -402,9 +402,10 @@
     function create_file() {
         global $trigger;
 
-        $contents = "==============================================\n".
-                    " Trigger Calls\n".
-                    "==============================================\n";
+        $contents =
+            "==============================================\n".
+            " Trigger Calls\n".
+            "==============================================\n";
 
         foreach ($trigger["call"] as $call => $attributes) {
             $contents.= "\n\n";
@@ -423,9 +424,10 @@
         }
 
         $contents.= "\n\n\n\n";
-        $contents.= "==============================================\n".
-                    " Trigger Filters\n".
-                    "==============================================\n";
+        $contents.=
+            "==============================================\n".
+            " Trigger Filters\n".
+            "==============================================\n";
 
         foreach ($trigger["filter"] as $filter => $attributes) {
             $contents.= "\n\n";

@@ -397,19 +397,22 @@
 
             if (!Like::exists($post->id)) {
                 if ($visitor->group->can("like_post")) {
-                    $html.= '<a class="likes like" href="'.
-                            url("/?action=like&post_id=".$post->id, $main).
-                            '" data-post_id="'.$post->id.'">'.
-                            $this->get_image($settings["like_image"]);
+                    $html.=
+                        '<a class="likes like" href="'.
+                        url("/?action=like&post_id=".$post->id, $main).
+                        '" data-post_id="'.$post->id.'">'.
+                        $this->get_image($settings["like_image"]);
 
                     if ($settings["like_with_text"]) {
-                        $html.= ' <span class="like">'.
-                                __("Like!", "likes").
-                                '</span>';
+                        $html.=
+                            ' <span class="like">'.
+                            __("Like!", "likes").
+                            '</span>';
 
-                        $html.= ' <span class="unlike">'.
-                                __("Unlike!", "likes").
-                                '</span>';
+                        $html.=
+                            ' <span class="unlike">'.
+                            __("Unlike!", "likes").
+                            '</span>';
                     }
 
                     $html.= '</a>';
@@ -428,19 +431,22 @@
                 $html.= '</span>';
             } else {
                 if ($visitor->group->can("unlike_post")) {
-                    $html.= '<a class="likes liked" href="'.
-                            url("/?action=unlike&post_id=".$post->id, $main).
-                            '" data-post_id="'.$post->id.'">'.
-                            $this->get_image($settings["like_image"]);
+                    $html.=
+                        '<a class="likes liked" href="'.
+                        url("/?action=unlike&post_id=".$post->id, $main).
+                        '" data-post_id="'.$post->id.'">'.
+                        $this->get_image($settings["like_image"]);
 
                     if ($settings["like_with_text"]) {
-                        $html.= ' <span class="like">'.
-                                __("Like!", "likes").
-                                '</span>';
+                        $html.=
+                            ' <span class="like">'.
+                            __("Like!", "likes").
+                            '</span>';
 
-                        $html.= ' <span class="unlike">'.
-                                __("Unlike!", "likes").
-                                '</span>';
+                        $html.=
+                            ' <span class="unlike">'.
+                            __("Unlike!", "likes").
+                            '</span>';
                     }
 
                     $html.= '</a>';
@@ -483,8 +489,9 @@
 
                 return $cache[$id] = $svg;
             } else {
-                $url = Config::current()->chyrp_url.
-                       "/modules/likes/images/".urlencode($filename);
+                $url =
+                    Config::current()->chyrp_url.
+                    "/modules/likes/images/".urlencode($filename);
 
                 return '<img src="'.fix($url, true).'" alt="&#x2764;">';
             }
@@ -562,7 +569,8 @@
             );
 
             foreach ($likes as $like) {
-                $atom.= '<chyrp:like>'."\n".
+                $atom.=
+                    '<chyrp:like>'."\n".
                     '<chyrp:login>'.
                     ($like->user->no_results ? 
                         "" :
@@ -584,8 +592,9 @@
         public function stylesheets(
             $styles
         ): array {
-            $styles[] = Config::current()->chyrp_url.
-                        "/modules/likes/likes.css";
+            $styles[] =
+                Config::current()->chyrp_url.
+                "/modules/likes/likes.css";
 
             return $styles;
         }

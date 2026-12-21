@@ -251,25 +251,27 @@
             if ($trigger->exists("audio_player"))
                 return $trigger->call("audio_player", $post);
 
-            $player = '<audio controls>'.
-                      "\n".
-                      __("Your web browser does not support the <code>audio</code> element.", "audio").
-                      "\n".
-                      '<source src="'.
-                      uploaded($post->filename).
-                      '" type="'.
-                      $this->audio_type($post->filename).
-                      '">'.
-                      "\n";
+            $player =
+                '<audio controls>'.
+                "\n".
+                __("Your web browser does not support the <code>audio</code> element.", "audio").
+                "\n".
+                '<source src="'.
+                uploaded($post->filename).
+                '" type="'.
+                $this->audio_type($post->filename).
+                '">'.
+                "\n";
 
             if (!empty($post->captions))
-                $player.= '<track kind="captions" src="'.
-                          uploaded($post->captions).
-                          '" srclang="'.
-                          lang_base($config->locale).
-                          '" label="'.
-                          lang_code($config->locale).
-                          '">'."\n";
+                $player.=
+                    '<track kind="captions" src="'.
+                    uploaded($post->captions).
+                    '" srclang="'.
+                    lang_base($config->locale).
+                    '" label="'.
+                    lang_code($config->locale).
+                    '">'."\n";
 
             $player.= '</audio>'."\n";
 

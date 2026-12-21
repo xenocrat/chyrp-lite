@@ -670,14 +670,15 @@
                 )
             ) {
                 $count++;
-                $unique = mb_strcut(
-                    $url,
-                    0,
-                    (127 - strlen($count)),
-                    "UTF-8"
-                ).
-                "-".
-                $count;
+                $unique =
+                    mb_strcut(
+                        $url,
+                        0,
+                        (127 - strlen($count)),
+                        "UTF-8"
+                    ).
+                    "-".
+                    $count;
             }
 
             return $unique;
@@ -1032,11 +1033,12 @@
                 } elseif (
                     $visitor->group->can("view_own_draft")
                 ) {
-                    $chunk[] = "(".
-                                "posts.status = '".self::STATUS_DRAFT."'".
-                                " AND ".
-                                "posts.user_id = ".$visitor->group->id.
-                                ")";
+                    $chunk[] =
+                        "(".
+                        "posts.status = '".self::STATUS_DRAFT."'".
+                        " AND ".
+                        "posts.user_id = ".$visitor->group->id.
+                        ")";
                 }
             }
 

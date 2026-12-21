@@ -93,8 +93,9 @@
 
         public function manage_posts_column_header(
         ): string {
-            return '<th class="post_category value">'.
-                   __("Category", "categorize").'</th>';
+            return
+                '<th class="post_category value">'.
+                __("Category", "categorize").'</th>';
         }
 
         public function manage_posts_column(
@@ -103,11 +104,12 @@
             $td = '<td class="post_category value">';
 
             if (isset($post->category->name))
-                $td.= '<a href="'.
-                      url("manage_category/query/".urlencode("id:".$post->category->id)).
-                      '">'.
-                      $post->category->name.
-                      '</a>';
+                $td.=
+                    '<a href="'.
+                    url("manage_category/query/".urlencode("id:".$post->category->id)).
+                    '">'.
+                    $post->category->name.
+                    '</a>';
 
             $td.= '</td>';
 

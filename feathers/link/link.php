@@ -134,14 +134,16 @@
         public function feed_content(
             $post
         ): string {
-            $content = '<a rel="external" href="'.
-                       fix($post->source, true).'">'.
-                       oneof($post->name, $post->source).'</a>';
+            $content =
+                '<a rel="external" href="'.
+                fix($post->source, true).'">'.
+                oneof($post->name, $post->source).'</a>';
 
             if (!empty($post->description))
-                $content.= '<figcaption>'.
-                           $post->description.
-                           '</figcaption>';
+                $content.=
+                    '<figcaption>'.
+                    $post->description.
+                    '</figcaption>';
 
             return '<figure>'.$content.'</figure>';
         }

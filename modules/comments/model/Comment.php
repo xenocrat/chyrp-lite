@@ -554,11 +554,12 @@
          */
         public static function redactions(
         ): string {
-            $redactions = "(".
-                          "status != '".self::STATUS_SPAM."'".
-                          " AND ".
-                          "status != '".self::STATUS_DENIED."'".
-                          ")";
+            $redactions =
+                "(".
+                "status != '".self::STATUS_SPAM."'".
+                " AND ".
+                "status != '".self::STATUS_DENIED."'".
+                ")";
 
             if (!empty($_SESSION['comments']))
                 $redactions.= " OR id IN ".QueryBuilder::build_list(

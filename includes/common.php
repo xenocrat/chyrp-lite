@@ -6,7 +6,10 @@
 
     # Constant: DEBUG
     # Should Chyrp use debugging processes?
-    define('DEBUG', file_exists(dirname(__FILE__).DIRECTORY_SEPARATOR."DEBUG"));
+    define(
+        'DEBUG',
+        file_exists(dirname(__FILE__).DIRECTORY_SEPARATOR."DEBUG")
+    );
 
     # Constant: CHYRP_VERSION
     # Version number for this release.
@@ -18,7 +21,10 @@
 
     # Constant: CHYRP_IDENTITY
     # The string identifying this version.
-    define('CHYRP_IDENTITY', "Chyrp/".CHYRP_VERSION." (".CHYRP_CODENAME.")");
+    define(
+        'CHYRP_IDENTITY',
+        "Chyrp/".CHYRP_VERSION." (".CHYRP_CODENAME.")"
+    );
 
     # Constant: MAIN
     # Is <MainController> the route controller?
@@ -69,7 +75,8 @@
 
     # Constant: SQL_DATETIME_ZERO_VARIANTS
     # An array of SQL datetime values corresponding to "zero".
-    define('SQL_DATETIME_ZERO_VARIANTS',
+    define(
+        'SQL_DATETIME_ZERO_VARIANTS',
         array(
             "0000-00-00 00:00:00",
             "0001-01-01 00:00:00",
@@ -79,9 +86,13 @@
 
     # Constant: BOT_UA
     # Are we being visited by a probable robot?
-    define('BOT_UA',
+    define(
+        'BOT_UA',
         isset($_SERVER['HTTP_USER_AGENT']) and
-        preg_match("/(bots?|crawler|slurp|spider)\b/i", $_SERVER['HTTP_USER_AGENT'])
+        preg_match(
+            "/(bots?|crawler|slurp|spider)\b/i",
+            $_SERVER['HTTP_USER_AGENT']
+        )
     );
 
     # Constant: DIR
@@ -118,15 +129,21 @@
 
     # Constant: UPDATE_XML
     # URL to the update feed.
-    define('UPDATE_XML', "https://chyrplite.net/rss/update.xml");
+    define(
+        'UPDATE_XML',
+        "https://chyrplite.net/rss/update.xml"
+    );
+
+    # Constant: UPDATE_PAGE
+    # URL to the latest release.
+    define(
+        'UPDATE_PAGE',
+        "https://github.com/xenocrat/chyrp-lite/releases/latest"
+    );
 
     # Constant: UPDATE_INTERVAL
     # Interval in seconds between update checks.
     define('UPDATE_INTERVAL', 86400);
-
-    # Constant: UPDATE_PAGE
-    # URL to the latest release.
-    define('UPDATE_PAGE', "https://github.com/xenocrat/chyrp-lite/releases/latest");
 
     # Constant: SESSION_DENY_BOT
     # Deny session storage to robots?
@@ -151,47 +168,54 @@
 
     # Constant: HTTP_ACCEPT_ZSTD
     # Does the user agent accept Zstd encoding?
-    define('HTTP_ACCEPT_ZSTD',
+    define(
+        'HTTP_ACCEPT_ZSTD',
         isset($_SERVER['HTTP_ACCEPT_ENCODING']) and
         str_contains($_SERVER['HTTP_ACCEPT_ENCODING'], "zstd")
     );
 
     # Constant: HTTP_ACCEPT_BROTLI
     # Does the user agent accept Brotli encoding?
-    define('HTTP_ACCEPT_BROTLI',
+    define(
+        'HTTP_ACCEPT_BROTLI',
         isset($_SERVER['HTTP_ACCEPT_ENCODING']) and
         str_contains($_SERVER['HTTP_ACCEPT_ENCODING'], "br")
     );
 
     # Constant: HTTP_ACCEPT_DEFLATE
     # Does the user agent accept deflate encoding?
-    define('HTTP_ACCEPT_DEFLATE',
+    define(
+        'HTTP_ACCEPT_DEFLATE',
         isset($_SERVER['HTTP_ACCEPT_ENCODING']) and
         str_contains($_SERVER['HTTP_ACCEPT_ENCODING'], "deflate")
     );
 
     # Constant: HTTP_ACCEPT_GZIP
     # Does the user agent accept gzip encoding?
-    define('HTTP_ACCEPT_GZIP',
+    define(
+        'HTTP_ACCEPT_GZIP',
         isset($_SERVER['HTTP_ACCEPT_ENCODING']) and
         str_contains($_SERVER['HTTP_ACCEPT_ENCODING'], "gzip")
     );
 
     # Constant: CAN_USE_ZSTD
     # Can we use Zstd to compress output?
-    define('CAN_USE_ZSTD',
+    define(
+        'CAN_USE_ZSTD',
         HTTP_ACCEPT_ZSTD and extension_loaded("zstd")
     );
 
     # Constant: CAN_USE_BROTLI
     # Can we use Brotli to compress output?
-    define('CAN_USE_BROTLI',
+    define(
+        'CAN_USE_BROTLI',
         HTTP_ACCEPT_BROTLI and extension_loaded("brotli")
     );
 
     # Constant: CAN_USE_ZLIB
     # Can we use zlib to compress output?
-    define('CAN_USE_ZLIB',
+    define(
+        'CAN_USE_ZLIB',
         (HTTP_ACCEPT_DEFLATE or HTTP_ACCEPT_GZIP) and extension_loaded("zlib")
     );
 
@@ -211,20 +235,29 @@
             if (CAN_USE_ZSTD) {
                 ob_start(
                     function ($data) {
-                        return zstd_compress($data, ZSTD_COMPRESS_LEVEL_DEFAULT);
+                        return zstd_compress(
+                            $data,
+                            ZSTD_COMPRESS_LEVEL_DEFAULT
+                        );
                     }
                 );
                 header("Content-Encoding: zstd");
             } elseif (CAN_USE_BROTLI) {
                 ob_start(
                     function ($data) {
-                        return brotli_compress($data, BROTLI_COMPRESS_LEVEL_DEFAULT);
+                        return brotli_compress(
+                            $data,
+                            BROTLI_COMPRESS_LEVEL_DEFAULT
+                        );
                     }
                 );
                 header("Content-Encoding: br");
             } else {
                 ob_start("ob_gzhandler");
-                header("Content-Encoding: ".(HTTP_ACCEPT_GZIP ? "gzip" : "deflate"));
+                header(
+                    "Content-Encoding: ".
+                    (HTTP_ACCEPT_GZIP ? "gzip" : "deflate")
+                );
             }
         } else {
             ob_start();
@@ -417,20 +450,25 @@
 
     # Constant: PREVIEWING
     # Is the user previewing a theme?
-    define('PREVIEWING', !ADMIN and !empty($_SESSION['theme']));
+    define(
+        'PREVIEWING',
+        !ADMIN and !empty($_SESSION['theme'])
+    );
 
     # Constant: THEME_DIR
     # Absolute path to the theme (current or previewed).
-    define('THEME_DIR',
+    define(
+        'THEME_DIR',
         MAIN_DIR.DIR."themes".DIR.
-        (PREVIEWING ? $_SESSION['theme'] : $config->theme)
+            (PREVIEWING ? $_SESSION['theme'] : $config->theme)
     );
 
     # Constant: THEME_URL
     # Absolute URL to the theme (current or previewed).
-    define('THEME_URL',
+    define(
+        'THEME_URL',
         $config->chyrp_url."/themes/".
-        (PREVIEWING ? $_SESSION['theme'] : $config->theme)
+            (PREVIEWING ? $_SESSION['theme'] : $config->theme)
     );
 
     # Instantiate the theme.
@@ -465,4 +503,7 @@
     header("Vary: *");
 
     if ($config->send_pingbacks)
-        header("Link: <".$config->url."/?action=webmention>; rel=\"webmention\"");
+        header(
+            "Link: <".$config->url.
+            "/?action=webmention>; rel=\"webmention\""
+        );

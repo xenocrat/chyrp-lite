@@ -295,8 +295,9 @@
             $stylesheets = array();
 
             if (ADMIN) {
-                $stylesheets[] = $config->chyrp_url.
-                                 "/admin/stylesheets/admin.css";
+                $stylesheets[] =
+                    $config->chyrp_url.
+                    "/admin/stylesheets/admin.css";
 
                 # Ask extensions to provide additional admin stylesheets.
                 $trigger->filter($stylesheets, "admin_stylesheets");
@@ -324,9 +325,10 @@
                         $filepath
                     );
 
-                    $stylesheets[] = $config->chyrp_url.
-                                     "/themes/".
-                                     str_replace(DIR, "/", $path);
+                    $stylesheets[] =
+                        $config->chyrp_url.
+                        "/themes/".
+                        str_replace(DIR, "/", $path);
                 }
 
                 # Ask extensions to provide additional blog stylesheets.
@@ -337,9 +339,10 @@
             $tags = array();
 
             foreach ($stylesheets as $stylesheet) {
-                $tags[] = '<link rel="stylesheet" href="'.
-                          fix($stylesheet, true).
-                          '" type="text/css" media="all">';
+                $tags[] =
+                    '<link rel="stylesheet" href="'.
+                    fix($stylesheet, true).
+                    '" type="text/css" media="all">';
             }
 
             return implode("\n", $tags);
@@ -385,9 +388,10 @@
                         $filepath
                     );
 
-                    $scripts[] = $config->chyrp_url.
-                                 "/themes/".
-                                 str_replace(DIR, "/", $path);
+                    $scripts[] =
+                        $config->chyrp_url.
+                        "/themes/".
+                        str_replace(DIR, "/", $path);
                 }
 
                 # Ask extensions to provide additional blog scripts.
@@ -398,8 +402,9 @@
             $tags = array();
 
             foreach ($scripts as $script) {
-                $tags[] = '<script defer src="'.fix($script, true).'">'.
-                          '</script>';
+                $tags[] =
+                    '<script defer src="'.fix($script, true).'">'.
+                    '</script>';
             }
 
             $data = array(
@@ -412,12 +417,13 @@
                 ' data-site.ajax_url="'.url('/', 'AjaxController').'"',
             );
 
-            return '<script defer src="'.
-                   fix($config->chyrp_url."/includes/common.js", true).'">'.
-                   "</script>\n".
-                   '<script defer src="'.url("/?action=js").'"'.implode($data).'>'.
-                   "</script>\n".
-                   implode("\n", $tags);
+            return
+                '<script defer src="'.
+                fix($config->chyrp_url."/includes/common.js", true).'">'.
+                "</script>\n".
+                '<script defer src="'.url("/?action=js").'"'.implode($data).'>'.
+                "</script>\n".
+                implode("\n", $tags);
         }
 
         /**
@@ -481,8 +487,9 @@
                 fallback($link["type"]);
                 fallback($link["title"]);
 
-                $tag = '<link rel="'.fix($link["rel"], true).
-                       '" href="'.fix($link["href"], true).'"';
+                $tag =
+                    '<link rel="'.fix($link["rel"], true).
+                    '" href="'.fix($link["href"], true).'"';
 
                 if (!empty($link["type"]))
                     $tag.= ' type="'.fix($link["type"], true).'"';

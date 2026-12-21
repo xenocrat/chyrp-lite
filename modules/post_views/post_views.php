@@ -45,9 +45,10 @@
 
         public function manage_posts_column_header(
         ): string {
-            return '<th class="post_views value">'.
-                   __("View Count", "post_views").
-                   '</th>';
+            return
+                '<th class="post_views value">'.
+                __("View Count", "post_views").
+                '</th>';
         }
 
         public function manage_posts_column(
@@ -56,15 +57,16 @@
             $text = _f("Download view count for &#8220;%s&#8221;", $post->title(), "post_views");
 
             if ($post->view_count > 0)
-                return '<td class="post_views value">'.
-                       '<a href="'.
-                       url("download_views/id/".
-                       $post->id).
-                       '" title="'.
-                       fix($text, true).
-                       '">'.
-                       $post->view_count.
-                       '</a></td>';
+                return
+                    '<td class="post_views value">'.
+                    '<a href="'.
+                    url("download_views/id/".
+                    $post->id).
+                    '" title="'.
+                    fix($text, true).
+                    '">'.
+                    $post->view_count.
+                    '</a></td>';
             else
                 return '<td class="post_views value">'.$post->view_count.'</td>';
         }

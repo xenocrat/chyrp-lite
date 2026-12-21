@@ -325,7 +325,7 @@
 
             Flash::notice(
                 __("Post created!").' <a href="'.$post->url().'">'.
-                __("View post!").'</a>',
+                    __("View post!").'</a>',
                 $redirect_to
             );
         }
@@ -438,7 +438,7 @@
 
             Flash::notice(
                 __("Post updated.").' <a href="'.$post->url().'">'.
-                __("View post!").'</a>',
+                    __("View post!").'</a>',
                 $_SESSION['admin_redirect_to']
             );
         }
@@ -741,7 +741,7 @@
 
             Flash::notice(
                 __("Page created!").' <a href="'.$page->url().'">'.
-                __("View page!").'</a>',
+                    __("View page!").'</a>',
                 $redirect_to
             );
         }
@@ -881,7 +881,7 @@
 
             Flash::notice(
                 __("Page updated.").' <a href="'.$page->url().'">'.
-                __("View page!").'</a>',
+                    __("View page!").'</a>',
                 $_SESSION['admin_redirect_to']
             );
         }
@@ -1669,7 +1669,7 @@
             [$where, $params, $order] = keywords(
                 $_GET['query'],
                 "login LIKE :query OR full_name LIKE :query".
-                " OR email LIKE :query OR website LIKE :query",
+                    " OR email LIKE :query OR website LIKE :query",
                 "users"
             );
 
@@ -2700,7 +2700,8 @@
                     )
                 );
 
-                $posts_atom = '<?xml version="1.0" encoding="UTF-8"?>'."\n".
+                $posts_atom =
+                    '<?xml version="1.0" encoding="UTF-8"?>'."\n".
                     '<feed xmlns="http://www.w3.org/2005/Atom"'.
                     ' xmlns:chyrp="http://chyrp.net/export/1.0/">'."\n".
                     '<title>'.
@@ -2734,7 +2735,8 @@
 
                     $title = oneof($post->title(), ucfirst($post->feather));
 
-                    $posts_atom.= '<entry xml:base="'.$post->url().'">'."\n".
+                    $posts_atom.=
+                        '<entry xml:base="'.$post->url().'">'."\n".
                         '<title type="html">'.
                         fix($title, false, true).
                         '</title>'."\n".
@@ -2756,21 +2758,24 @@
                         '</name>'."\n";
 
                     if (!empty($post->user->website)) {
-                        $posts_atom.= '<uri>'.
-                                      fix($post->user->website, false, true).
-                                      '</uri>'."\n";
+                        $posts_atom.=
+                            '<uri>'.
+                            fix($post->user->website, false, true).
+                            '</uri>'."\n";
                     }
 
-                    $posts_atom.= '<chyrp:login>'.
+                    $posts_atom.=
+                        '<chyrp:login>'.
                         fix($post->user->login, false, true).
                         '</chyrp:login>'."\n".
                         '</author>'."\n".
                         '<content type="application/xml">'."\n";
 
                     foreach ($post->attributes as $key => $val) {
-                        $posts_atom.= '<'.fix($key).'>'.
-                                      fix($val, false, true).
-                                      '</'.fix($key).'>'."\n";
+                        $posts_atom.=
+                            '<'.fix($key).'>'.
+                            fix($val, false, true).
+                            '</'.fix($key).'>'."\n";
                     }
 
                     $posts_atom.= '</content>'."\n";
@@ -2784,9 +2789,10 @@
                             "status"
                         ) as $attr
                     ) {
-                        $posts_atom.= '<chyrp:'.$attr.'>'.
-                                      fix($post->$attr, false, true).
-                                      '</chyrp:'.$attr.'>'."\n";
+                        $posts_atom.=
+                            '<chyrp:'.$attr.'>'.
+                            fix($post->$attr, false, true).
+                            '</chyrp:'.$attr.'>'."\n";
                     }
 
                     $trigger->filter($posts_atom, "posts_export", $post);
@@ -2818,7 +2824,8 @@
                     array("filter" => false)
                 );
 
-                $pages_atom = '<?xml version="1.0" encoding="UTF-8"?>'."\n".
+                $pages_atom =
+                    '<?xml version="1.0" encoding="UTF-8"?>'."\n".
                     '<feed xmlns="http://www.w3.org/2005/Atom"'.
                     ' xmlns:chyrp="http://chyrp.net/export/1.0/">'."\n".
                     '<title>'.
@@ -2850,7 +2857,8 @@
                         $page->updated_at :
                         $page->created_at ;
 
-                    $pages_atom.= '<entry xml:base="'.$page->url().
+                    $pages_atom.=
+                        '<entry xml:base="'.$page->url().
                         '" chyrp:parent_id="'.$page->parent_id.'">'."\n".
                         '<title type="html">'.
                         fix($page->title, false, true).
@@ -2873,18 +2881,20 @@
                         '</name>'."\n";
 
                     if (!empty($page->user->website)) {
-                        $pages_atom.= '<uri>'.
-                                      fix($page->user->website, false, true).
-                                      '</uri>'."\n";
+                        $pages_atom.=
+                            '<uri>'.
+                            fix($page->user->website, false, true).
+                            '</uri>'."\n";
                     }
 
-                    $pages_atom.= '<chyrp:login>'.
-                                  fix($page->user->login, false, true).
-                                  '</chyrp:login>'."\n".
-                                  '</author>'."\n".
-                                  '<content type="html">'.
-                                  fix($page->body, false, true).
-                                  '</content>'."\n";
+                    $pages_atom.=
+                        '<chyrp:login>'.
+                        fix($page->user->login, false, true).
+                        '</chyrp:login>'."\n".
+                        '</author>'."\n".
+                        '<content type="html">'.
+                        fix($page->body, false, true).
+                        '</content>'."\n";
 
                     foreach (
                         array(
@@ -2895,9 +2905,10 @@
                             "url"
                         ) as $attr
                     ) {
-                        $pages_atom.= '<chyrp:'.$attr.'>'.
-                                      fix($page->$attr, false, true).
-                                      '</chyrp:'.$attr.'>'."\n";
+                        $pages_atom.=
+                            '<chyrp:'.$attr.'>'.
+                            fix($page->$attr, false, true).
+                            '</chyrp:'.$attr.'>'."\n";
                     }
 
                     $trigger->filter($pages_atom, "pages_export", $page);
@@ -2943,7 +2954,7 @@
                 [$where, $params] = keywords(
                     $_POST['filter_users'],
                     "login LIKE :query OR full_name LIKE :query".
-                    " OR email LIKE :query OR website LIKE :query",
+                        " OR email LIKE :query OR website LIKE :query",
                     "users"
                 );
 
@@ -3129,7 +3140,7 @@
 
                 $media_new = fix(
                     $config->chyrp_url.
-                    str_replace(DIR, "/", $config->uploads_path)
+                        str_replace(DIR, "/", $config->uploads_path)
                 );
 
                 $media_exp = "/{$regex_url}
@@ -3451,7 +3462,7 @@
             if (!empty($_SESSION['theme']))
                 Flash::message(
                     __("You are currently previewing a theme.").
-                    ' <a href="'.url("preview_theme").'">'.__("Stop!").'</a>'
+                        ' <a href="'.url("preview_theme").'">'.__("Stop!").'</a>'
                 );
 
             $this->context["themes"] = array();

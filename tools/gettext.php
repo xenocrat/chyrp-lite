@@ -514,8 +514,9 @@
         global $strings;
 
         foreach ($domains as $filename => $pathname) {
-            $contents = "#. This file is distributed under the".
-                        " same license as the Chyrp Lite package.\n\n";
+            $contents =
+                "#. This file is distributed under the".
+                " same license as the Chyrp Lite package.\n\n";
 
             foreach ($strings[$filename] as $string => $attributes) {
                 foreach ($attributes["places"] as $place)
@@ -537,10 +538,11 @@
                 $contents.= "\n";
             }
 
-            $pot_file = $pathname.DIR.
-                        (($filename == "chyrp") ? "includes".DIR : "").
-                        "locale".DIR."en_US".DIR."LC_MESSAGES".DIR.
-                        $filename.".pot";
+            $pot_file =
+                $pathname.DIR.
+                (($filename == "chyrp") ? "includes".DIR : "").
+                "locale".DIR."en_US".DIR."LC_MESSAGES".DIR.
+                $filename.".pot";
 
             $result = @file_put_contents($pot_file, $contents);
 

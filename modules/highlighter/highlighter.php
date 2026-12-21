@@ -21,8 +21,9 @@
         public function scripts(
             $scripts
         ): array {
-            $scripts[] = Config::current()->chyrp_url.
-                         "/modules/highlighter/highlight.min.js";
+            $scripts[] =
+                Config::current()->chyrp_url.
+                "/modules/highlighter/highlight.min.js";
 
             return $scripts;
         }
@@ -40,8 +41,9 @@
             $config = Config::current();
             $stylesheet = $config->module_highlighter["stylesheet"];
 
-            $path = $config->chyrp_url.
-                    "/modules/highlighter/styles/".$stylesheet;
+            $path =
+                $config->chyrp_url.
+                "/modules/highlighter/styles/".$stylesheet;
 
             $stylesheets[] = $path;
             return $stylesheets;

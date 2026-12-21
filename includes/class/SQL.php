@@ -119,9 +119,9 @@
                 else
                     $this->db = new PDO(
                         $this->adapter.":host=".$this->host.";".
-                        ((!empty($this->port)) ? "port=".$this->port.";" : "").
-                        "dbname=".$this->database.
-                        (($this->adapter == "mysql") ? ";charset=utf8mb4" : ""),
+                            ((!empty($this->port)) ? "port=".$this->port.";" : "").
+                            "dbname=".$this->database.
+                            (($this->adapter == "mysql") ? ";charset=utf8mb4" : ""),
                         $this->username,
                         $this->password
                     );

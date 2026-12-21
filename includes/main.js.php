@@ -37,12 +37,14 @@ var Post = {
             "click",
             ".post_delete_link:not(.no_ajax)",
             function(e) {
-                var m = '<?php esce(__("Are you sure you want to delete this post?")); ?>';
+                var message = '<?php esce(
+                    __("Are you sure you want to delete this post?")
+                ); ?>';
 
                 if (!Post.failed) {
                     e.preventDefault();
 
-                    if (confirm(m)) {
+                    if (confirm(message)) {
                         var id = $(this).attr("id");
                         var post_id = (!!id) ? id.replace(/^post_delete_/, "") : "0" ;
                         Post.destroy(post_id);

@@ -401,14 +401,15 @@
                 )
             ) {
                 $count++;
-                $unique = mb_strcut(
-                    $url,
-                    0,
-                    (127 - strlen($count)),
-                    "UTF-8"
-                ).
-                "-".
-                $count;
+                $unique =
+                    mb_strcut(
+                        $url,
+                        0,
+                        (127 - strlen($count)),
+                        "UTF-8"
+                    ).
+                    "-".
+                    $count;
             }
 
             return $unique;

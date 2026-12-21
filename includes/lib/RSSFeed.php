@@ -61,15 +61,17 @@
             $feed.= '<title>'.strip_tags($title).'</title>'."\n";
 
             if (!empty($subtitle))
-                $feed.= '<description>'.
-                        strip_tags($subtitle).
-                        '</description>'.
-                        "\n";
-
-            $feed.= '<lastBuildDate>'.
-                    when(DATE_RSS, oneof($updated, time())).
-                    '</lastBuildDate>'.
+                $feed.=
+                    '<description>'.
+                    strip_tags($subtitle).
+                    '</description>'.
                     "\n";
+
+            $feed.=
+                '<lastBuildDate>'.
+                when(DATE_RSS, oneof($updated, time())).
+                '</lastBuildDate>'.
+                "\n";
 
             $feed.= '<link>'.$link.'</link>'."\n";
             $feed.= '<generator>'.CHYRP_IDENTITY.'</generator>'."\n";
@@ -116,17 +118,19 @@
             $entry = '<title>'.strip_tags($title).'</title>'."\n";
             $entry.= '<guid>'.fix($id).'</guid>'."\n";
 
-            $entry.= '<pubDate>'.
-                         when(DATE_RSS, $published).
-                         '</pubDate>'.
-                         "\n";
+            $entry.=
+                '<pubDate>'.
+                when(DATE_RSS, $published).
+                '</pubDate>'.
+                "\n";
 
             $entry.= '<link>'.fix($link).'</link>'."\n";
 
-            $entry.= '<description>'.
-                         fix($content, false, true).
-                         '</description>'.
-                         "\n";
+            $entry.=
+                '<description>'.
+                fix($content, false, true).
+                '</description>'.
+                "\n";
 
             if (!empty($email) and is_email($email))
                 $entry.= '<author>'.fix($email).'</author>'."\n";
@@ -197,12 +201,13 @@
             if (!$this->open)
                 return false;
 
-            $enclosure = '<enclosure url="'.fix($link, true).'"'.
-                         ' length="'.fix($length, true).'"'.
-                         ' type="'.
-                         fix(oneof($type, "application/octet-stream"), true).
-                         '" />'.
-                         "\n";
+            $enclosure =
+                '<enclosure url="'.fix($link, true).'"'.
+                ' length="'.fix($length, true).'"'.
+                ' type="'.
+                fix(oneof($type, "application/octet-stream"), true).
+                '" />'.
+                "\n";
 
             if (!$this->count) {
                 $this->xml["feed"].= $enclosure;
@@ -234,9 +239,10 @@
             $items = $this->xml["items"];
 
             foreach ($items as $item) {
-                $feed.= '<item>'."\n".
-                        $item.
-                        '</item>'."\n";
+                $feed.=
+                    '<item>'."\n".
+                    $item.
+                    '</item>'."\n";
             }
 
             $feed.= '</channel>'."\n";

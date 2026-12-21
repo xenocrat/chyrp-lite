@@ -926,36 +926,40 @@
 
         public function manage_posts_column_header(
         ): string {
-            return '<th class="post_comments value">'.
-                   __("Comments", "comments").
-                   '</th>';
+            return
+                '<th class="post_comments value">'.
+                __("Comments", "comments").
+                '</th>';
         }
 
         public function manage_posts_column(
             $post
         ): string {
-            return '<td class="post_comments value"><a href="'.
-                   url("manage_comments/query/".urlencode("post_id:".$post->id)).
-                   '">'.
-                   $post->comment_count.
-                   '</a></td>';
+            return
+                '<td class="post_comments value"><a href="'.
+                url("manage_comments/query/".urlencode("post_id:".$post->id)).
+                '">'.
+                $post->comment_count.
+                '</a></td>';
         }
 
         public function manage_users_column_header(
         ): string {
-            return '<th class="user_comments value">'.
-                   __("Comments", "comments").
-                   '</th>';
+            return
+                '<th class="user_comments value">'.
+                __("Comments", "comments").
+                '</th>';
         }
 
         public function manage_users_column(
             $user
         ): string {
-            return '<td class="user_comments value"><a href="'.
-                   url("manage_comments/query/".urlencode("user_id:".$user->id)).
-                   '">'.
-                   $user->comment_count.
-                   '</a></td>';
+            return
+                '<td class="user_comments value"><a href="'.
+                url("manage_comments/query/".urlencode("user_id:".$user->id)).
+                '">'.
+                $user->comment_count.
+                '</a></td>';
         }
 
         public function ajax_reload_comments(
@@ -1870,7 +1874,8 @@
                     $comment->updated_at :
                     $comment->created_at ;
 
-                $atom.= '<chyrp:comment>'."\n".
+                $atom.=
+                    '<chyrp:comment>'."\n".
                     '<updated>'.
                     when(DATE_ATOM, $updated).
                     '</updated>'."\n".
@@ -1926,12 +1931,13 @@
             );
 
             $subject = _f("New Comment at %s", $config->name, "comments");
-            $message = _f("%s commented on a blog post:", $comment->author, "comments").
-                       "\r\n".
-                       unfix($comment->url()).
-                       "\r\n".
-                       "\r\n".
-                       truncate(strip_tags($comment->body), 998);
+            $message =
+                _f("%s commented on a blog post:", $comment->author, "comments").
+                "\r\n".
+                unfix($comment->url()).
+                "\r\n".
+                "\r\n".
+                truncate(strip_tags($comment->body), 998);
 
             return email($mailto, $subject, $message, $headers);
         }
@@ -1954,12 +1960,13 @@
             );
 
             $subject = _f("New Comment at %s", $config->name, "comments");
-            $message = _f("%s commented on a blog post:", $comment->author, "comments").
-                       "\r\n".
-                       unfix($comment->url()).
-                       "\r\n".
-                       "\r\n".
-                       truncate(strip_tags($comment->body), 998);
+            $message =
+                _f("%s commented on a blog post:", $comment->author, "comments").
+                "\r\n".
+                unfix($comment->url()).
+                "\r\n".
+                "\r\n".
+                truncate(strip_tags($comment->body), 998);
 
             return email($mailto, $subject, $message, $headers);
         }
@@ -1972,10 +1979,11 @@
             $trigger = Trigger::current();
             $mailto = $peer->author_email;
 
-            $url = $config->url."/?action=unsubscribe".
-                   "&amp;email=".urlencode($mailto).
-                   "&amp;id=".$comment->post_id.
-                   "&amp;token=".token($mailto);
+            $url =
+                $config->url."/?action=unsubscribe".
+                "&amp;email=".urlencode($mailto).
+                "&amp;id=".$comment->post_id.
+                "&amp;token=".token($mailto);
 
             if ($trigger->exists("correspond_peer_new_comment"))
                 return $trigger->call("correspond_peer_new_comment", $comment, $peer, $url);
@@ -1987,17 +1995,18 @@
             );
 
             $subject = _f("New Comment at %s", $config->name, "comments");
-            $message = _f("%s commented on a blog post:", $comment->author, "comments").
-                       "\r\n".
-                       unfix($comment->url()).
-                       "\r\n".
-                       "\r\n".
-                       truncate(strip_tags($comment->body), 998).
-                       "\r\n".
-                       "\r\n".
-                       __("Unsubscribe from this conversation:", "comments").
-                       "\r\n".
-                       unfix($url);
+            $message =
+                _f("%s commented on a blog post:", $comment->author, "comments").
+                "\r\n".
+                unfix($comment->url()).
+                "\r\n".
+                "\r\n".
+                truncate(strip_tags($comment->body), 998).
+                "\r\n".
+                "\r\n".
+                __("Unsubscribe from this conversation:", "comments").
+                "\r\n".
+                unfix($url);
 
             return email($mailto, $subject, $message, $headers);
         }

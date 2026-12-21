@@ -217,14 +217,15 @@
                     conds:array("clean" => $unique)
                 )
             ) {
-                $unique = mb_strcut(
-                    $clean,
-                    0,
-                    (127 - strlen($count)),
-                    "UTF-8"
-                ).
-                "-".
-                $count;
+                $unique =
+                    mb_strcut(
+                        $clean,
+                        0,
+                        (127 - strlen($count)),
+                        "UTF-8"
+                    ).
+                    "-".
+                    $count;
             }
 
             return $unique;

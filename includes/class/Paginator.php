@@ -220,14 +220,15 @@
 
             fallback($text, __("Next"));
 
-            return '<a rel="next" class="'.
-                   fix($class, true).
-                   '" id="pagination_next_'.
-                   $this->name.
-                   '" href="'.
-                   $this->next_page_url($page).
-                   fix($anchor, true).
-                   '">'.$text.'</a>';
+            return
+                '<a rel="next" class="'.
+                fix($class, true).
+                '" id="pagination_next_'.
+                $this->name.
+                '" href="'.
+                $this->next_page_url($page).
+                fix($anchor, true).
+                '">'.$text.'</a>';
         }
 
         /**
@@ -254,14 +255,15 @@
 
             fallback($text, __("Previous"));
 
-            return '<a rel="prev" class="'.
-                   fix($class, true).
-                   '" id="pagination_prev_'.
-                   $this->name.
-                   '" href="'.
-                   $this->prev_page_url($page).
-                   fix($anchor, true).
-                   '">'.$text.'</a>';
+            return
+                '<a rel="prev" class="'.
+                fix($class, true).
+                '" id="pagination_prev_'.
+                $this->name.
+                '" href="'.
+                $this->prev_page_url($page).
+                fix($anchor, true).
+                '">'.$text.'</a>';
         }
 
         /**
@@ -286,14 +288,15 @@
 
             fallback($text, __("Final"));
 
-            return '<a rel="next" class="'.
-                   fix($class, true).
-                   '" id="pagination_final_'.
-                   $this->name.
-                   '" href="'.
-                   $this->next_page_url($this->pages).
-                   fix($anchor, true).
-                   '">'.$text.'</a>';
+            return
+                '<a rel="next" class="'.
+                fix($class, true).
+                '" id="pagination_final_'.
+                $this->name.
+                '" href="'.
+                $this->next_page_url($this->pages).
+                fix($anchor, true).
+                '">'.$text.'</a>';
         }
 
         /**
@@ -318,14 +321,15 @@
 
             fallback($text, __("First"));
 
-            return '<a rel="prev" class="'.
-                   fix($class, true).
-                   '" id="pagination_first_'.
-                   $this->name.
-                   '" href="'.
-                   $this->prev_page_url(1).
-                   fix($anchor, true).
-                   '">'.$text.'</a>';
+            return
+                '<a rel="prev" class="'.
+                fix($class, true).
+                '" id="pagination_first_'.
+                $this->name.
+                '" href="'.
+                $this->prev_page_url(1).
+                fix($anchor, true).
+                '">'.$text.'</a>';
         }
 
         /**

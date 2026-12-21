@@ -31,9 +31,10 @@
                 $script.= "mml-";
 
             if (!empty($script))
-                $scripts[] = $config->chyrp_url.
-                             "/modules/mathjax/bundle/".
-                             $script."chtml.js";
+                $scripts[] =
+                    $config->chyrp_url.
+                    "/modules/mathjax/bundle/".
+                    $script."chtml.js";
 
             return $scripts;
         }

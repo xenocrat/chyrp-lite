@@ -93,10 +93,11 @@
             $url = (!$post->no_results) ? $post->url() : "#" ;
             $split = preg_split("/<!--\s*more(\s+[^>]*)?-->/i", $text, 2);
 
-            return $split[0].
-                   '<a class="read_more" href="'.$url.'">'.
-                   fix($more).
-                   '</a>';
+            return
+                $split[0].
+                '<a class="read_more" href="'.$url.'">'.
+                fix($more).
+                '</a>';
         }
 
         public function title_from_excerpt(

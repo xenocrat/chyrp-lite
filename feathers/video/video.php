@@ -299,30 +299,33 @@
             $player = '<video controls';
 
             if (!empty($post->poster_image))
-                $player.= ' poster="'.$config->chyrp_url.
-                          "/includes/thumbnail.php?file=".
-                          urlencode($post->poster_image).
-                          '"';
+                $player.=
+                    ' poster="'.$config->chyrp_url.
+                    "/includes/thumbnail.php?file=".
+                    urlencode($post->poster_image).
+                    '"';
 
-            $player.= '>'.
-                      "\n".
-                      __("Your web browser does not support the <code>video</code> element.", "video").
-                      "\n".
-                      '<source src="'.
-                      uploaded($post->filename).
-                      '" type="'.
-                      $this->video_type($post->filename).
-                      '">'.
-                      "\n";
+            $player.=
+                '>'.
+                "\n".
+                __("Your web browser does not support the <code>video</code> element.", "video").
+                "\n".
+                '<source src="'.
+                uploaded($post->filename).
+                '" type="'.
+                $this->video_type($post->filename).
+                '">'.
+                "\n";
 
             if (!empty($post->captions))
-                $player.= '<track kind="captions" src="'.
-                          uploaded($post->captions).
-                          '" srclang="'.
-                          lang_base($config->locale).
-                          '" label="'.
-                          lang_code($config->locale).
-                          '">'."\n";
+                $player.=
+                    '<track kind="captions" src="'.
+                    uploaded($post->captions).
+                    '" srclang="'.
+                    lang_base($config->locale).
+                    '" label="'.
+                    lang_code($config->locale).
+                    '">'."\n";
 
             $player.= '</video>'."\n";
 

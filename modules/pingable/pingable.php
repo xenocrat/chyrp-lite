@@ -292,19 +292,21 @@
 
         public function manage_posts_column_header(
         ): string {
-            return '<th class="post_pingbacks value">'.
-                   __("Webmentions", "pingable").
-                   '</th>';
+            return
+                '<th class="post_pingbacks value">'.
+                __("Webmentions", "pingable").
+                '</th>';
         }
 
         public function manage_posts_column(
             $post
         ): string {
-            return '<td class="post_pingbacks value"><a href="'.
-                   url("manage_pingbacks/query/".urlencode("post_id:".$post->id)).
-                   '">'.
-                   $post->pingback_count.
-                   '</a></td>';
+            return
+                '<td class="post_pingbacks value"><a href="'.
+                url("manage_pingbacks/query/".urlencode("post_id:".$post->id)).
+                '">'.
+                $post->pingback_count.
+                '</a></td>';
         }
 
         public function post(
@@ -406,7 +408,8 @@
             );
 
             foreach ($pingbacks as $pingback) {
-                $atom.= '<chyrp:pingback>'."\n".
+                $atom.=
+                    '<chyrp:pingback>'."\n".
                     '<title type="html">'.
                     fix($pingback->title, false, true).
                     '</title>'."\n".

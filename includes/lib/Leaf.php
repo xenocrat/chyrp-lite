@@ -601,9 +601,10 @@
     function twig_filter_inspect(
         $variable
     ): string {
-        return '<pre class="chyrp_inspect"><code>'.
-               fix(var_export($variable, true)).
-               '</code></pre>';
+        return
+            '<pre class="chyrp_inspect"><code>'.
+            fix(var_export($variable, true)).
+            '</code></pre>';
     }
 
     /**
@@ -681,9 +682,10 @@
     function twig_filter_download(
         $filename
     ): string {
-        $filepath = Config::current()->chyrp_url.
-                    "/includes/download.php?file=".
-                    urlencode($filename);
+        $filepath =
+            Config::current()->chyrp_url.
+            "/includes/download.php?file=".
+            urlencode($filename);
 
         return fix($filepath, true);
     }
@@ -709,9 +711,10 @@
         $sizes = null,
         $lazy = true
     ): string {
-        $filepath = Config::current()->chyrp_url.
-                    "/includes/thumbnail.php?file=".
-                    urlencode($filename);
+        $filepath =
+            Config::current()->chyrp_url.
+            "/includes/thumbnail.php?file=".
+            urlencode($filename);
 
         $args_filtered = array();
 
@@ -744,9 +747,10 @@
             $filepath."&max_width=180".$set_args." 180w"
         );
 
-        $img = '<img src="'.fix($filepath.$src_args, true).
-               '" alt="'.fix($alt_text, true).
-               '" class="image" loading="'.($lazy ? 'lazy' : 'eager');
+        $img =
+            '<img src="'.fix($filepath.$src_args, true).
+            '" alt="'.fix($alt_text, true).
+            '" class="image" loading="'.($lazy ? 'lazy' : 'eager');
 
         # Add srcset/sizes attributes? Provide @true@ or a string.
         if (isset($sizes) and $sizes !== false) {
@@ -754,8 +758,9 @@
                 $sizes :
                 "100vw" ;
 
-            $img.= '" sizes="'.fix($sizes, true).
-                   '" srcset="'.fix(implode(", ", $srcset), true);
+            $img.=
+                '" sizes="'.fix($sizes, true).
+                '" srcset="'.fix(implode(", ", $srcset), true);
         }
 
         $img.= '">';
@@ -766,9 +771,10 @@
                 fix($url, true) :
                 uploaded($filename) ;
 
-            $img = '<a href="'.$url.
-                   '" class="image_link" aria-label="'.
-                   __("Image source").'">'.$img.'</a>';
+            $img =
+                '<a href="'.$url.
+                '" class="image_link" aria-label="'.
+                __("Image source").'">'.$img.'</a>';
         }
 
         return $img;

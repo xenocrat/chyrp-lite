@@ -61,13 +61,15 @@ var ChyrpComment = {
             "click",
             ".comment_delete_link:not(.no_ajax)",
             function(e) {
-                var m = '<?php esce(__("Are you sure you want to permanently delete this comment?", "comments")); ?>';
+                var message = '<?php esce(
+                    __("Are you sure you want to permanently delete this comment?", "comments")
+                ); ?>';
 
                 if (!ChyrpComment.failed) {
                     e.preventDefault();
                     ChyrpComment.notice++;
 
-                    if (confirm(m)) {
+                    if (confirm(message)) {
                         var id = $(this).attr("id").replace(/comment_delete_/, "");
                         ChyrpComment.destroy(id);
                     }

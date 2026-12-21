@@ -101,14 +101,16 @@
         public function feed_content(
             $post
         ): string {
-            $content = '<blockquote>'.
-                       $post->quote.
-                       '</blockquote>';
+            $content =
+                '<blockquote>'.
+                $post->quote.
+                '</blockquote>';
 
             if (!empty($post->source))
-                $content.= '<figcaption><cite>'.
-                           $post->source.
-                           '</cite></figcaption>';
+                $content.=
+                    '<figcaption><cite>'.
+                    $post->source.
+                    '</cite></figcaption>';
 
             return '<figure>'.$content.'</figure>';
         }

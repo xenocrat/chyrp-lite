@@ -1,7 +1,10 @@
 <?php
     define('MAIN', true);
 
-    require_once "includes".DIRECTORY_SEPARATOR."common.php";
+    require_once
+        "includes".
+        DIRECTORY_SEPARATOR.
+        "common.php";
 
     # Prepare the controller.
     $main = MainController::current();

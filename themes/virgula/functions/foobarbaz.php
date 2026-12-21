@@ -1,4 +1,4 @@
 <?php
-return function () {
-    return "foobarbaz";
-};
+    return function () {
+        return "foobarbaz";
+    };

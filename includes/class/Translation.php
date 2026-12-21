@@ -38,8 +38,9 @@
             $path,
             $reload = false
         ): bool {
-            $filepath = $path.DIR.$this->locale.DIR.
-                        "LC_MESSAGES".DIR.$domain.".mo";
+            $filepath =
+                $path.DIR.$this->locale.DIR.
+                "LC_MESSAGES".DIR.$domain.".mo";
 
             if (isset($this->mo[$domain]) and !$reload)
                 return true;

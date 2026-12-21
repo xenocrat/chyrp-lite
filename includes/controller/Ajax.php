@@ -321,9 +321,10 @@
                     case "tif":
                     case "tiff":
                     case "webp":
-                        $href = $config->chyrp_url.
-                                "/includes/thumbnail.php?file=".
-                                urlencode($filename);
+                        $href =
+                            $config->chyrp_url.
+                            "/includes/thumbnail.php?file=".
+                            urlencode($filename);
 
                         break;
 
@@ -356,9 +357,10 @@
                         break;
 
                     default:
-                        $href = $config->chyrp_url.
-                                "/includes/download.php?file=".
-                                urlencode($filename);
+                        $href =
+                            $config->chyrp_url.
+                            "/includes/download.php?file=".
+                            urlencode($filename);
                 }
 
                 json_response(

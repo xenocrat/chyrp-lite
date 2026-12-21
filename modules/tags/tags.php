@@ -172,11 +172,12 @@
                     " tag_added" :
                     "" ;
 
-                $selector.= '<a class="tag'.
-                            $selected.
-                            '" href="#" role="button">'.
-                            $tag["name"].
-                            '</a> ';
+                $selector.=
+                    '<a class="tag'.
+                    $selected.
+                    '" href="#" role="button">'.
+                    $tag["name"].
+                    '</a> ';
             }
 
             $selector.= "</span>"."\n";
@@ -219,11 +220,12 @@
                 $tag = $this->tag_find_by_name($name);
 
                 if (!empty($tag)) {
-                    $urls[] = '<a class="tag" href="'.
-                              $tag["url"].
-                              '" rel="tag">'.
-                              $tag["name"].
-                              '</a>';
+                    $urls[] =
+                        '<a class="tag" href="'.
+                        $tag["url"].
+                        '" rel="tag">'.
+                        $tag["name"].
+                        '</a>';
                 }
             }
 
@@ -280,9 +282,10 @@
 
         public function manage_posts_column_header(
         ): string {
-            return '<th class="post_tags list">'.
-                   __("Tags", "tags").
-                   '</th>';
+            return
+                '<th class="post_tags list">'.
+                __("Tags", "tags").
+                '</th>';
         }
 
         public function manage_posts_column(
@@ -291,11 +294,12 @@
             $tags = array();
 
             foreach ($post->tags as $name => $clean)
-                $tags[] = '<a class="tag" href="'.
-                          url("posts_tagged/clean/".urlencode($clean)).
-                          '">'.
-                          $name.
-                          '</a>';
+                $tags[] =
+                    '<a class="tag" href="'.
+                    url("posts_tagged/clean/".urlencode($clean)).
+                    '">'.
+                    $name.
+                    '</a>';
 
             return '<td class="post_tags list">'.
                    implode(" ", $tags).

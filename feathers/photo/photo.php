@@ -162,15 +162,17 @@
         }
 
         public function feed_content($post): string {
-            $content = '<img src="'.Config::current()->chyrp_url.
-                       "/includes/thumbnail.php?file=".
-                       urlencode($post->filename).
-                       '" alt="'.fix($post->alt_text, true).'">';
+            $content =
+                '<img src="'.Config::current()->chyrp_url.
+                "/includes/thumbnail.php?file=".
+                urlencode($post->filename).
+                '" alt="'.fix($post->alt_text, true).'">';
 
             if (!empty($post->caption))
-                $content.= '<figcaption>'.
-                           $post->caption.
-                           '</figcaption>';
+                $content.=
+                    '<figcaption>'.
+                    $post->caption.
+                    '</figcaption>';
 
             return '<figure>'.$content.'</figure>';
         }

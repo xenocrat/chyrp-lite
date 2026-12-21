@@ -539,10 +539,9 @@
             $url = $this->edit_url();
             $classes = $classes.' '.$name.'_edit_link edit_link';
 
-            return (
+            return
                 $before.'<a href="'.$url.'" class="'.fix(trim($classes), true).
-                '" id="'.$name.'_edit_'.$this->id.'">'.$text.'</a>'.$after
-            );
+                '" id="'.$name.'_edit_'.$this->id.'">'.$text.'</a>'.$after;
         }
 
         /**
@@ -570,10 +569,9 @@
             $url = $this->delete_url();
             $classes = $classes.' '.$name.'_delete_link delete_link';
 
-            return (
+            return
                 $before.'<a href="'.$url.'" class="'.fix(trim($classes), true).
-                '" id="'.$name.'_delete_'.$this->id.'">'.$text.'</a>'.$after
-            );
+                '" id="'.$name.'_delete_'.$this->id.'">'.$text.'</a>'.$after;
         }
 
         /**
@@ -629,6 +627,8 @@
             if (isset($this->updated_at))
                 $array[] = $this->updated_at;
 
-            return (isset($this->updated_at) ? '"' : 'W/"').token($array).'"';
+            return
+                (isset($this->updated_at) ? '"' :'W/"').
+                token($array).'"';
         }
     }

@@ -58,9 +58,10 @@
 
             $feed = '<?xml version="1.0" encoding="UTF-8"?>'."\n";
 
-            $feed.= '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="'.
-                    fix($language, true).'">'.
-                    "\n";
+            $feed.=
+                '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="'.
+                fix($language, true).'">'.
+                "\n";
 
             $feed.= '<title>'.fix($title).'</title>'."\n";
 
@@ -69,46 +70,53 @@
 
             $feed.= '<id>'.fix(oneof($id, self_url())).'</id>'."\n";
 
-            $feed.= '<updated>'.
-                    when(DATE_ATOM, oneof($updated, time())).
-                    '</updated>'.
-                    "\n";
+            $feed.=
+                '<updated>'.
+                when(DATE_ATOM, oneof($updated, time())).
+                '</updated>'.
+                "\n";
 
-            $feed.= '<link href="'.
-                    self_url().
-                    '" rel="self" type="application/atom+xml" />'.
-                    "\n";
+            $feed.=
+                '<link href="'.
+                self_url().
+                '" rel="self" type="application/atom+xml" />'.
+                "\n";
 
             if (isset($prev_page) and is_url($prev_page))
-                $feed.= '<link href="'.
-                        fix($prev_page, true).
-                        '" rel="previous" type="application/atom+xml" />'.
-                        "\n";
+                $feed.=
+                    '<link href="'.
+                    fix($prev_page, true).
+                    '" rel="previous" type="application/atom+xml" />'.
+                    "\n";
 
             if (isset($next_page) and is_url($next_page))
-                $feed.= '<link href="'.
-                        fix($next_page, true).
-                        '" rel="next" type="application/atom+xml" />'.
-                        "\n";
+                $feed.=
+                    '<link href="'.
+                    fix($next_page, true).
+                    '" rel="next" type="application/atom+xml" />'.
+                    "\n";
 
             if (isset($first_page) and is_url($first_page))
-                $feed.= '<link href="'.
-                        fix($first_page, true).
-                        '" rel="first" type="application/atom+xml" />'.
-                        "\n";
+                $feed.=
+                    '<link href="'.
+                    fix($first_page, true).
+                    '" rel="first" type="application/atom+xml" />'.
+                    "\n";
 
             if (isset($last_page) and is_url($last_page))
-                $feed.= '<link href="'.
-                        fix($last_page, true).
-                        '" rel="last" type="application/atom+xml" />'.
-                        "\n";
-
-            $feed.= '<generator uri="http://chyrplite.net/" version="'.
-                    CHYRP_VERSION.
-                    '">'.
-                    CHYRP_IDENTITY.
-                    '</generator>'.
+                $feed.=
+                    '<link href="'.
+                    fix($last_page, true).
+                    '" rel="last" type="application/atom+xml" />'.
                     "\n";
+
+            $feed.=
+                '<generator uri="http://chyrplite.net/" version="'.
+                CHYRP_VERSION.
+                '">'.
+                CHYRP_IDENTITY.
+                '</generator>'.
+                "\n";
 
             $this->xml = array(
                 "feed" => $feed,
@@ -149,34 +157,39 @@
 
             $this->count++;
 
-            $entry = '<title type="html">'.
-                     fix($title, false, true).
-                     '</title>'.
-                     "\n";
+            $entry =
+                '<title type="html">'.
+                fix($title, false, true).
+                '</title>'.
+                "\n";
 
             $entry.= '<id>'.fix($id).'</id>'."\n";
 
-            $entry.= '<updated>'.
-                     when(DATE_ATOM, oneof($updated, $published)).
-                     '</updated>'.
-                     "\n";
+            $entry.=
+                '<updated>'.
+                when(DATE_ATOM, oneof($updated, $published)).
+                '</updated>'.
+                "\n";
 
-            $entry.= '<published>'.
-                     when(DATE_ATOM, $published).
-                     '</published>'.
-                     "\n";
+            $entry.=
+                '<published>'.
+                when(DATE_ATOM, $published).
+                '</published>'.
+                "\n";
 
-            $entry.= '<link rel="alternate" type="text/html" href="'.
-                     fix($link, true).
-                     '" />'.
-                     "\n";
+            $entry.=
+                '<link rel="alternate" type="text/html" href="'.
+                fix($link, true).
+                '" />'.
+                "\n";
 
             $entry.= '<author>'."\n";
 
-            $entry.= '<name>'.
-                     fix(oneof($name, __("Guest"))).
-                     '</name>'.
-                     "\n";
+            $entry.=
+                '<name>'.
+                fix(oneof($name, __("Guest"))).
+                '</name>'.
+                "\n";
 
             if (!empty($uri) and is_url($uri))
                 $entry.= '<uri>'.fix($uri).'</uri>'."\n";
@@ -186,10 +199,11 @@
 
             $entry.= '</author>'."\n";
 
-            $entry.= '<content type="html">'.
-                     fix($content, false, true).
-                     '</content>'.
-                     "\n";
+            $entry.=
+                '<content type="html">'.
+                fix($content, false, true).
+                '</content>'.
+                "\n";
 
             $item = $this->count - 1;
             $this->xml["items"][$item] = $entry;
@@ -213,9 +227,10 @@
             if (!$this->open)
                 return false;
 
-            $category = '<category term="'.
-                        fix($term, true).
-                        '"';
+            $category =
+                '<category term="'.
+                fix($term, true).
+                '"';
 
             if (!empty($scheme))
                 $category.= ' scheme="'.fix($scheme, true).'"';
@@ -248,10 +263,11 @@
             if (!$this->open)
                 return false;
 
-            $rights = '<rights>'.
-                      fix($text, false, true).
-                      '</rights>'.
-                      "\n";
+            $rights =
+                '<rights>'.
+                fix($text, false, true).
+                '</rights>'.
+                "\n";
 
             if (!$this->count) {
                 $this->xml["feed"].= $rights;
@@ -282,9 +298,10 @@
             if (!$this->open)
                 return false;
 
-            $enclosure = '<link rel="enclosure" href="'.
-                         fix($link, true).
-                         '"';
+            $enclosure =
+                '<link rel="enclosure" href="'.
+                fix($link, true).
+                '"';
 
             if (!empty($length))
                 $enclosure.= ' length="'.fix($length, true).'"';
@@ -323,10 +340,11 @@
             if (empty($link) or !is_url($link))
                 return false;
 
-            $related = '<link rel="related" href="'.
-                       fix($link, true).
-                       '" />'.
-                       "\n";
+            $related =
+                '<link rel="related" href="'.
+                fix($link, true).
+                '" />'.
+                "\n";
 
             if (!$this->count) {
                 $this->xml["feed"].= $related;
@@ -348,9 +366,10 @@
             $items = $this->xml["items"];
 
             foreach ($items as $item) {
-                $feed.= '<entry>'."\n".
-                        $item.
-                        '</entry>'."\n";
+                $feed.=
+                    '<entry>'."\n".
+                    $item.
+                    '</entry>'."\n";
             }
 
             $feed.= '</feed>'."\n";

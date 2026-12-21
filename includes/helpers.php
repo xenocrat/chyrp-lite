@@ -490,10 +490,11 @@
 
         if (class_exists("Locale")) {
             # Generate a locale string for Windows.
-            $list[] = Locale::getDisplayLanguage($locale, "en_US").
-                      "_".
-                      Locale::getDisplayRegion($locale, "en_US").
-                      ".utf8";
+            $list[] =
+                Locale::getDisplayLanguage($locale, "en_US").
+                "_".
+                Locale::getDisplayRegion($locale, "en_US").
+                ".utf8";
 
             # Set the ICU locale.
             Locale::setDefault($locale);
@@ -1235,9 +1236,10 @@
             ltrim($class, "\\")
         ).".php";
 
-        $libpath = INCLUDES_DIR.
-                   DIR."lib".
-                   DIR.$filepath;
+        $libpath =
+            INCLUDES_DIR.
+            DIR."lib".
+            DIR.$filepath;
 
         if (is_file($libpath)) {
             require $libpath;
@@ -1250,10 +1252,11 @@
         $config = Config::current();
 
         foreach ($config->enabled_modules as $module) {
-            $modpath = MODULES_DIR.
-                       DIR.$module.
-                       DIR."lib".
-                       DIR.$filepath;
+            $modpath =
+                MODULES_DIR.
+                DIR.$module.
+                DIR."lib".
+                DIR.$filepath;
 
             if (is_file($modpath)) {
                 require $modpath;
@@ -2796,9 +2799,10 @@
         else
             $path.= $rel;
 
-        return $scheme."://".$host.
-               (isset($port) ? ":".$port : "").
-               $path;
+        return
+            $scheme."://".$host.
+            (isset($port) ? ":".$port : "").
+            $path;
     }
 
     #---------------------------------------------
@@ -3869,8 +3873,9 @@
 
         $url = $base."/images/icons/".$filename;
 
-        $img = '<img src="'.fix($url, true).
-               '" alt="'.fix($alt_text, true);
+        $img =
+            '<img src="'.fix($url, true).
+            '" alt="'.fix($alt_text, true);
 
         if (isset($class) and $class !== false)
             $img.= '" class="'.fix($class, true);
@@ -4175,9 +4180,10 @@
         $config = Config::current();
         $trigger = Trigger::current();
 
-        $url = $config->url."/?action=activate".
-               "&amp;login=".urlencode($user->login).
-               "&amp;token=".token($user->login);
+        $url =
+            $config->url."/?action=activate".
+            "&amp;login=".urlencode($user->login).
+            "&amp;token=".token($user->login);
 
         if ($trigger->exists("correspond_activate_account"))
             return $trigger->call("correspond_activate_account", $user, $url);
@@ -4189,15 +4195,16 @@
         );
 
         $subject = _f("Activate your account at %s", $config->name);
-        $message = _f("Hello, %s.", $user->login).
-                   "\r\n".
-                   "\r\n".
-                   __("You are receiving this message because you registered a new account.").
-                   "\r\n".
-                   "\r\n".
-                   __("Visit this link to activate your account:").
-                   "\r\n".
-                   unfix($url);
+        $message = 
+            _f("Hello, %s.", $user->login).
+            "\r\n".
+            "\r\n".
+            __("You are receiving this message because you registered a new account.").
+            "\r\n".
+            "\r\n".
+            __("Visit this link to activate your account:").
+            "\r\n".
+            unfix($url);
 
         return email($user->email, $subject, $message, $headers);
     }
@@ -4216,10 +4223,11 @@
         $trigger = Trigger::current();
         $created_at = time();
 
-        $url = $config->url."/?action=reset_password".
-               "&amp;login=".urlencode($user->login).
-               "&amp;token=".dechex($created_at).
-               "-".token(array($created_at, $user->login));
+        $url =
+            $config->url."/?action=reset_password".
+            "&amp;login=".urlencode($user->login).
+            "&amp;token=".dechex($created_at).
+            "-".token(array($created_at, $user->login));
 
         if ($trigger->exists("correspond_reset_password"))
             return $trigger->call("correspond_reset_password", $user, $url);
@@ -4231,15 +4239,16 @@
         );
 
         $subject = _f("Reset your password at %s", $config->name);
-        $message = _f("Hello, %s.", $user->login).
-                   "\r\n".
-                   "\r\n".
-                   __("You are receiving this message because you requested a new password.").
-                   "\r\n".
-                   "\r\n".
-                   __("Visit this link to reset your password:").
-                   "\r\n".
-                   unfix($url);
+        $message = 
+            _f("Hello, %s.", $user->login).
+            "\r\n".
+            "\r\n".
+            __("You are receiving this message because you requested a new password.").
+            "\r\n".
+            "\r\n".
+            __("Visit this link to reset your password:").
+            "\r\n".
+            unfix($url);
 
         return email($user->email, $subject, $message, $headers);
     }
@@ -4269,15 +4278,16 @@
         );
 
         $subject = _f("Welcome to %s", $config->name);
-        $message = _f("Hello, %s.", $user->login).
-                   "\r\n".
-                   "\r\n".
-                   __("You are receiving this message because you registered a new account.").
-                   "\r\n".
-                   "\r\n".
-                   __("Visit this link to log in:").
-                   "\r\n".
-                   unfix($url);
+        $message = 
+            _f("Hello, %s.", $user->login).
+            "\r\n".
+            "\r\n".
+            __("You are receiving this message because you registered a new account.").
+            "\r\n".
+            "\r\n".
+            __("Visit this link to log in:").
+            "\r\n".
+            unfix($url);
 
         return email($user->email, $subject, $message, $headers);
     }
@@ -4307,15 +4317,16 @@
         );
 
         $subject = _f("New user at %s", $config->name);
-        $message = __("Hello, administrator.").
-                   "\r\n".
-                   "\r\n".
-                   __("You are receiving this message because a new user account was registered.").
-                   "\r\n".
-                   "\r\n".
-                   __("Visit this link to activate the user account:").
-                   "\r\n".
-                   unfix($url);
+        $message = 
+            __("Hello, administrator.").
+            "\r\n".
+            "\r\n".
+            __("You are receiving this message because a new user account was registered.").
+            "\r\n".
+            "\r\n".
+            __("Visit this link to activate the user account:").
+            "\r\n".
+            unfix($url);
 
         return email($config->email, $subject, $message, $headers);
     }
