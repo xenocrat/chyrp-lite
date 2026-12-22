@@ -2,7 +2,7 @@
     return array(
         "name"          => __("Likes", "likes"),
         "url"           => "http://chyrplite.net/",
-        "version"       => "2025.01",
+        "version"       => "2027.01",
         "description"   => __("Allow users to &#8220;like&#8221; a post.", "likes"),
         "author"        => array(
             "name"      => "Chyrp team",

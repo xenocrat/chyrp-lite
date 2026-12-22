@@ -58,7 +58,8 @@ var ChyrpLikes = {
                     url: Site.ajax_url,
                     data: {
                         "action": (isUnlike) ? "unlike" : "like",
-                        "post_id": post_id
+                        "post_id": post_id,
+                        "hash": Visitor.token
                     },
                     beforeSend: function() {
                         ChyrpLikes.busy = true;	

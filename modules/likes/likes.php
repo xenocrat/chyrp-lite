@@ -140,6 +140,8 @@
 
         public function main_like(
         ): never {
+            $visitor = Visitor::current();
+
             if (empty($_GET['post_id']) or !is_numeric($_GET['post_id']))
                 error(
                     __("Error"),
@@ -147,18 +149,31 @@
                     code:400
                 );
 
-            if (BOT_UA or !Visitor::current()->group->can("like_post"))
+            if (BOT_UA or !Visitor::current()->group->can("unlike_post")) {
                 show_403(
                     __("Access Denied"),
-                    __("You do not have sufficient privileges to like posts.", "likes")
+                    __("You do not have sufficient privileges to unlike posts.", "likes")
                 );
+            }
 
-            $post = new Post($_GET['post_id']);
+            $post = new Post(
+                $_GET['post_id'],
+                array("drafts" => true)
+            );
 
             if ($post->no_results)
                 show_404(
                     __("Not Found"),
                     __("Post not found.")
+                );
+
+            fallback($_GET['token']);
+            $hash = token(array("like", $visitor->id, $post->id));
+
+            if (!hash_equals($hash, $_GET['token']))
+                show_403(
+                    __("Access Denied"),
+                    __("Invalid authentication token.")
                 );
 
             Like::create($post->id);
@@ -170,6 +185,8 @@
 
         public function main_unlike(
         ): never {
+            $visitor = Visitor::current();
+
             if (empty($_GET['post_id']) or !is_numeric($_GET['post_id']))
                 error(
                     __("Error"),
@@ -177,18 +194,31 @@
                     code:400
                 );
 
-            if (BOT_UA or !Visitor::current()->group->can("unlike_post"))
+            if (BOT_UA or !Visitor::current()->group->can("unlike_post")) {
                 show_403(
                     __("Access Denied"),
                     __("You do not have sufficient privileges to unlike posts.", "likes")
                 );
+            }
 
-            $post = new Post($_GET['post_id']);
+            $post = new Post(
+                $_GET['post_id'],
+                array("drafts" => true)
+            );
 
             if ($post->no_results)
                 show_404(
                     __("Not Found"),
                     __("Post not found.")
+                );
+
+            fallback($_GET['token']);
+            $hash = token(array("unlike", $visitor->id, $post->id));
+
+            if (!hash_equals($hash, $_GET['token']))
+                show_403(
+                    __("Access Denied"),
+                    __("Invalid authentication token.")
                 );
 
             Like::remove($post->id);
@@ -200,6 +230,12 @@
 
         public function ajax_like(
         ): void {
+            if (!isset($_POST['hash']) or !Session::check_token($_POST['hash']))
+                show_403(
+                    __("Access Denied"),
+                    __("Invalid authentication token.")
+                );
+
             if (empty($_POST['post_id']) or !is_numeric($_POST['post_id']))
                 error(
                     __("Error"),
@@ -216,7 +252,10 @@
                 return;
             }
 
-            $post = new Post($_POST['post_id']);
+            $post = new Post(
+                $_POST['post_id'],
+                array("drafts" => true)
+            );
 
             if ($post->no_results)
                 show_404(
@@ -239,6 +278,12 @@
 
         public function ajax_unlike(
         ): void {
+            if (!isset($_POST['hash']) or !Session::check_token($_POST['hash']))
+                show_403(
+                    __("Access Denied"),
+                    __("Invalid authentication token.")
+                );
+
             if (empty($_POST['post_id']) or !is_numeric($_POST['post_id']))
                 error(
                     __("Error"),
@@ -255,7 +300,10 @@
                 return;
             }
 
-            $post = new Post($_POST['post_id']);
+            $post = new Post(
+                $_POST['post_id'],
+                array("drafts" => true)
+            );
 
             if ($post->no_results)
                 show_404(__("Not Found"), __("Post not found."));
@@ -397,9 +445,11 @@
 
             if (!Like::exists($post->id)) {
                 if ($visitor->group->can("like_post")) {
+                    $hash = token(array("like", $visitor->id, $post->id));
+
                     $html.=
                         '<a class="likes like" href="'.
-                        url("/?action=like&post_id=".$post->id, $main).
+                        url("/?action=like&post_id=".$post->id."&token=".$hash, $main).
                         '" data-post_id="'.$post->id.'">'.
                         $this->get_image($settings["like_image"]);
 
@@ -431,9 +481,11 @@
                 $html.= '</span>';
             } else {
                 if ($visitor->group->can("unlike_post")) {
+                    $hash = token(array("unlike", $visitor->id, $post->id));
+
                     $html.=
                         '<a class="likes liked" href="'.
-                        url("/?action=unlike&post_id=".$post->id, $main).
+                        url("/?action=unlike&post_id=".$post->id."&token=".$hash, $main).
                         '" data-post_id="'.$post->id.'">'.
                         $this->get_image($settings["like_image"]);
 
