@@ -865,6 +865,9 @@
     #---------------------------------------------
 
     if (isset($_POST['install']) and $_POST['install'] == "yes") {
+        fallback($_POST['adapter'], "");
+        fallback($_POST['description'], "");
+
         if (empty($_POST['database']))
             alert(__("Database cannot be blank."));
 
@@ -986,8 +989,8 @@
                     "id INTEGER PRIMARY KEY AUTO_INCREMENT",
                     "title VARCHAR(250) DEFAULT ''",
                     "body LONGTEXT",
-                    "public BOOLEAN DEFAULT '1'",
-                    "show_in_list BOOLEAN DEFAULT '1'",
+                    "public BOOLEAN DEFAULT TRUE",
+                    "show_in_list BOOLEAN DEFAULT TRUE",
                     "list_order INTEGER DEFAULT 0",
                     "clean VARCHAR(128) DEFAULT ''",
                     "url VARCHAR(128) DEFAULT ''",
@@ -1009,7 +1012,7 @@
                     "email VARCHAR(128) DEFAULT ''",
                     "website VARCHAR(128) DEFAULT ''",
                     "group_id INTEGER DEFAULT 0",
-                    "approved BOOLEAN DEFAULT '1'",
+                    "approved BOOLEAN DEFAULT TRUE",
                     "joined_at DATETIME DEFAULT NULL",
                     "UNIQUE (login)"
                 )
@@ -1296,7 +1299,7 @@
                             <?php echo __("(absolute or relative path)"); ?>
                         </span>
                     </label>
-                    <input type="text" name="database" value="<?php posted("database"); ?>" id="database">
+                    <input type="text" name="database" value="<?php posted("database"); ?>" id="database" required>
                 </p>
                 <aside id="db_aside_pgsql" class="not-sqlite not-mysql">
                     <?php echo __("Make sure your PostgreSQL database uses UTF-8 encoding."); ?>
@@ -1314,11 +1317,11 @@
                 <h1><?php echo __("Website Setup"); ?></h1>
                 <p id="url_field">
                     <label for="url"><?php echo __("Chyrp URL"); ?></label>
-                    <input type="url" name="url" value="<?php posted("url", $url); ?>" id="url">
+                    <input type="url" name="url" value="<?php posted("url", $url); ?>" id="url" required>
                 </p>
                 <p id="name_field">
                     <label for="name"><?php echo __("Site Name"); ?></label>
-                    <input type="text" name="name" value="<?php posted("name", __("My Awesome Site")); ?>" id="name">
+                    <input type="text" name="name" value="<?php posted("name", __("My Awesome Site")); ?>" id="name" required>
                 </p>
                 <p id="description_field">
                     <label for="description"><?php echo __("Description"); ?></label>
@@ -1347,19 +1350,19 @@
                 <h1><?php echo __("Admin Account"); ?></h1>
                 <p id="login_field">
                     <label for="login"><?php echo __("Username"); ?></label>
-                    <input type="text" name="login" value="<?php posted("login", "Admin"); ?>" id="login" maxlength="64">
+                    <input type="text" name="login" value="<?php posted("login", "Admin"); ?>" id="login" maxlength="64" required>
                 </p>
                 <p id="password1_field">
                     <label for="password1"><?php echo __("Password"); ?></label>
-                    <input type="password" name="password1" value="<?php posted("password1"); ?>" id="password1" maxlength="128">
+                    <input type="password" name="password1" value="<?php posted("password1"); ?>" id="password1" maxlength="128" required>
                 </p>
                 <p id="password2_field">
                     <label for="password2"><?php echo __("Confirm Password"); ?></label>
-                    <input type="password" name="password2" value="<?php posted("password2"); ?>" id="password2" maxlength="128">
+                    <input type="password" name="password2" value="<?php posted("password2"); ?>" id="password2" maxlength="128" required>
                 </p>
                 <p id="email_field">
                     <label for="email"><?php echo __("Email Address"); ?></label>
-                    <input type="email" name="email" value="<?php posted("email"); ?>" id="email" maxlength="128">
+                    <input type="email" name="email" value="<?php posted("email"); ?>" id="email" maxlength="128" required>
                 </p>
                 <button type="submit" name="install" value="yes"><?php echo __("Install me!"); ?></button>
             </form>
