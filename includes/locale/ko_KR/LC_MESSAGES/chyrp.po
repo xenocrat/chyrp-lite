@@ -1519,7 +1519,7 @@ msgstr "업로드 삭제"
 msgid "Manage Caches"
 msgstr "캐시 관리"
 
-#: includes/model/Page.php:556 includes/model/Post.php:1126
+#: includes/model/Page.php:556 includes/model/Post.php:1118
 msgid "[Guest]"
 msgstr "[손님]"
 

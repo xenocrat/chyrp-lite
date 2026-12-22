@@ -1539,7 +1539,7 @@ msgstr "Uploads verwijderen"
 msgid "Manage Caches"
 msgstr "Caches beheren"
 
-#: includes/model/Page.php:556 includes/model/Post.php:1126
+#: includes/model/Page.php:556 includes/model/Post.php:1118
 msgid "[Guest]"
 msgstr "[Gast]"
 
