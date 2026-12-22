@@ -490,11 +490,13 @@
                 ) or
                 (
                     $user->group->can("delete_own_post") and
+                    logged_in() and
                     $this->user_id == $user->id
                 ) or
                 (
                     $this->status == self::STATUS_DRAFT and
                     $user->group->can("delete_own_draft") and
+                    logged_in() and
                     $this->user_id == $user->id
                 )
             );
@@ -522,11 +524,13 @@
                 ) or
                 (
                     $user->group->can("edit_own_post") and
+                    logged_in() and
                     $this->user_id == $user->id
                 ) or
                 (
                     $this->status == self::STATUS_DRAFT and
                     $user->group->can("edit_own_draft") and
+                    logged_in() and
                     $this->user_id == $user->id
                 )
             );
@@ -546,25 +550,32 @@
                 return true;
 
             # Can they edit drafts?
-            if ($visitor->group->can("edit_draft") and
+            if (
+                $visitor->group->can("edit_draft") and
                 $sql->count(
                     tables:"posts",
                     conds:array("status" => self::STATUS_DRAFT)
                 )
-            )
+            ) {
                 return true;
+            }
 
             # Can they edit their own posts, and do they have any?
-            if ($visitor->group->can("edit_own_post") and
+            if (
+                $visitor->group->can("edit_own_post") and
+                logged_in() and
                 $sql->count(
                     tables:"posts",
                     conds:array("user_id" => $visitor->id)
                 )
-            )
+            ) {
                 return true;
+            }
 
             # Can they edit their own drafts, and do they have any?
-            if ($visitor->group->can("edit_own_draft") and
+            if (
+                $visitor->group->can("edit_own_draft") and
+                logged_in() and
                 $sql->count(
                     tables:"posts",
                     conds:array(
@@ -572,8 +583,9 @@
                         "user_id" => $visitor->id
                     )
                 )
-            )
+            ) {
                 return true;
+            }
 
             return false;
         }
@@ -592,25 +604,32 @@
                 return true;
 
             # Can they delete drafts?
-            if ($visitor->group->can("delete_draft") and
+            if (
+                $visitor->group->can("delete_draft") and
                 $sql->count(
                     tables:"posts",
                     conds:array("status" => self::STATUS_DRAFT)
                 )
-            )
+            ) {
                 return true;
+            }
 
             # Can they delete their own posts, and do they have any?
-            if ($visitor->group->can("delete_own_post") and
+            if (
+                $visitor->group->can("delete_own_post") and
+                logged_in() and
                 $sql->count(
                     tables:"posts",
                     conds:array("user_id" => $visitor->id)
                 )
-            )
+            ) {
                 return true;
+            }
 
             # Can they delete their own drafts, and do they have any?
-            if ($visitor->group->can("delete_own_draft") and
+            if (
+                $visitor->group->can("delete_own_draft") and
+                logged_in() and
                 $sql->count(
                     tables:"posts",
                     conds:array(
@@ -618,8 +637,9 @@
                         "user_id" => $visitor->id
                     )
                 )
-            )
+            ) {
                 return true;
+            }
 
             return false;
         }
