@@ -258,7 +258,7 @@
                     "id INTEGER PRIMARY KEY AUTO_INCREMENT",
                     "name  VARCHAR(128) NOT NULL",
                     "clean VARCHAR(128) NOT NULL UNIQUE",
-                    "show_on_home BOOLEAN DEFAULT '1'"
+                    "show_on_home BOOLEAN DEFAULT TRUE"
                 )
             );
         }
