@@ -14,15 +14,10 @@
      *
      * Parameters:
      *     $secure - Send the cookie only over HTTPS?
-     *     $logout - Destroy the session and generate a new ID?
      */
     function session(
-        $secure = null,
-        $logout = false
+        $secure = null
     ): void {
-        if ($logout)
-            session_destroy();
-
         if (session_status() != PHP_SESSION_NONE) {
             trigger_error(
                 __("Session cannot be started more than once."),
@@ -63,42 +58,54 @@
         session_name("ChyrpSession");
         session_start();
 
-        if ($logout) {
-            header_remove("Set-Cookie");
-            session_regenerate_id();
-            header('Clear-Site-Data: "cache", "storage"');
-        } else {
-            if (isset($_COOKIE['ChyrpSession'])) {
-                $cookie_sent = false;
+        if (!ini_get("session.gc_probability")) {
+            if (random_int(1, 100) === 42) {
+                if (DEBUG)
+                    error_log("SESSION gc");
 
-                # Check for an existing Set-Cookie header.
-                # A new cookie might be sent if: session.use_strict_mode
-                foreach (headers_list() as $header) {
-                    if (str_starts_with($header, "Set-Cookie:")) {
-                        $cookie_sent = true;
-                        break;
-                    }
-                }
-
-                # Refresh the cookie to prevent expiry.
-                if (!$cookie_sent) {
-                    setcookie(
-                        session_name(),
-                        session_id(),
-                        $options_cookie
-                    );
-                }
-            }
-
-            if (!ini_get("session.gc_probability")) {
-                if (random_int(1, 100) === 42) {
-                    if (DEBUG)
-                        error_log("SESSION gc");
-
-                    $handler->gc(COOKIE_LIFETIME);
-                }
+                $handler->gc(COOKIE_LIFETIME);
             }
         }
+
+        # Refresh an existing cookie to prevent expiry.
+        if (isset($_COOKIE['ChyrpSession'])) {
+            foreach (headers_list() as $header) {
+                # A new cookie might already have been set if:
+                # session.use_strict_mode = On
+                if (str_starts_with($header, "Set-Cookie:")) {
+                    return;
+                }
+            }
+
+            setcookie(
+                session_name(),
+                session_id(),
+                $options_cookie
+            );
+        }
+    }
+
+    /**
+     * Function: session_login
+     * Generates a new session ID when the <Visitor> logs in.
+     */
+    function session_login(
+    ): void {
+        header_remove("Set-Cookie");
+        session_regenerate_id();
+    }
+
+    /**
+     * Function: session_logout
+     * Destroys the session and generates a new ID when the <Visitor> logs out.
+     */
+    function session_logout(
+    ): void {
+        session_destroy();
+        session();
+        header_remove("Set-Cookie");
+        session_regenerate_id();
+        header('Clear-Site-Data: "cache", "storage"');
     }
 
     /**
