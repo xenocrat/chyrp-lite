@@ -1037,7 +1037,7 @@
                         "(".
                         "posts.status = '".self::STATUS_DRAFT."'".
                         " AND ".
-                        "posts.user_id = ".$visitor->group->id.
+                        "posts.user_id = ".$visitor->id.
                         ")";
                 }
             }
