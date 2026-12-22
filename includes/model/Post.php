@@ -851,7 +851,7 @@
                 $this->next = new self(
                     null,
                     array(
-                        "drafts" => ($this->status == self::STATUS_DRAFT),
+                        "drafts" => true,
                         "where" => array(
                             "created_at <" => $this->created_at
                         ),
@@ -878,7 +878,7 @@
                 $this->prev = new self(
                     null,
                     array(
-                        "drafts" => ($this->status == self::STATUS_DRAFT),
+                        "drafts" => true,
                         "where" => array(
                             "created_at >" => $this->created_at
                         ),
