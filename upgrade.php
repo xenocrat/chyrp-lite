@@ -1071,8 +1071,8 @@
             }
             h2 {
                 font-size: 1.5em;
-                font-weight: bold;
                 text-align: center;
+                font-weight: bold;
                 margin: 1rem 0rem;
             }
             h3 {
@@ -1101,6 +1101,166 @@
                 margin-bottom: 1rem;
                 margin-inline-start: 2rem;
                 list-style-position: outside;
+            }
+            label {
+                display: block;
+                font-weight: 600;
+            }
+            textarea {
+                display: block;
+                resize: vertical;
+            }
+            input,
+            select {
+                display: inline-block;
+            }
+            textarea[readonly],
+            input[readonly],
+            select[readonly] {
+                cursor: not-allowed;
+            }
+            input[type="checkbox"],
+            input[type="radio"] {
+                appearance: none;
+                box-sizing: border-box;
+                color: var(--chyrp-text-normal);
+                font: inherit;
+                font-size: 1.25rem;
+                position: relative;
+                top: 0.2em;
+                width: 1em;
+                height: 1em;
+                border-radius: 0em;
+                border: 1px solid var(--chyrp-border-grey);
+                background-color: var(--chyrp-fill-input);
+            }
+            input[type="radio"] {
+                border-radius: 50%;
+            }
+            select,
+            textarea,
+            input[type="text"],
+            input[type="email"],
+            input[type="url"],
+            input[type="tel"],
+            input[type="date"],
+            input[type="time"],
+            input[type="number"],
+            input[type="range"],
+            input[type="password"] {
+                box-sizing: border-box;
+                width: 100%;
+                margin: 0rem;
+                color: var(--chyrp-text-normal);
+                font: inherit;
+                font-size: 1.25em;
+                padding: 0.5rem;
+                border-radius: 0em;
+                border: 1px solid var(--chyrp-border-grey);
+                background-color: var(--chyrp-fill-input);
+            }
+            input[type="file"] {
+                box-sizing: border-box;
+                color: var(--chyrp-text-normal);
+                font: inherit;
+                font-size: 1.25rem;
+                padding: 1rem;
+                border-radius: 0em;
+                border: 1px solid var(--chyrp-border-grey);
+                background-color: var(--chyrp-fill-input);
+            }
+            select {
+                appearance: none;
+                padding-right: 1em;
+                background-image: url(admin/images/gadgets/select.svg);
+                background-size: 1rem;
+                background-position: center right 0.1em;
+                background-repeat: no-repeat;
+            }
+            input[type="checkbox"]:checked {
+                background-image: url(admin/images/gadgets/checkbox.svg);
+                background-size: 1rem;
+                background-position: center;
+                background-repeat: no-repeat;
+            }
+            input[type="radio"]:checked {
+                background-image: url(admin/images/gadgets/radio.svg);
+                background-size: 1rem;
+                background-position: center;
+                background-repeat: no-repeat;
+            }
+            input::placeholder {
+                color: var(--chyrp-winter-grey);
+                opacity: 1;
+            }
+            input::grammar-error,
+            textarea::grammar-error {
+                text-decoration: var(--chyrp-strong-blue) wavy underline;
+                text-underline-offset: 0.125em;
+            }
+            input::spelling-error,
+            textarea::spelling-error {
+                text-decoration: var(--chyrp-strong-red) wavy underline;
+                text-underline-offset: 0.125em;
+            }
+            input:invalid,
+            textarea:invalid {
+                border-color: var(--chyrp-strong-orange);
+            }
+            select:focus,
+            textarea:focus,
+            input[type="checkbox"]:focus,
+            input[type="text"]:focus,
+            input[type="email"]:focus,
+            input[type="url"]:focus,
+            input[type="tel"]:focus,
+            input[type="date"]:focus,
+            input[type="time"]:focus,
+            input[type="number"]:focus,
+            input[type="range"]:focus,
+            input[type="password"]:focus,
+            input[type="file"]:focus {
+                border-color: var(--chyrp-strong-blue);
+                outline: var(--chyrp-strong-blue) solid 2px;
+                outline-offset: -2px;
+            }
+            textarea.error,
+            input[type="checkbox"].error,
+            input[type="radio"].error,
+            input[type="text"].error,
+            input[type="email"].error,
+            input[type="url"].error,
+            input[type="tel"].error,
+            input[type="date"].error,
+            input[type="time"].error,
+            input[type="number"].error,
+            input[type="range"].error,
+            input[type="password"].error,
+            input[type="file"].error {
+                background-color: var(--chyrp-fill-red);
+            }
+            textarea.error:focus,
+            input[type="checkbox"].error:focus,
+            input[type="radio"].error:focus,
+            input[type="text"].error:focus,
+            input[type="email"].error:focus,
+            input[type="url"].error:focus,
+            input[type="tel"].error:focus,
+            input[type="date"].error:focus,
+            input[type="time"].error:focus,
+            input[type="number"].error:focus,
+            input[type="range"].error:focus,
+            input[type="password"].error:focus,
+            input[type="file"].error:focus {
+                border: 1px solid var(--chyrp-strong-red);
+                outline-color: var(--chyrp-strong-red);
+            }
+            input[type="password"].strong {
+                background-color: var(--chyrp-fill-green);
+            }
+            input[type="password"].strong:focus {
+                border: 1px solid var(--chyrp-strong-green);
+                outline-color: var(--chyrp-strong-green);
             }
             pre {
                 font-family: "Cousine webfont", monospace;
@@ -1164,6 +1324,7 @@
             button {
                 box-sizing: border-box;
                 display: block;
+                clear: both;
                 font: inherit;
                 font-size: 1.25em;
                 text-align: center;
@@ -1271,62 +1432,91 @@
     #---------------------------------------------
 
     if (isset($_POST['upgrade']) and $_POST['upgrade'] == "yes") {
-        # Perform core upgrade tasks.
-        test_directories();
-        add_markdown();
-        add_homepage();
-        add_uploads_limit();
-        remove_trackbacking();
-        add_admin_per_page();
-        disable_importers();
-        add_export_content();
-        add_feed_format();
-        remove_captcha();
-        disable_recaptcha();
-        remove_feed_url();
-        remove_cookies_notification();
-        remove_ajax();
-        disable_simplemde();
-        add_search_pages();
-        fix_sqlite_post_pinned();
-        fix_post_updated();
-        mysql_utf8mb4();
-        add_import_content();
-        remove_xmlrpc();
-        add_monospace_font();
-        add_default_statuses();
-        rename_cacert_pem();
-        add_view_upload();
-        add_add_upload();
-        add_edit_upload();
-        add_delete_upload();
-        add_email_public();
-        add_user_activation();
-        add_manage_caches();
-        add_admin_group();
-        remove_routes();
-        add_view_for_group();
+        $authorized = false;
 
-        # Perform module upgrades.
-        foreach ($config->enabled_modules as $module) {
-            if (file_exists(MAIN_DIR.DIR."modules".DIR.$module.DIR."upgrades.php"))
-                require MAIN_DIR.DIR."modules".DIR.$module.DIR."upgrades.php";
+        if (empty($_POST['password'])) {
+            alert(__("Password cannot be blank."));
+        } else {
+            $results = $sql->select(
+                tables:"users",
+                fields:"password",
+                conds:array(
+                    "group_id" => $config->admin_group
+                )
+            )->fetchAll();
+
+            foreach ($results as $result) {
+                if (
+                    password_verify(
+                        $_POST['password'],
+                        $result["password"])
+                ) {
+                    $authorized = true;
+                }
+            }
+
+            if (!$authorized)
+                alert(__("Invalid password."));
         }
 
-        # Perform feather upgrades.
-        foreach ($config->enabled_feathers as $feather) {
-            if (file_exists(MAIN_DIR.DIR."feathers".DIR.$feather.DIR."upgrades.php"))
-                require MAIN_DIR.DIR."feathers".DIR.$feather.DIR."upgrades.php";
-        }
+        if (!alert()) {
+            # Perform core upgrade tasks.
+            test_directories();
+            add_markdown();
+            add_homepage();
+            add_uploads_limit();
+            remove_trackbacking();
+            add_admin_per_page();
+            disable_importers();
+            add_export_content();
+            add_feed_format();
+            remove_captcha();
+            disable_recaptcha();
+            remove_feed_url();
+            remove_cookies_notification();
+            remove_ajax();
+            disable_simplemde();
+            add_search_pages();
+            fix_sqlite_post_pinned();
+            fix_post_updated();
+            mysql_utf8mb4();
+            add_import_content();
+            remove_xmlrpc();
+            add_monospace_font();
+            add_default_statuses();
+            rename_cacert_pem();
+            add_view_upload();
+            add_add_upload();
+            add_edit_upload();
+            add_delete_upload();
+            add_email_public();
+            add_user_activation();
+            add_manage_caches();
+            add_admin_group();
+            remove_routes();
+            add_view_for_group();
 
-        # Clean up.
-        @unlink(INCLUDES_DIR.DIR."upgrading.lock");
-        @unlink(MAIN_DIR.DIR."Dockerfile");
-        @unlink(MAIN_DIR.DIR."docker-compose.yaml");
-        @unlink(MAIN_DIR.DIR."entrypoint.sh");
-        @unlink(MAIN_DIR.DIR.".gitignore");
-        @unlink(MAIN_DIR.DIR.".dockerignore");
-        $upgraded = true;
+            # Perform module upgrades.
+            foreach ($config->enabled_modules as $module) {
+                if (file_exists(MAIN_DIR.DIR."modules".DIR.$module.DIR."upgrades.php"))
+                    require MAIN_DIR.DIR."modules".DIR.$module.DIR."upgrades.php";
+            }
+
+            # Perform feather upgrades.
+            foreach ($config->enabled_feathers as $feather) {
+                if (file_exists(MAIN_DIR.DIR."feathers".DIR.$feather.DIR."upgrades.php"))
+                    require MAIN_DIR.DIR."feathers".DIR.$feather.DIR."upgrades.php";
+            }
+
+            # Clean up.
+            @unlink(INCLUDES_DIR.DIR."upgrading.lock");
+            @unlink(MAIN_DIR.DIR."Dockerfile");
+            @unlink(MAIN_DIR.DIR."docker-compose.yaml");
+            @unlink(MAIN_DIR.DIR."entrypoint.sh");
+            @unlink(MAIN_DIR.DIR.".gitignore");
+            @unlink(MAIN_DIR.DIR.".dockerignore");
+            $upgraded = true;
+        }
     }
 
     #---------------------------------------------
@@ -1344,8 +1534,11 @@
                 <li><?php echo __("<strong>Backup your database before proceeding!</strong>"); ?></li>
                 <li><?php echo __("Tell your users that your site is offline for maintenance."); ?></li>
             </ol>
-            <hr>
             <form action="upgrade.php" method="post">
+                <p id="password_field">
+                    <label for="password"><?php echo __("Administrator Password"); ?></label>
+                    <input type="password" name="password" value="" id="password" maxlength="128" required>
+                </p>
                 <button type="submit" name="upgrade" value="yes"><?php echo __("Upgrade me!"); ?></button>
             </form>
 <?php else: ?>
