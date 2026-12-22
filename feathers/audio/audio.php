@@ -85,6 +85,12 @@
                 isset($_FILES['captions']) and
                 upload_tester($_FILES['captions'])
             ) {
+                if (!Visitor::current()->group->can("add_upload"))
+                    show_403(
+                        __("Access Denied"),
+                        __("You do not have sufficient privileges to add uploads.")
+                    );
+
                 $captions = upload(
                     $_FILES['captions'],
                     array("vtt")
@@ -157,6 +163,12 @@
                 isset($_FILES['captions']) and
                 upload_tester($_FILES['captions'])
             ) {
+                if (!Visitor::current()->group->can("add_upload"))
+                    show_403(
+                        __("Access Denied"),
+                        __("You do not have sufficient privileges to add uploads.")
+                    );
+
                 $captions = upload(
                     $_FILES['captions'],
                     array("vtt")
