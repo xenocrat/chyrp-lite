@@ -205,7 +205,7 @@ Arguments:
 audio_player
 ------------
 Called from:
-	feathers/audio/audio.php on line 252
+	feathers/audio/audio.php on line 264
 
 Arguments:
 	$post
@@ -214,7 +214,7 @@ Arguments:
 video_player
 ------------
 Called from:
-	feathers/video/video.php on line 297
+	feathers/video/video.php on line 321
 
 Arguments:
 	$post
@@ -379,25 +379,25 @@ Called from:
 user_authenticating
 -------------------
 Called from:
-	includes/controller/Main.php on line 1049
+	includes/controller/Main.php on line 1054
 
 
 user_updating
 -------------
 Called from:
-	includes/controller/Main.php on line 1183
+	includes/controller/Main.php on line 1188
 
 
 user_resetting_password
 -----------------------
 Called from:
-	includes/controller/Main.php on line 1335
+	includes/controller/Main.php on line 1346
 
 
 feed_item
 ---------
 Called from:
-	includes/controller/Main.php on line 1486
+	includes/controller/Main.php on line 1497
 
 Arguments:
 	$post
@@ -413,7 +413,7 @@ Called from:
 webmention
 ----------
 Called from:
-	includes/helpers.php on line 2644
+	includes/helpers.php on line 2666
 
 Arguments:
 	$post
@@ -424,7 +424,7 @@ Arguments:
 before_delete_upload
 --------------------
 Called from:
-	includes/helpers.php on line 3510
+	includes/helpers.php on line 3532
 
 Arguments:
 	$filename
@@ -433,7 +433,7 @@ Arguments:
 delete_upload
 -------------
 Called from:
-	includes/helpers.php on line 3513
+	includes/helpers.php on line 3535
 
 Arguments:
 	$filename
@@ -442,19 +442,19 @@ Arguments:
 before_generate_captcha
 -----------------------
 Called from:
-	includes/helpers.php on line 3780
+	includes/helpers.php on line 3802
 
 
 before_check_captcha
 --------------------
 Called from:
-	includes/helpers.php on line 3801
+	includes/helpers.php on line 3823
 
 
 correspond_activate_account
 ---------------------------
 Called from:
-	includes/helpers.php on line 4189
+	includes/helpers.php on line 4217
 
 Arguments:
 	$user
@@ -464,7 +464,7 @@ Arguments:
 correspond_reset_password
 -------------------------
 Called from:
-	includes/helpers.php on line 4233
+	includes/helpers.php on line 4268
 
 Arguments:
 	$user
@@ -474,7 +474,7 @@ Arguments:
 correspond_acknowledge_user
 ---------------------------
 Called from:
-	includes/helpers.php on line 4272
+	includes/helpers.php on line 4307
 
 Arguments:
 	$user
@@ -484,7 +484,7 @@ Arguments:
 correspond_admin_activation
 ---------------------------
 Called from:
-	includes/helpers.php on line 4311
+	includes/helpers.php on line 4346
 
 Arguments:
 	$user
@@ -599,7 +599,7 @@ Arguments:
 user_logged_in
 --------------
 Called from:
-	includes/model/Visitor.php on line 90
+	includes/model/Visitor.php on line 91
 
 Arguments:
 	$user
@@ -608,7 +608,7 @@ Arguments:
 user_logged_out
 ---------------
 Called from:
-	includes/model/Visitor.php on line 105
+	includes/model/Visitor.php on line 106
 
 Arguments:
 	$user
@@ -1199,7 +1199,7 @@ Target:
 twig_context_main
 -----------------
 Called from:
-	includes/controller/Main.php on line 1609
+	includes/controller/Main.php on line 1620
 
 Target:
 	$this->context
@@ -1208,7 +1208,7 @@ Target:
 keyword_search
 --------------
 Called from:
-	includes/helpers.php on line 1493
+	includes/helpers.php on line 1515
 
 Target:
 	$search
@@ -1223,7 +1223,7 @@ Arguments:
 uploaded
 --------
 Called from:
-	includes/helpers.php on line 3194
+	includes/helpers.php on line 3216
 
 Target:
 	$upload_url
@@ -1235,7 +1235,7 @@ Arguments:
 send_mail
 ---------
 Called from:
-	includes/helpers.php on line 4166
+	includes/helpers.php on line 4188
 
 Target:
 	$function

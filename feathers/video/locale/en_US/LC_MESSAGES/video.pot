@@ -32,7 +32,7 @@ msgstr ""
 msgid "You did not select a video to upload."
 msgstr ""
 
-#: feathers/video/video.php:311
+#: feathers/video/video.php:335
 msgid "Your web browser does not support the <code>video</code> element."
 msgstr ""
 

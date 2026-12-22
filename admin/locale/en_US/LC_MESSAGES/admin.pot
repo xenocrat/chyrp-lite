@@ -580,7 +580,7 @@ msgstr ""
 #: admin/pages/delete_upload.twig:16
 #: admin/pages/delete_user.twig:49
 #: admin/partials/page_fields.twig:102
-#: admin/partials/post_fields.twig:240
+#: admin/partials/post_fields.twig:237
 msgid "Cancel"
 msgstr ""
 
@@ -1420,15 +1420,15 @@ msgstr ""
 
 #: admin/partials/page_fields.twig:92
 #: admin/partials/post_fields.twig:230
-#: admin/partials/post_fields.twig:246
+#: admin/partials/post_fields.twig:242
 msgid "Publish"
 msgstr ""
 
 #: admin/partials/page_fields.twig:95
 #: admin/partials/page_fields.twig:99
-#: admin/partials/post_fields.twig:233
-#: admin/partials/post_fields.twig:237
-#: admin/partials/post_fields.twig:250
+#: admin/partials/post_fields.twig:234
+#: admin/partials/post_fields.twig:246
+#: admin/partials/post_fields.twig:251
 msgid "Save"
 msgstr ""
 

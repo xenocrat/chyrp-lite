@@ -97,19 +97,19 @@ msgstr "Il percorso è stato avviato con un Controller non valido."
 #: includes/controller/Admin.php:3803 includes/controller/Admin.php:4192
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
-#: includes/controller/Ajax.php:298 includes/controller/Main.php:1376
-#: includes/download.php:14 includes/error.php:209 includes/helpers.php:2580
-#: includes/helpers.php:2587 includes/helpers.php:2594
-#: includes/helpers.php:2609 includes/helpers.php:2618
-#: includes/helpers.php:2632 includes/helpers.php:2639
-#: includes/helpers.php:3071 includes/helpers.php:3084
-#: includes/helpers.php:3090 includes/helpers.php:3096
-#: includes/helpers.php:3137 includes/helpers.php:3143
-#: includes/helpers.php:3149 includes/helpers.php:3316
-#: includes/helpers.php:3322 includes/helpers.php:3328
-#: includes/helpers.php:3334 includes/helpers.php:3339
-#: includes/helpers.php:3344 includes/helpers.php:3349
-#: includes/helpers.php:3356 includes/lib/ThumbnailFile.php:323
+#: includes/controller/Ajax.php:298 includes/controller/Main.php:1387
+#: includes/download.php:14 includes/error.php:209 includes/helpers.php:2602
+#: includes/helpers.php:2609 includes/helpers.php:2616
+#: includes/helpers.php:2631 includes/helpers.php:2640
+#: includes/helpers.php:2654 includes/helpers.php:2661
+#: includes/helpers.php:3093 includes/helpers.php:3106
+#: includes/helpers.php:3112 includes/helpers.php:3118
+#: includes/helpers.php:3159 includes/helpers.php:3165
+#: includes/helpers.php:3171 includes/helpers.php:3338
+#: includes/helpers.php:3344 includes/helpers.php:3350
+#: includes/helpers.php:3356 includes/helpers.php:3361
+#: includes/helpers.php:3366 includes/helpers.php:3371
+#: includes/helpers.php:3378 includes/lib/ThumbnailFile.php:323
 #: includes/lib/ThumbnailFile.php:354 includes/lib/ThumbnailFile.php:408
 #: includes/lib/ThumbnailFile.php:469 includes/thumbnail.php:15
 #: install.php:1237 upgrade.php:183 upgrade.php:200 upgrade.php:217
@@ -177,7 +177,7 @@ msgstr "Azione non valida."
 #: includes/controller/Ajax.php:236 includes/controller/Ajax.php:242
 #: includes/controller/Ajax.php:286 includes/controller/Ajax.php:292
 #: includes/controller/Ajax.php:382 includes/controller/Ajax.php:388
-#: includes/controller/Main.php:614 includes/helpers.php:3078
+#: includes/controller/Main.php:614 includes/helpers.php:3100
 msgid "Access Denied"
 msgstr "Accesso negato"
 
@@ -247,7 +247,7 @@ msgstr "Per poter scrivere un post, devi abilitare almeno una Feather."
 #: includes/controller/Admin.php:3625 includes/controller/Admin.php:3648
 #: includes/controller/Ajax.php:81 includes/controller/Ajax.php:124
 #: includes/controller/Ajax.php:193 includes/controller/Main.php:313
-#: includes/download.php:27 includes/download.php:35 includes/helpers.php:231
+#: includes/download.php:27 includes/download.php:35 includes/helpers.php:253
 #: includes/thumbnail.php:28 includes/thumbnail.php:39
 msgid "Not Found"
 msgstr "Non trovato"
@@ -273,8 +273,8 @@ msgstr "Feather non trovata."
 #: includes/controller/Ajax.php:110 includes/controller/Ajax.php:141
 #: includes/controller/Ajax.php:237 includes/controller/Ajax.php:287
 #: includes/controller/Ajax.php:383 includes/controller/Main.php:840
-#: includes/controller/Main.php:1037 includes/controller/Main.php:1135
-#: includes/controller/Main.php:1237 includes/controller/Main.php:1321
+#: includes/controller/Main.php:1042 includes/controller/Main.php:1140
+#: includes/controller/Main.php:1242 includes/controller/Main.php:1332
 msgid "Invalid authentication token."
 msgstr "Token di autenticazione non valido."
 
@@ -430,13 +430,13 @@ msgid "That username is already in use."
 msgstr "Il nome utente è già in uso."
 
 #: includes/controller/Admin.php:1105 includes/controller/Main.php:871
-#: includes/controller/Main.php:1326 install.php:894
+#: includes/controller/Main.php:1337 install.php:894
 msgid "Passwords cannot be blank."
 msgstr "La casella della Password non puó essere vuota."
 
 #: includes/controller/Admin.php:1112 includes/controller/Admin.php:1346
-#: includes/controller/Main.php:875 includes/controller/Main.php:1153
-#: includes/controller/Main.php:1330 install.php:811 install.php:896
+#: includes/controller/Main.php:875 includes/controller/Main.php:1158
+#: includes/controller/Main.php:1341 install.php:811 install.php:896
 msgid "Passwords do not match."
 msgstr "Le Password non corrispondono."
 
@@ -448,18 +448,18 @@ msgstr ""
 
 #: includes/controller/Admin.php:1124 includes/controller/Admin.php:1361
 #: includes/controller/Admin.php:3790 includes/controller/Main.php:881
-#: includes/controller/Main.php:1160 install.php:899
+#: includes/controller/Main.php:1165 install.php:899
 msgid "Email address cannot be blank."
 msgstr "La casella dell'indirizzo email non può essere vuota."
 
 #: includes/controller/Admin.php:1131 includes/controller/Admin.php:1368
 #: includes/controller/Admin.php:3797 includes/controller/Main.php:885
-#: includes/controller/Main.php:1164 install.php:901
+#: includes/controller/Main.php:1169 install.php:901
 msgid "Invalid email address."
 msgstr "Indirizzo email non valido."
 
 #: includes/controller/Admin.php:1138 includes/controller/Admin.php:1375
-#: includes/controller/Main.php:892 includes/controller/Main.php:1171
+#: includes/controller/Main.php:892 includes/controller/Main.php:1176
 msgid "Invalid website URL."
 msgstr "URL del sito web non valido."
 
@@ -499,7 +499,7 @@ msgstr "Utente non trovato."
 msgid "You do not have sufficient privileges to edit this user."
 msgstr "Non si dispone di privilegi sufficienti per modificare questo utente."
 
-#: includes/controller/Admin.php:1338 includes/controller/Main.php:1147
+#: includes/controller/Admin.php:1338 includes/controller/Main.php:1152
 msgid "Password not confirmed."
 msgstr "Password non confermata."
 
@@ -648,16 +648,16 @@ msgstr "File non trovato."
 msgid "You did not select anything to upload."
 msgstr "Non hai selezionato nulla da caricare."
 
-#: includes/controller/Admin.php:2260 includes/helpers.php:3072
+#: includes/controller/Admin.php:2260 includes/helpers.php:3094
 msgid "Uploaded file is of an unsupported type."
 msgstr "Il file caricato è di tipo non supportato."
 
-#: includes/controller/Admin.php:2279 includes/helpers.php:3079
+#: includes/controller/Admin.php:2279 includes/helpers.php:3101
 msgid "Only uploaded files are accepted."
 msgstr "Vengono accettati solo file giá caricati."
 
-#: includes/controller/Admin.php:2285 includes/helpers.php:3097
-#: includes/helpers.php:3150 includes/helpers.php:3340
+#: includes/controller/Admin.php:2285 includes/helpers.php:3119
+#: includes/helpers.php:3172 includes/helpers.php:3362
 msgid "Failed to write file to disk."
 msgstr "Impossibile scrivere il file su disco."
 
@@ -1026,7 +1026,7 @@ msgstr "Questo sito non consente la registrazione."
 msgid "You cannot register an account because you are already logged in."
 msgstr "Non è possibile registrare un account perché si è già registrati."
 
-#: includes/controller/Main.php:845 includes/controller/Main.php:1042
+#: includes/controller/Main.php:845 includes/controller/Main.php:1047
 msgid "Incorrect captcha response."
 msgstr "Risposta Captcha errata."
 
@@ -1034,7 +1034,7 @@ msgstr "Risposta Captcha errata."
 msgid "Please enter a username for your account."
 msgstr "Inserisci un nome utente per il tuo account."
 
-#: includes/controller/Main.php:918 includes/controller/Main.php:1348
+#: includes/controller/Main.php:918 includes/controller/Main.php:1359
 msgid "Please consider setting a stronger password for your account."
 msgstr ""
 "Si prega di considerare l'impostazione di una password più sicura per il tuo "
@@ -1044,7 +1044,7 @@ msgstr ""
 msgid "We have emailed you an activation link."
 msgstr "Ti é stato inviato un link per l'attivazione."
 
-#: includes/controller/Main.php:937 includes/controller/Main.php:1073
+#: includes/controller/Main.php:937 includes/controller/Main.php:1078
 msgid "The blog administrator must activate your account."
 msgstr "L'amministratore del blog deve attivare il tuo account."
 
@@ -1052,7 +1052,7 @@ msgstr "L'amministratore del blog deve attivare il tuo account."
 msgid "Your account has been created."
 msgstr "Il tuo account è stato creato."
 
-#: includes/controller/Main.php:957 includes/controller/Main.php:1012
+#: includes/controller/Main.php:957 includes/controller/Main.php:1017
 msgid "Your account is now active."
 msgstr "Il tuo account è ora attivo."
 
@@ -1064,89 +1064,89 @@ msgstr "Registrati"
 msgid "You cannot activate an account because you are already logged in."
 msgstr "Non è possibile attivare un account perché si è già registrati."
 
-#: includes/controller/Main.php:991 includes/controller/Main.php:999
-#: includes/controller/Main.php:1230 includes/controller/Main.php:1306
-#: includes/controller/Main.php:1314
+#: includes/controller/Main.php:991 includes/controller/Main.php:1004
+#: includes/controller/Main.php:1235 includes/controller/Main.php:1311
+#: includes/controller/Main.php:1325
 msgid "Please contact the blog administrator for help with your account."
 msgstr ""
 "Contatta l'amministratore del Blog per avere assistenza sul tuo account."
 
-#: includes/controller/Main.php:1005
+#: includes/controller/Main.php:1010
 msgid "Your account has already been activated."
 msgstr "Il tuo account è già stato attivato."
 
-#: includes/controller/Main.php:1030
+#: includes/controller/Main.php:1035
 msgid "You are already logged in."
 msgstr "Hai già effettuato l’accesso."
 
-#: includes/controller/Main.php:1053
+#: includes/controller/Main.php:1058
 msgid "Incorrect username and/or password."
 msgstr "Nome utente e/o password errati."
 
-#: includes/controller/Main.php:1065
+#: includes/controller/Main.php:1070
 msgid "You must activate your account before you log in."
 msgstr "Si deve attivare un tuo account prima di poter accedere."
 
-#: includes/controller/Main.php:1084
+#: includes/controller/Main.php:1089
 msgid "Logged in."
 msgstr "L'accesso é stato effettuato."
 
-#: includes/controller/Main.php:1093 includes/error.php:285
+#: includes/controller/Main.php:1098 includes/error.php:285
 msgid "Log in"
 msgstr "Accedi"
 
-#: includes/controller/Main.php:1105
+#: includes/controller/Main.php:1110
 msgid "You aren't logged in."
 msgstr "Non hai effettuato l'accesso."
 
-#: includes/controller/Main.php:1112
+#: includes/controller/Main.php:1117
 msgid "Logged out."
 msgstr "Disconnesso."
 
-#: includes/controller/Main.php:1128
+#: includes/controller/Main.php:1133
 msgid "You must be logged in to access user controls."
 msgstr "È necessario effettuare l'accesso per accedere ai controlli utente."
 
-#: includes/controller/Main.php:1187
+#: includes/controller/Main.php:1192
 msgid "Incorrect password."
 msgstr "Password non corretta."
 
-#: includes/controller/Main.php:1201 includes/controller/Main.php:1352
+#: includes/controller/Main.php:1206 includes/controller/Main.php:1363
 msgid "Your profile has been updated."
 msgstr "Il tuo profilo è stato aggiornato."
 
-#: includes/controller/Main.php:1210
+#: includes/controller/Main.php:1215
 msgid "Controls"
 msgstr "Controlli"
 
-#: includes/controller/Main.php:1224 includes/controller/Main.php:1278
+#: includes/controller/Main.php:1229 includes/controller/Main.php:1283
 msgid "You cannot reset your password because you are already logged in."
 msgstr ""
 "Non è possibile reimpostare la password perché l'accesso al sito è stato già "
 "effettuato."
 
-#: includes/controller/Main.php:1242
+#: includes/controller/Main.php:1247
 msgid "Please enter your username."
 msgstr "Per favore, inserire il tuo nome utente."
 
-#: includes/controller/Main.php:1254
+#: includes/controller/Main.php:1259
 msgid "We have emailed you a password reset link."
 msgstr ""
 "Ti abbiamo inviato via email un link per la reimpostazione della password."
 
-#: includes/controller/Main.php:1263
+#: includes/controller/Main.php:1268
 msgid "Lost password"
 msgstr "Password dimenticata"
 
-#: includes/controller/Main.php:1295
+#: includes/controller/Main.php:1300
 msgid "The link has expired. Please try again."
 msgstr "Il collegamento è scaduto. Riprova."
 
-#: includes/controller/Main.php:1364
+#: includes/controller/Main.php:1375
 msgid "Reset password"
 msgstr "Ripristina password"
 
-#: includes/controller/Main.php:1377 includes/helpers.php:2581
+#: includes/controller/Main.php:1388 includes/helpers.php:2603
 msgid "Webmention support is disabled for this site."
 msgstr "Il supporto di Webmention è disabilitato per questo sito."
 
@@ -1167,88 +1167,88 @@ msgstr "Backtrace"
 msgid "Go back"
 msgstr "Torna indietro"
 
-#: includes/helpers.php:28
+#: includes/helpers.php:23
 msgid "Session cannot be started more than once."
 msgstr "Impossibile iniziare la sessione più di una volta."
 
-#: includes/helpers.php:204
+#: includes/helpers.php:226
 msgid "Forbidden"
 msgstr "Negato"
 
-#: includes/helpers.php:205
+#: includes/helpers.php:227
 msgid "You do not have permission to access this resource."
 msgstr "Non si dispone dell'autorizzazione per accedere a questa risorsa."
 
-#: includes/helpers.php:232
+#: includes/helpers.php:254
 msgid "The requested resource was not found."
 msgstr "La risorsa richiesta non è stata trovata."
 
-#: includes/helpers.php:2588
+#: includes/helpers.php:2610
 msgid "The URL for your page is not valid."
 msgstr "L'URL della tua pagina non è valido."
 
-#: includes/helpers.php:2595
+#: includes/helpers.php:2617
 msgid "The URL for our page is not valid."
 msgstr "L'URL della nostra pagina non è valido."
 
-#: includes/helpers.php:2610
+#: includes/helpers.php:2632
 msgid "The source and target URLs cannot be the same."
 msgstr "Gli URL di origine e di destinazione non possono essere gli stessi."
 
-#: includes/helpers.php:2619
+#: includes/helpers.php:2641
 msgid "We have not published at that URL."
 msgstr "L'URL non è stato pubblicato sul nostro sito."
 
-#: includes/helpers.php:2633
+#: includes/helpers.php:2655
 msgid "You have not published at that URL."
 msgstr "L'URL non è stato pubblicato."
 
-#: includes/helpers.php:2640
+#: includes/helpers.php:2662
 msgid "Your page does not link to our page."
 msgstr "La tua pagina non si collega alla nostra pagina."
 
-#: includes/helpers.php:2844
+#: includes/helpers.php:2866
 msgid "Please create the uploads directory."
 msgstr "Si prega di creare la directory per il caricamento dati."
 
-#: includes/helpers.php:2846
+#: includes/helpers.php:2868
 msgid "Please make the uploads directory writable."
 msgstr "Si prega di rendere la directory per il caricamento dati scrivibile."
 
-#: includes/helpers.php:2868
+#: includes/helpers.php:2890
 #, php-format
 msgid "%s module is missing."
 msgstr "Modulo %s mancante."
 
-#: includes/helpers.php:2881
+#: includes/helpers.php:2903
 #, php-format
 msgid "%s module is damaged."
 msgstr "Il modulo %s è danneggiato."
 
-#: includes/helpers.php:2900
+#: includes/helpers.php:2922
 #, php-format
 msgid "%s feather is missing."
 msgstr "%s Feather mancante."
 
-#: includes/helpers.php:2913
+#: includes/helpers.php:2935
 #, php-format
 msgid "%s feather is damaged."
 msgstr "Feather %s è danneggiata."
 
-#: includes/helpers.php:2991 includes/helpers.php:3017
+#: includes/helpers.php:3013 includes/helpers.php:3039
 #, php-format
 msgid "Execution of %s has been canceled."
 msgstr "L'esecuzione di %s è stata annullata."
 
-#: includes/helpers.php:3085 includes/helpers.php:3138
+#: includes/helpers.php:3107 includes/helpers.php:3160
 msgid "Upload path does not exist."
 msgstr "Il percorso di caricamento non esiste."
 
-#: includes/helpers.php:3091 includes/helpers.php:3144
+#: includes/helpers.php:3113 includes/helpers.php:3166
 msgid "Upload path is not writable."
 msgstr "Il percorso di caricamento non è scrivibile."
 
-#: includes/helpers.php:3317
+#: includes/helpers.php:3339
 msgid ""
 "The uploaded file exceeds the <code>upload_max_filesize</code> directive in "
 "php.ini."
@@ -1256,7 +1256,7 @@ msgstr ""
 "Il file caricato supera la <code>upload_max_filesize</code> direttiva in "
 "php.ini."
 
-#: includes/helpers.php:3323
+#: includes/helpers.php:3345
 msgid ""
 "The uploaded file exceeds the <code>MAX_FILE_SIZE</code> directive in the "
 "HTML form."
@@ -1264,24 +1264,24 @@ msgstr ""
 "Il file caricato supera la direttiva <code>MAX_FILE_SIZE</code> nel modulo "
 "HTML."
 
-#: includes/helpers.php:3329
+#: includes/helpers.php:3351
 msgid "The uploaded file was only partially uploaded."
 msgstr "File caricato parzialmente."
 
-#: includes/helpers.php:3335
+#: includes/helpers.php:3357
 msgid "Missing a temporary folder."
 msgstr "Manca una cartella temporanea."
 
-#: includes/helpers.php:3345
+#: includes/helpers.php:3367
 msgid "File upload was stopped by a PHP extension."
 msgstr "Il caricamento dei file è stato interrotto da un'estensione PHP."
 
-#: includes/helpers.php:3350
+#: includes/helpers.php:3372
 #, php-format
 msgid "File upload failed with error %d."
 msgstr "Caricamento file non riuscito con errore %d."
 
-#: includes/helpers.php:3357
+#: includes/helpers.php:3379
 #, php-format
 msgid ""
 "The uploaded file exceeds the maximum size of %d Megabytes allowed by this "
@@ -1290,78 +1290,78 @@ msgstr ""
 "Il file caricato supera la dimensione massima di %d megabyte consentiti da "
 "questo sito."
 
-#: includes/helpers.php:3965
+#: includes/helpers.php:3987
 #, php-format
 msgid "JSON encoding error: %s"
 msgstr "Errore di codifica JSON: %s"
 
-#: includes/helpers.php:3995
+#: includes/helpers.php:4017
 #, php-format
 msgid "JSON decoding error: %s"
 msgstr "Errore di decodifica JSON: %s"
 
-#: includes/helpers.php:4086
+#: includes/helpers.php:4108
 msgid "Failed to create Zip archive."
 msgstr "Impossibile creare l'archivio Zip."
 
-#: includes/helpers.php:4197
+#: includes/helpers.php:4225
 #, php-format
 msgid "Activate your account at %s"
 msgstr "Attiva il tuo account %s"
 
-#: includes/helpers.php:4199 includes/helpers.php:4243
-#: includes/helpers.php:4282
+#: includes/helpers.php:4227 includes/helpers.php:4278
+#: includes/helpers.php:4317
 #, php-format
 msgid "Hello, %s."
 msgstr "Ciao, %s."
 
-#: includes/helpers.php:4202 includes/helpers.php:4285
+#: includes/helpers.php:4230 includes/helpers.php:4320
 msgid "You are receiving this message because you registered a new account."
 msgstr "Si riceve questo messaggio perché è stato registrato un nuovo account."
 
-#: includes/helpers.php:4205
+#: includes/helpers.php:4233
 msgid "Visit this link to activate your account:"
 msgstr "Visita questo link per attivare il tuo account:"
 
-#: includes/helpers.php:4241
+#: includes/helpers.php:4276
 #, php-format
 msgid "Reset your password at %s"
 msgstr "Reimpostare la password per %s"
 
-#: includes/helpers.php:4246
+#: includes/helpers.php:4281
 msgid "You are receiving this message because you requested a new password."
 msgstr ""
 "Si riceve questo messaggio perché è stata richiesta una nuova password."
 
-#: includes/helpers.php:4249
+#: includes/helpers.php:4284
 msgid "Visit this link to reset your password:"
 msgstr "Visita questo link per reimpostare la password:"
 
-#: includes/helpers.php:4280
+#: includes/helpers.php:4315
 #, php-format
 msgid "Welcome to %s"
 msgstr "Benvenuto su %s"
 
-#: includes/helpers.php:4288
+#: includes/helpers.php:4323
 msgid "Visit this link to log in:"
 msgstr "Visita questo link per accedere:"
 
-#: includes/helpers.php:4319
+#: includes/helpers.php:4354
 #, php-format
 msgid "New user at %s"
 msgstr "Nuovo utente a %s"
 
-#: includes/helpers.php:4321
+#: includes/helpers.php:4356
 msgid "Hello, administrator."
 msgstr "Salve, amministratore."
 
-#: includes/helpers.php:4324
+#: includes/helpers.php:4359
 msgid ""
 "You are receiving this message because a new user account was registered."
 msgstr ""
 "Ricevi questo messaggio perché è stato registrato un nuovo account utente."
 
-#: includes/helpers.php:4327
+#: includes/helpers.php:4362
 msgid "Visit this link to activate the user account:"
 msgstr "Visita questo link per attivare l'account utente:"
 
@@ -1719,7 +1719,7 @@ msgstr "Installami!"
 msgid "Installation Complete"
 msgstr "Installazione completata"
 
-#: install.php:1368 upgrade.php:1353
+#: install.php:1368 upgrade.php:1546
 msgid "What now?"
 msgstr "E adesso?"
 
@@ -1731,7 +1731,7 @@ msgstr "Elimina <em>install.php</em>, non ne avrai più bisogno."
 msgid "Log in to your site and configure things to your liking."
 msgstr "Accedi al tuo sito e configura a tuo piacimento."
 
-#: install.php:1374 upgrade.php:1360
+#: install.php:1374 upgrade.php:1553
 msgid "Take me to my site!"
 msgstr "Guidami al mio sito!"
 
@@ -1739,38 +1739,50 @@ msgstr "Guidami al mio sito!"
 msgid "Chyrp Lite Upgrader"
 msgstr "Chyrp Lite Upgrader"
 
-#: upgrade.php:1341
+#: upgrade.php:1438
+msgid "Password cannot be blank."
+msgstr "La password non può essere vuota."
+
+#: upgrade.php:1459
+msgid "Invalid password."
+msgstr "Password non valida."
+
+#: upgrade.php:1531
 msgid "Halt!"
 msgstr "Stop!"
 
-#: upgrade.php:1342
+#: upgrade.php:1532
 msgid "Please take these precautionary measures before you upgrade:"
 msgstr "Si prega di seguire queste indicazioni prima di effettuare l'upgrade:"
 
-#: upgrade.php:1344
+#: upgrade.php:1534
 msgid "<strong>Backup your database before proceeding!</strong>"
 msgstr "<strong>Fare un backup del database prima di procedere!</strong>"
 
-#: upgrade.php:1345
+#: upgrade.php:1535
 msgid "Tell your users that your site is offline for maintenance."
 msgstr "Informa gli utenti che il sito è offline per la manutenzione."
 
-#: upgrade.php:1349
+#: upgrade.php:1539
+msgid "Administrator Password"
+msgstr "Password dell'amministratore"
+
+#: upgrade.php:1542
 msgid "Upgrade me!"
 msgstr "Aggiornami!"
 
-#: upgrade.php:1352
+#: upgrade.php:1545
 msgid "Upgrade Complete"
 msgstr "Aggiornamento completato"
 
-#: upgrade.php:1355
+#: upgrade.php:1548
 msgid "Take action to resolve any errors reported on this page."
 msgstr "Risolvere eventuali errori segnalati in questa pagina."
 
-#: upgrade.php:1356
+#: upgrade.php:1549
 msgid "Run this upgrader again if you need to."
 msgstr "Eseguire nuovamente questo Upgrader se necessario."
 
-#: upgrade.php:1357
+#: upgrade.php:1550
 msgid "Delete <em>upgrade.php</em> once you are finished upgrading."
 msgstr "Eliminare <em>upgrade.php</em> una volta terminato l'aggiornamento."

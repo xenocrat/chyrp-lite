@@ -1980,7 +1980,16 @@ Begins Chyrp's custom session storage whatnots.
 
 Parameters:
     $secure - Send the cookie only over HTTPS?
-    $logout - Destroy the session and generate a new ID?
+
+
+Function: session_login
+-----------------------
+Generates a new session ID when the <Visitor> logs in.
+
+
+Function: session_logout
+------------------------
+Destroys the session and generates a new ID when the <Visitor> logs out.
 
 
 Function: logged_in

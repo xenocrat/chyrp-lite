@@ -33,7 +33,7 @@ msgstr "Description"
 msgid "You did not select any audio to upload."
 msgstr "Vous n'avez sélectionné aucun fichier audio à télécharger."
 
-#: feathers/audio/audio.php:257
+#: feathers/audio/audio.php:269
 msgid "Your web browser does not support the <code>audio</code> element."
 msgstr "Votre navigateur ne supporte pas cet élément <code>audio</audio>."
 
