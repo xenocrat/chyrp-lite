@@ -61,7 +61,7 @@ msgstr "쿼리문"
 msgid "Parameters"
 msgstr "파라미터"
 
-#: includes/class/Query.php:202 includes/class/SQL.php:156 install.php:948
+#: includes/class/Query.php:202 includes/class/SQL.php:156 install.php:951
 #, php-format
 msgid "Database error: %s"
 msgstr "데이터베이스 오류: %s"
@@ -112,7 +112,7 @@ msgstr "경로가 잘못된 컨트롤러로 시작되었습니다."
 #: includes/helpers.php:3378 includes/lib/ThumbnailFile.php:323
 #: includes/lib/ThumbnailFile.php:354 includes/lib/ThumbnailFile.php:408
 #: includes/lib/ThumbnailFile.php:469 includes/thumbnail.php:15
-#: install.php:1237 upgrade.php:183 upgrade.php:200 upgrade.php:217
+#: install.php:1240 upgrade.php:183 upgrade.php:200 upgrade.php:217
 #: upgrade.php:234 upgrade.php:251 upgrade.php:272 upgrade.php:318
 #: upgrade.php:335 upgrade.php:356 upgrade.php:373 upgrade.php:390
 #: upgrade.php:407 upgrade.php:428 upgrade.php:445 upgrade.php:579
@@ -419,7 +419,7 @@ msgid "Please enter a username for the account."
 msgstr "계정의 사용자명을 입력하세요."
 
 #: includes/controller/Admin.php:1086 includes/controller/Admin.php:1292
-#: includes/controller/Main.php:857 install.php:891
+#: includes/controller/Main.php:857 install.php:894
 msgid "Invalid username."
 msgstr "유효하지 않은 아이디형식"
 
@@ -429,13 +429,13 @@ msgid "That username is already in use."
 msgstr "이미 사용 중인 이름입니다."
 
 #: includes/controller/Admin.php:1102 includes/controller/Main.php:871
-#: includes/controller/Main.php:1337 install.php:894
+#: includes/controller/Main.php:1337 install.php:897
 msgid "Passwords cannot be blank."
 msgstr "비밀번호는 비워둘 수 없습니다."
 
 #: includes/controller/Admin.php:1109 includes/controller/Admin.php:1343
 #: includes/controller/Main.php:875 includes/controller/Main.php:1158
-#: includes/controller/Main.php:1341 install.php:811 install.php:896
+#: includes/controller/Main.php:1341 install.php:811 install.php:899
 msgid "Passwords do not match."
 msgstr "비밀번호가 일치하지 않습니다."
 
@@ -445,13 +445,13 @@ msgstr "보안을 위하여 더욱 강력한 암호를 설정하는 것이 좋�
 
 #: includes/controller/Admin.php:1121 includes/controller/Admin.php:1358
 #: includes/controller/Admin.php:3787 includes/controller/Main.php:881
-#: includes/controller/Main.php:1165 install.php:899
+#: includes/controller/Main.php:1165 install.php:902
 msgid "Email address cannot be blank."
 msgstr "이메일 주소는 비워둘 수 없습니다."
 
 #: includes/controller/Admin.php:1128 includes/controller/Admin.php:1365
 #: includes/controller/Admin.php:3794 includes/controller/Main.php:885
-#: includes/controller/Main.php:1169 install.php:901
+#: includes/controller/Main.php:1169 install.php:904
 msgid "Invalid email address."
 msgstr "올바르지 않은 이메일 주소입니다."
 
@@ -1018,7 +1018,7 @@ msgstr "이미 로그인되어 있기 때문에 계정을 등록할 수 없습�
 msgid "Incorrect captcha response."
 msgstr "잘못된 보안 문자 응답입니다."
 
-#: includes/controller/Main.php:850 install.php:886
+#: includes/controller/Main.php:850 install.php:889
 msgid "Please enter a username for your account."
 msgstr "사용자명을 입력하세요."
 
@@ -1519,7 +1519,7 @@ msgstr "업로드 삭제"
 msgid "Manage Caches"
 msgstr "캐시 관리"
 
-#: includes/model/Page.php:556 includes/model/Post.php:1105
+#: includes/model/Page.php:556 includes/model/Post.php:1126
 msgid "[Guest]"
 msgstr "[손님]"
 
@@ -1542,39 +1542,39 @@ msgstr "<em>%s</em>에 쓰기 가능한 권한을 위하여 CHMOD 또는 CHOWN�
 msgid "Chyrp Lite Installer"
 msgstr "Chyrp 라이트 설치 도구"
 
-#: install.php:869
+#: install.php:872
 msgid "Database cannot be blank."
 msgstr "데이터베이스는 비워 둘 수 없습니다."
 
-#: install.php:872
+#: install.php:875
 msgid "Chyrp URL cannot be blank."
 msgstr "Chyrp URL은 비워둘 수 없습니다."
 
-#: install.php:874
+#: install.php:877
 msgid "Invalid Chyrp URL."
 msgstr "올바르지 않은 Chyrp URL입니다."
 
-#: install.php:877
+#: install.php:880
 msgid "Please enter a name for your website."
 msgstr "웹사이트의 이름을 입력하세요."
 
-#: install.php:880
+#: install.php:883
 msgid "Time zone cannot be blank."
 msgstr "시간대는 비워둘 수 없습니다."
 
-#: install.php:883
+#: install.php:886
 msgid "Language cannot be blank."
 msgstr "언어 설정은 비워둘 수 없습니다."
 
-#: install.php:907
+#: install.php:910
 msgid "Could not determine the absolute path to the database."
 msgstr "데이터베이스의 절대 경로를 결정할 수 없습니다."
 
-#: install.php:914
+#: install.php:917
 msgid "Please make the database writable by the server."
 msgstr "서버에서 데이터베이스를 쓰기 가능하게 만드십시오."
 
-#: install.php:1238 upgrade.php:184 upgrade.php:201 upgrade.php:218
+#: install.php:1241 upgrade.php:184 upgrade.php:201 upgrade.php:218
 #: upgrade.php:235 upgrade.php:252 upgrade.php:273 upgrade.php:319
 #: upgrade.php:336 upgrade.php:357 upgrade.php:374 upgrade.php:391
 #: upgrade.php:408 upgrade.php:429 upgrade.php:446 upgrade.php:580
@@ -1583,47 +1583,47 @@ msgstr "서버에서 데이터베이스를 쓰기 가능하게 만드십시오."
 msgid "Could not write the configuration file."
 msgstr "구성 파일을 쓸 수 없습니다."
 
-#: install.php:1262
+#: install.php:1265
 msgid "Database Setup"
 msgstr "데이터베이스 설정"
 
-#: install.php:1264
+#: install.php:1267
 msgid "Adapter"
 msgstr "어댑터"
 
-#: install.php:1278
+#: install.php:1281
 msgid "Host"
 msgstr "호스트"
 
-#: install.php:1282
+#: install.php:1285
 msgid "Port"
 msgstr "포트"
 
-#: install.php:1282 install.php:1311
+#: install.php:1285 install.php:1314
 msgid "(optional)"
 msgstr "(선택 사항)"
 
-#: install.php:1286 install.php:1349
+#: install.php:1289 install.php:1352
 msgid "Username"
 msgstr "사용자명"
 
-#: install.php:1290 install.php:1353
+#: install.php:1293 install.php:1356
 msgid "Password"
 msgstr "비밀번호"
 
-#: install.php:1294
+#: install.php:1297
 msgid "Database"
 msgstr "데이터베이스"
 
-#: install.php:1296
+#: install.php:1299
 msgid "(absolute or relative path)"
 msgstr "(상대 경로 또는 절대 경로)"
 
-#: install.php:1302
+#: install.php:1305
 msgid "Make sure your PostgreSQL database uses UTF-8 encoding."
 msgstr "PostgreSQL 데이터베이스가 UTF-8 인코딩을 사용하는지 확인하십시오."
 
-#: install.php:1305
+#: install.php:1308
 msgid ""
 "The collation <code>utf8mb4_general_ci</code> is recommended for your MySQL "
 "database."
@@ -1631,7 +1631,7 @@ msgstr ""
 "데이터 정렬 <code>utf8mb4_general_ci</code> 은 MySQL 데이터베이스에 권장됩니"
 "다."
 
-#: install.php:1308
+#: install.php:1311
 msgid ""
 "Be sure to put your SQLite database outside the document root directory, "
 "otherwise visitors will be able to download it."
@@ -1639,71 +1639,71 @@ msgstr ""
 "SQLite 데이터베이스를 문서 루트 디렉토리 밖에 두어야 하며, 그렇지 않으면 방"
 "문자가 다운로드할 수 있습니다."
 
-#: install.php:1311
+#: install.php:1314
 msgid "Table Prefix"
 msgstr "테이블 접두사"
 
-#: install.php:1314
+#: install.php:1317
 msgid "Website Setup"
 msgstr "웹사이트 설정"
 
-#: install.php:1316
+#: install.php:1319
 msgid "Chyrp URL"
 msgstr ""
 
-#: install.php:1320
+#: install.php:1323
 msgid "Site Name"
 msgstr "사이트명"
 
-#: install.php:1321
+#: install.php:1324
 msgid "My Awesome Site"
 msgstr "나의 멋진 사이트"
 
-#: install.php:1324
+#: install.php:1327
 msgid "Description"
 msgstr "설명"
 
-#: install.php:1328
+#: install.php:1331
 msgid "Time Zone"
 msgstr "시간대"
 
-#: install.php:1338
+#: install.php:1341
 msgid "Language"
 msgstr "언어"
 
-#: install.php:1347
+#: install.php:1350
 msgid "Admin Account"
 msgstr "관리자 계정"
 
-#: install.php:1357
+#: install.php:1360
 msgid "Confirm Password"
 msgstr "비밀번호 확인"
 
-#: install.php:1361
+#: install.php:1364
 msgid "Email Address"
 msgstr "이메일 주소"
 
-#: install.php:1364
+#: install.php:1367
 msgid "Install me!"
 msgstr "설치가 필요합니다."
 
-#: install.php:1367
+#: install.php:1370
 msgid "Installation Complete"
 msgstr "설치가 완료되었습니다"
 
-#: install.php:1368 upgrade.php:1546
+#: install.php:1371 upgrade.php:1546
 msgid "What now?"
 msgstr "이제 어떻게 할까?"
 
-#: install.php:1370
+#: install.php:1373
 msgid "Delete <em>install.php</em>, you won't need it anymore."
 msgstr "더 이상 필요하지 않은 경우 <em>install.php</em>를 삭제하세요."
 
-#: install.php:1371
+#: install.php:1374
 msgid "Log in to your site and configure things to your liking."
 msgstr "사이트에 로그인하고 원하는 대로 구성하세요."
 
-#: install.php:1374 upgrade.php:1553
+#: install.php:1377 upgrade.php:1553
 msgid "Take me to my site!"
 msgstr "사이트로 이동합니다."
 

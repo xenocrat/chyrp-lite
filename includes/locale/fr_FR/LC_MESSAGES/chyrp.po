@@ -62,7 +62,7 @@ msgstr "Chaîne de requête"
 msgid "Parameters"
 msgstr "Paramètres"
 
-#: includes/class/Query.php:202 includes/class/SQL.php:156 install.php:948
+#: includes/class/Query.php:202 includes/class/SQL.php:156 install.php:951
 #, php-format
 msgid "Database error: %s"
 msgstr "Erreur de la base de données: %s"
@@ -113,7 +113,7 @@ msgstr "La Route a été initialisée avec un Controller invalide."
 #: includes/helpers.php:3378 includes/lib/ThumbnailFile.php:323
 #: includes/lib/ThumbnailFile.php:354 includes/lib/ThumbnailFile.php:408
 #: includes/lib/ThumbnailFile.php:469 includes/thumbnail.php:15
-#: install.php:1237 upgrade.php:183 upgrade.php:200 upgrade.php:217
+#: install.php:1240 upgrade.php:183 upgrade.php:200 upgrade.php:217
 #: upgrade.php:234 upgrade.php:251 upgrade.php:272 upgrade.php:318
 #: upgrade.php:335 upgrade.php:356 upgrade.php:373 upgrade.php:390
 #: upgrade.php:407 upgrade.php:428 upgrade.php:445 upgrade.php:579
@@ -420,7 +420,7 @@ msgid "Please enter a username for the account."
 msgstr "Merci de saisir un nom d'utilisateur pour ce compte."
 
 #: includes/controller/Admin.php:1086 includes/controller/Admin.php:1292
-#: includes/controller/Main.php:857 install.php:891
+#: includes/controller/Main.php:857 install.php:894
 msgid "Invalid username."
 msgstr "Nom d’utilisateur invalide."
 
@@ -430,13 +430,13 @@ msgid "That username is already in use."
 msgstr "Ce nom d'utilisateur est déjà utilisé."
 
 #: includes/controller/Admin.php:1102 includes/controller/Main.php:871
-#: includes/controller/Main.php:1337 install.php:894
+#: includes/controller/Main.php:1337 install.php:897
 msgid "Passwords cannot be blank."
 msgstr "Le mot de passe ne peut pas être vide."
 
 #: includes/controller/Admin.php:1109 includes/controller/Admin.php:1343
 #: includes/controller/Main.php:875 includes/controller/Main.php:1158
-#: includes/controller/Main.php:1341 install.php:811 install.php:896
+#: includes/controller/Main.php:1341 install.php:811 install.php:899
 msgid "Passwords do not match."
 msgstr "Les mots de passe ne sont pas identiques."
 
@@ -446,13 +446,13 @@ msgstr "Merci d'utiliser un mot de passe solide pour cet utilisateur."
 
 #: includes/controller/Admin.php:1121 includes/controller/Admin.php:1358
 #: includes/controller/Admin.php:3787 includes/controller/Main.php:881
-#: includes/controller/Main.php:1165 install.php:899
+#: includes/controller/Main.php:1165 install.php:902
 msgid "Email address cannot be blank."
 msgstr "L'adresse de courriel ne peut pas être vide."
 
 #: includes/controller/Admin.php:1128 includes/controller/Admin.php:1365
 #: includes/controller/Admin.php:3794 includes/controller/Main.php:885
-#: includes/controller/Main.php:1169 install.php:901
+#: includes/controller/Main.php:1169 install.php:904
 msgid "Invalid email address."
 msgstr "Adresse de courriel invalide."
 
@@ -1032,7 +1032,7 @@ msgstr "Vous ne pouvez pas vous enregistrer car vous êtes déjà connecté."
 msgid "Incorrect captcha response."
 msgstr "Réponse au captcha incorrecte."
 
-#: includes/controller/Main.php:850 install.php:886
+#: includes/controller/Main.php:850 install.php:889
 msgid "Please enter a username for your account."
 msgstr "Merci de saisir un nom d'utilisateur pour ce compte."
 
@@ -1547,7 +1547,7 @@ msgstr "Supprimer les téléchargements"
 msgid "Manage Caches"
 msgstr "Gérer les caches"
 
-#: includes/model/Page.php:556 includes/model/Post.php:1105
+#: includes/model/Page.php:556 includes/model/Post.php:1126
 msgid "[Guest]"
 msgstr "[Invité]"
 
@@ -1572,40 +1572,40 @@ msgstr ""
 msgid "Chyrp Lite Installer"
 msgstr "Installateur de Chyrp Lite"
 
-#: install.php:869
+#: install.php:872
 msgid "Database cannot be blank."
 msgstr "La base de données ne peut être vide."
 
-#: install.php:872
+#: install.php:875
 msgid "Chyrp URL cannot be blank."
 msgstr "L'URL de Chyrp ne peut pas être vide."
 
-#: install.php:874
+#: install.php:877
 msgid "Invalid Chyrp URL."
 msgstr "URL de Chyrp invalide."
 
-#: install.php:877
+#: install.php:880
 msgid "Please enter a name for your website."
 msgstr "Merci de renseigner un nom pour ce site."
 
-#: install.php:880
+#: install.php:883
 msgid "Time zone cannot be blank."
 msgstr "La Time zone ne peut être laissée vide."
 
-#: install.php:883
+#: install.php:886
 msgid "Language cannot be blank."
 msgstr "Le choix de la langue ne peut être vide."
 
-#: install.php:907
+#: install.php:910
 msgid "Could not determine the absolute path to the database."
 msgstr "Le chemin d'accès absolu à la base de données ne peut être déterminé."
 
-#: install.php:914
+#: install.php:917
 msgid "Please make the database writable by the server."
 msgstr ""
 "Merci de donner les droits en écriture sur la base de données au serveur."
 
-#: install.php:1238 upgrade.php:184 upgrade.php:201 upgrade.php:218
+#: install.php:1241 upgrade.php:184 upgrade.php:201 upgrade.php:218
 #: upgrade.php:235 upgrade.php:252 upgrade.php:273 upgrade.php:319
 #: upgrade.php:336 upgrade.php:357 upgrade.php:374 upgrade.php:391
 #: upgrade.php:408 upgrade.php:429 upgrade.php:446 upgrade.php:580
@@ -1614,47 +1614,47 @@ msgstr ""
 msgid "Could not write the configuration file."
 msgstr "Impossible d'écrire dans le fichier de configuration."
 
-#: install.php:1262
+#: install.php:1265
 msgid "Database Setup"
 msgstr "Paramétrage de la base de données"
 
-#: install.php:1264
+#: install.php:1267
 msgid "Adapter"
 msgstr "Adaptateur"
 
-#: install.php:1278
+#: install.php:1281
 msgid "Host"
 msgstr "Hôte"
 
-#: install.php:1282
+#: install.php:1285
 msgid "Port"
 msgstr "Port"
 
-#: install.php:1282 install.php:1311
+#: install.php:1285 install.php:1314
 msgid "(optional)"
 msgstr "(optionnel)"
 
-#: install.php:1286 install.php:1349
+#: install.php:1289 install.php:1352
 msgid "Username"
 msgstr "Nom d'utilisateur"
 
-#: install.php:1290 install.php:1353
+#: install.php:1293 install.php:1356
 msgid "Password"
 msgstr "Mot de passe"
 
-#: install.php:1294
+#: install.php:1297
 msgid "Database"
 msgstr "Base de données"
 
-#: install.php:1296
+#: install.php:1299
 msgid "(absolute or relative path)"
 msgstr "(chemin relatif ou absolu)"
 
-#: install.php:1302
+#: install.php:1305
 msgid "Make sure your PostgreSQL database uses UTF-8 encoding."
 msgstr "Assurez-vous que la base de données PostgreSQL soit encodée en UTF-8."
 
-#: install.php:1305
+#: install.php:1308
 msgid ""
 "The collation <code>utf8mb4_general_ci</code> is recommended for your MySQL "
 "database."
@@ -1662,7 +1662,7 @@ msgstr ""
 "La collecte <code>utf8mb4_general_ci</code> est recommandée pour votre base "
 "de données MySQL."
 
-#: install.php:1308
+#: install.php:1311
 msgid ""
 "Be sure to put your SQLite database outside the document root directory, "
 "otherwise visitors will be able to download it."
@@ -1670,71 +1670,71 @@ msgstr ""
 "Assurez-vous que votre base de données SQLite soit bien en dehors du dossier "
 "racine, auquel cas les visiteurs seraient capables de la télécharger."
 
-#: install.php:1311
+#: install.php:1314
 msgid "Table Prefix"
 msgstr "Préfixe de table"
 
-#: install.php:1314
+#: install.php:1317
 msgid "Website Setup"
 msgstr "Paramétrage du site"
 
-#: install.php:1316
+#: install.php:1319
 msgid "Chyrp URL"
 msgstr "URL de Chyrp"
 
-#: install.php:1320
+#: install.php:1323
 msgid "Site Name"
 msgstr "Nom du site"
 
-#: install.php:1321
+#: install.php:1324
 msgid "My Awesome Site"
 msgstr "Mon site génial"
 
-#: install.php:1324
+#: install.php:1327
 msgid "Description"
 msgstr "Description"
 
-#: install.php:1328
+#: install.php:1331
 msgid "Time Zone"
 msgstr "Time Zone"
 
-#: install.php:1338
+#: install.php:1341
 msgid "Language"
 msgstr "Langue"
 
-#: install.php:1347
+#: install.php:1350
 msgid "Admin Account"
 msgstr "Compte Administrateur"
 
-#: install.php:1357
+#: install.php:1360
 msgid "Confirm Password"
 msgstr "Confirmer le mot de passe"
 
-#: install.php:1361
+#: install.php:1364
 msgid "Email Address"
 msgstr "Adresse de courriel"
 
-#: install.php:1364
+#: install.php:1367
 msgid "Install me!"
 msgstr "Installez-moi !"
 
-#: install.php:1367
+#: install.php:1370
 msgid "Installation Complete"
 msgstr "Installation terminée"
 
-#: install.php:1368 upgrade.php:1546
+#: install.php:1371 upgrade.php:1546
 msgid "What now?"
 msgstr "Que faire maintenant ?"
 
-#: install.php:1370
+#: install.php:1373
 msgid "Delete <em>install.php</em>, you won't need it anymore."
 msgstr "Supprimer <em>install.php</em>, vous n'en avez plus besoin."
 
-#: install.php:1371
+#: install.php:1374
 msgid "Log in to your site and configure things to your liking."
 msgstr "Connectez-vous à votre site et paramétrez le à votre convenance."
 
-#: install.php:1374 upgrade.php:1553
+#: install.php:1377 upgrade.php:1553
 msgid "Take me to my site!"
 msgstr "Amènes-moi vers le site !"
 

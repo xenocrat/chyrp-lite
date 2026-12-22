@@ -61,7 +61,7 @@ msgstr "Zoekstring"
 msgid "Parameters"
 msgstr "Parameters"
 
-#: includes/class/Query.php:202 includes/class/SQL.php:156 install.php:948
+#: includes/class/Query.php:202 includes/class/SQL.php:156 install.php:951
 #, php-format
 msgid "Database error: %s"
 msgstr "Database fout: %s"
@@ -112,7 +112,7 @@ msgstr "Route gestart met een ongeldige controller."
 #: includes/helpers.php:3378 includes/lib/ThumbnailFile.php:323
 #: includes/lib/ThumbnailFile.php:354 includes/lib/ThumbnailFile.php:408
 #: includes/lib/ThumbnailFile.php:469 includes/thumbnail.php:15
-#: install.php:1237 upgrade.php:183 upgrade.php:200 upgrade.php:217
+#: install.php:1240 upgrade.php:183 upgrade.php:200 upgrade.php:217
 #: upgrade.php:234 upgrade.php:251 upgrade.php:272 upgrade.php:318
 #: upgrade.php:335 upgrade.php:356 upgrade.php:373 upgrade.php:390
 #: upgrade.php:407 upgrade.php:428 upgrade.php:445 upgrade.php:579
@@ -420,7 +420,7 @@ msgid "Please enter a username for the account."
 msgstr "Vul alsjeblieft een gebruikersnaam in voor dit account."
 
 #: includes/controller/Admin.php:1086 includes/controller/Admin.php:1292
-#: includes/controller/Main.php:857 install.php:891
+#: includes/controller/Main.php:857 install.php:894
 msgid "Invalid username."
 msgstr "Ongeldige gebruikersnaam."
 
@@ -430,13 +430,13 @@ msgid "That username is already in use."
 msgstr "Deze gebruikersnaam is al in gebruik."
 
 #: includes/controller/Admin.php:1102 includes/controller/Main.php:871
-#: includes/controller/Main.php:1337 install.php:894
+#: includes/controller/Main.php:1337 install.php:897
 msgid "Passwords cannot be blank."
 msgstr "Wachtwoord mag niet leeg zijn."
 
 #: includes/controller/Admin.php:1109 includes/controller/Admin.php:1343
 #: includes/controller/Main.php:875 includes/controller/Main.php:1158
-#: includes/controller/Main.php:1341 install.php:811 install.php:896
+#: includes/controller/Main.php:1341 install.php:811 install.php:899
 msgid "Passwords do not match."
 msgstr "Wachtwoorden komen niet overeen."
 
@@ -446,13 +446,13 @@ msgstr "Bedenk een sterker wachtwoord voor deze gebruiker."
 
 #: includes/controller/Admin.php:1121 includes/controller/Admin.php:1358
 #: includes/controller/Admin.php:3787 includes/controller/Main.php:881
-#: includes/controller/Main.php:1165 install.php:899
+#: includes/controller/Main.php:1165 install.php:902
 msgid "Email address cannot be blank."
 msgstr "Emailadres mag niet leeg zijn."
 
 #: includes/controller/Admin.php:1128 includes/controller/Admin.php:1365
 #: includes/controller/Admin.php:3794 includes/controller/Main.php:885
-#: includes/controller/Main.php:1169 install.php:901
+#: includes/controller/Main.php:1169 install.php:904
 msgid "Invalid email address."
 msgstr "Ongeldig emailadres."
 
@@ -1026,7 +1026,7 @@ msgstr "Je kunt geen account registreren, want je bent al ingelogd."
 msgid "Incorrect captcha response."
 msgstr "Ongeldige Captcha reactie."
 
-#: includes/controller/Main.php:850 install.php:886
+#: includes/controller/Main.php:850 install.php:889
 msgid "Please enter a username for your account."
 msgstr "Geef alsjeblieft een gebruikersnaam in voor je account."
 
@@ -1539,7 +1539,7 @@ msgstr "Uploads verwijderen"
 msgid "Manage Caches"
 msgstr "Caches beheren"
 
-#: includes/model/Page.php:556 includes/model/Post.php:1105
+#: includes/model/Page.php:556 includes/model/Post.php:1126
 msgid "[Guest]"
 msgstr "[Gast]"
 
@@ -1564,39 +1564,39 @@ msgstr ""
 msgid "Chyrp Lite Installer"
 msgstr "Chyrp Lite installatieprogramma"
 
-#: install.php:869
+#: install.php:872
 msgid "Database cannot be blank."
 msgstr "Database kan niet leeg zijn."
 
-#: install.php:872
+#: install.php:875
 msgid "Chyrp URL cannot be blank."
 msgstr "Chyrp URL kan niet leeg zijn."
 
-#: install.php:874
+#: install.php:877
 msgid "Invalid Chyrp URL."
 msgstr "Ongeldige Chyrp URL."
 
-#: install.php:877
+#: install.php:880
 msgid "Please enter a name for your website."
 msgstr "Geef alsjeblieft een naam in voor je website."
 
-#: install.php:880
+#: install.php:883
 msgid "Time zone cannot be blank."
 msgstr "Tijdzone kan niet leeg zijn."
 
-#: install.php:883
+#: install.php:886
 msgid "Language cannot be blank."
 msgstr "Taal kan niet leeg zijn."
 
-#: install.php:907
+#: install.php:910
 msgid "Could not determine the absolute path to the database."
 msgstr "Kan het absolute pad naar de database niet bepalen."
 
-#: install.php:914
+#: install.php:917
 msgid "Please make the database writable by the server."
 msgstr "Maak de database alsjeblieft schrijfbaar voor de server."
 
-#: install.php:1238 upgrade.php:184 upgrade.php:201 upgrade.php:218
+#: install.php:1241 upgrade.php:184 upgrade.php:201 upgrade.php:218
 #: upgrade.php:235 upgrade.php:252 upgrade.php:273 upgrade.php:319
 #: upgrade.php:336 upgrade.php:357 upgrade.php:374 upgrade.php:391
 #: upgrade.php:408 upgrade.php:429 upgrade.php:446 upgrade.php:580
@@ -1605,48 +1605,48 @@ msgstr "Maak de database alsjeblieft schrijfbaar voor de server."
 msgid "Could not write the configuration file."
 msgstr "Kan het configuratiebestand niet schrijven."
 
-#: install.php:1262
+#: install.php:1265
 msgid "Database Setup"
 msgstr "Database Setup"
 
-#: install.php:1264
+#: install.php:1267
 msgid "Adapter"
 msgstr "Adapter"
 
-#: install.php:1278
+#: install.php:1281
 msgid "Host"
 msgstr "Hostnaam"
 
-#: install.php:1282
+#: install.php:1285
 msgid "Port"
 msgstr "Poort"
 
-#: install.php:1282 install.php:1311
+#: install.php:1285 install.php:1314
 msgid "(optional)"
 msgstr "(optioneel)"
 
-#: install.php:1286 install.php:1349
+#: install.php:1289 install.php:1352
 msgid "Username"
 msgstr "Gebruikersnaam"
 
-#: install.php:1290 install.php:1353
+#: install.php:1293 install.php:1356
 msgid "Password"
 msgstr "Wachtwoord"
 
-#: install.php:1294
+#: install.php:1297
 msgid "Database"
 msgstr "Datbasenaam"
 
-#: install.php:1296
+#: install.php:1299
 msgid "(absolute or relative path)"
 msgstr "(absoluut of relatief pad)"
 
-#: install.php:1302
+#: install.php:1305
 msgid "Make sure your PostgreSQL database uses UTF-8 encoding."
 msgstr ""
 "Verzeker jezelf ervan dat de PostgreSQL database UTF-8 codering gebruikt."
 
-#: install.php:1305
+#: install.php:1308
 msgid ""
 "The collation <code>utf8mb4_general_ci</code> is recommended for your MySQL "
 "database."
@@ -1654,7 +1654,7 @@ msgstr ""
 "De collatie <code>utf8mb4_general_ci</code> wordt aangeraden voor je MySQL "
 "database."
 
-#: install.php:1308
+#: install.php:1311
 msgid ""
 "Be sure to put your SQLite database outside the document root directory, "
 "otherwise visitors will be able to download it."
@@ -1662,71 +1662,71 @@ msgstr ""
 "Verzeker je ervan dat je SQLite database zich buiten de root map bevindt, "
 "anders kan iedereen hem downloaden."
 
-#: install.php:1311
+#: install.php:1314
 msgid "Table Prefix"
 msgstr "Tabel-prefix"
 
-#: install.php:1314
+#: install.php:1317
 msgid "Website Setup"
 msgstr "Website Setup"
 
-#: install.php:1316
+#: install.php:1319
 msgid "Chyrp URL"
 msgstr "Chyrp URL"
 
-#: install.php:1320
+#: install.php:1323
 msgid "Site Name"
 msgstr "Website naam"
 
-#: install.php:1321
+#: install.php:1324
 msgid "My Awesome Site"
 msgstr "Mijn gave website"
 
-#: install.php:1324
+#: install.php:1327
 msgid "Description"
 msgstr "Beschrijving"
 
-#: install.php:1328
+#: install.php:1331
 msgid "Time Zone"
 msgstr "Tijdzone"
 
-#: install.php:1338
+#: install.php:1341
 msgid "Language"
 msgstr "Taal"
 
-#: install.php:1347
+#: install.php:1350
 msgid "Admin Account"
 msgstr "Beheerders- account"
 
-#: install.php:1357
+#: install.php:1360
 msgid "Confirm Password"
 msgstr "Bevestig wachtwoord"
 
-#: install.php:1361
+#: install.php:1364
 msgid "Email Address"
 msgstr "Emailadres"
 
-#: install.php:1364
+#: install.php:1367
 msgid "Install me!"
 msgstr "Installeer me!"
 
-#: install.php:1367
+#: install.php:1370
 msgid "Installation Complete"
 msgstr "Installatie voltooid"
 
-#: install.php:1368 upgrade.php:1546
+#: install.php:1371 upgrade.php:1546
 msgid "What now?"
 msgstr "Wat nu?"
 
-#: install.php:1370
+#: install.php:1373
 msgid "Delete <em>install.php</em>, you won't need it anymore."
 msgstr "Verwijder <em>install.php</em>, je zult het niet meer nodig hebben."
 
-#: install.php:1371
+#: install.php:1374
 msgid "Log in to your site and configure things to your liking."
 msgstr "Login bij je website en maak de door jou gewenste aanpassingen."
 
-#: install.php:1374 upgrade.php:1553
+#: install.php:1377 upgrade.php:1553
 msgid "Take me to my site!"
 msgstr "Breng me naar mijn website!"
 

@@ -1397,7 +1397,7 @@ Target:
 title_from_excerpt
 ------------------
 Called from:
-	includes/model/Post.php on line 753
+	includes/model/Post.php on line 773
 
 Target:
 	$excerpt
@@ -1406,7 +1406,7 @@ Target:
 title
 -----
 Called from:
-	includes/model/Post.php on line 778
+	includes/model/Post.php on line 798
 
 Target:
 	$title
@@ -1418,7 +1418,7 @@ Arguments:
 excerpt
 -------
 Called from:
-	includes/model/Post.php on line 797
+	includes/model/Post.php on line 817
 
 Target:
 	$excerpt
@@ -1430,7 +1430,7 @@ Arguments:
 feed_content
 ------------
 Called from:
-	includes/model/Post.php on line 816
+	includes/model/Post.php on line 836
 
 Target:
 	$feed_content
@@ -1442,7 +1442,7 @@ Arguments:
 filter_post
 -----------
 Called from:
-	includes/model/Post.php on line 902
+	includes/model/Post.php on line 922
 
 Target:
 	$this
