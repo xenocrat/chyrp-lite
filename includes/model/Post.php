@@ -851,13 +851,9 @@
                 $this->next = new self(
                     null,
                     array(
+                        "drafts" => ($this->status == self::STATUS_DRAFT),
                         "where" => array(
-                            "created_at <" => $this->created_at,
-                            (
-                                $this->status == self::STATUS_DRAFT ?
-                                    self::statuses(array(self::STATUS_DRAFT)) :
-                                    self::statuses()
-                            )
+                            "created_at <" => $this->created_at
                         ),
                         "order" => "created_at DESC, id DESC"
                     )
@@ -882,13 +878,9 @@
                 $this->prev = new self(
                     null,
                     array(
+                        "drafts" => ($this->status == self::STATUS_DRAFT),
                         "where" => array(
-                            "created_at >" => $this->created_at,
-                            (
-                                $this->status == self::STATUS_DRAFT ?
-                                    self::statuses(array(self::STATUS_DRAFT)) :
-                                    self::statuses()
-                            )
+                            "created_at >" => $this->created_at
                         ),
                         "order" => "created_at ASC, id ASC"
                     )
