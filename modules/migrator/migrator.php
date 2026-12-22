@@ -186,14 +186,14 @@
 
                 if (empty($wordpress->post_type) or $wordpress->post_type == "post") {
                     $status_translate = array(
-                        "publish" => "public",
-                        "draft"   => "draft",
-                        "private" => "private",
-                        "static"  => "public",
-                        "object"  => "public",
-                        "inherit" => "public",
-                        "future"  => "draft",
-                        "pending" => "draft"
+                        "publish" => Post::STATUS_PUBLIC,
+                        "draft"   => Post::STATUS_DRAFT,
+                        "private" => Post::STATUS_PRIVATE,
+                        "static"  => Post::STATUS_PUBLIC,
+                        "object"  => Post::STATUS_PUBLIC,
+                        "inherit" => Post::STATUS_PUBLIC,
+                        "future"  => Post::STATUS_DRAFT,
+                        "pending" => Post::STATUS_DRAFT
                     );
 
                     $pinned = !isset($wordpress->is_sticky) ?
@@ -564,11 +564,11 @@
                 }
 
                 $status_translate = array(
-                    1 => "draft",
-                    2 => "private",
-                    3 => "draft",
-                    4 => "public",
-                    5 => "public"
+                    1 => Post::STATUS_DRAFT,
+                    2 => Post::STATUS_PRIVATE,
+                    3 => Post::STATUS_DRAFT,
+                    4 => Post::STATUS_PUBLIC,
+                    5 => Post::STATUS_PUBLIC
                 );
 
                 $clean = sanitize(
@@ -745,10 +745,10 @@
                 }
 
                 $status_translate = array(
-                    1 => "draft",
-                    2 => "public",
-                    3 => "draft",
-                    4 => "draft"
+                    1 => Post::STATUS_DRAFT,
+                    2 => Post::STATUS_PUBLIC,
+                    3 => Post::STATUS_DRAFT,
+                    4 => Post::STATUS_DRAFT
                 );
 
                 $clean = sanitize(
