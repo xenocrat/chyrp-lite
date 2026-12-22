@@ -1051,7 +1051,8 @@
                 ) {
                     $statuses[] = self::STATUS_DRAFT;
                 } elseif (
-                    $visitor->group->can("view_own_draft")
+                    $visitor->group->can("view_own_draft") and
+                    logged_in()
                 ) {
                     $chunk[] =
                         "(".
