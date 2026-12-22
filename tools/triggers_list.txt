@@ -299,13 +299,13 @@ Arguments:
 before_export
 -------------
 Called from:
-	includes/controller/Admin.php on line 2679
+	includes/controller/Admin.php on line 2676
 
 
 import_chyrp_group
 ------------------
 Called from:
-	includes/controller/Admin.php on line 3158
+	includes/controller/Admin.php on line 3155
 
 Arguments:
 	$group
@@ -314,7 +314,7 @@ Arguments:
 import_chyrp_user
 -----------------
 Called from:
-	includes/controller/Admin.php on line 3196
+	includes/controller/Admin.php on line 3193
 
 Arguments:
 	$user
@@ -323,7 +323,7 @@ Arguments:
 import_chyrp_post
 -----------------
 Called from:
-	includes/controller/Admin.php on line 3249
+	includes/controller/Admin.php on line 3246
 
 Arguments:
 	$entry
@@ -333,7 +333,7 @@ Arguments:
 import_chyrp_page
 -----------------
 Called from:
-	includes/controller/Admin.php on line 3298
+	includes/controller/Admin.php on line 3295
 
 Arguments:
 	$entry
@@ -343,7 +343,7 @@ Arguments:
 import
 ------
 Called from:
-	includes/controller/Admin.php on line 3302
+	includes/controller/Admin.php on line 3299
 
 Arguments:
 	$imports
@@ -352,13 +352,13 @@ Arguments:
 preview_theme_stopped
 ---------------------
 Called from:
-	includes/controller/Admin.php on line 3730
+	includes/controller/Admin.php on line 3727
 
 
 preview_theme_started
 ---------------------
 Called from:
-	includes/controller/Admin.php on line 3749
+	includes/controller/Admin.php on line 3746
 
 
 parse_route_main
@@ -1070,7 +1070,7 @@ Arguments:
 posts_export
 ------------
 Called from:
-	includes/controller/Admin.php on line 2798
+	includes/controller/Admin.php on line 2795
 
 Target:
 	$posts_atom
@@ -1082,7 +1082,7 @@ Arguments:
 pages_export
 ------------
 Called from:
-	includes/controller/Admin.php on line 2914
+	includes/controller/Admin.php on line 2911
 
 Target:
 	$pages_atom
@@ -1094,7 +1094,7 @@ Arguments:
 export
 ------
 Called from:
-	includes/controller/Admin.php on line 3004
+	includes/controller/Admin.php on line 3001
 
 Target:
 	$exports
@@ -1103,7 +1103,7 @@ Target:
 before_import
 -------------
 Called from:
-	includes/controller/Admin.php on line 3120
+	includes/controller/Admin.php on line 3117
 
 Target:
 	$imports
@@ -1112,7 +1112,7 @@ Target:
 write_nav
 ---------
 Called from:
-	includes/controller/Admin.php on line 4287
+	includes/controller/Admin.php on line 4284
 
 Target:
 	$write
@@ -1121,7 +1121,7 @@ Target:
 manage_nav
 ----------
 Called from:
-	includes/controller/Admin.php on line 4380
+	includes/controller/Admin.php on line 4377
 
 Target:
 	$manage
@@ -1130,7 +1130,7 @@ Target:
 settings_nav
 ------------
 Called from:
-	includes/controller/Admin.php on line 4410
+	includes/controller/Admin.php on line 4407
 
 Target:
 	$settings
@@ -1139,7 +1139,7 @@ Target:
 extend_nav
 ----------
 Called from:
-	includes/controller/Admin.php on line 4433
+	includes/controller/Admin.php on line 4430
 
 Target:
 	$extend
@@ -1148,7 +1148,7 @@ Target:
 twig_context_admin
 ------------------
 Called from:
-	includes/controller/Admin.php on line 4529
+	includes/controller/Admin.php on line 4526
 
 Target:
 	$this->context

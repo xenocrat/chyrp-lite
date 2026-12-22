@@ -596,7 +596,7 @@ msgstr "Verwijder!"
 #: admin/pages/delete_cache.twig:16 admin/pages/delete_group.twig:55
 #: admin/pages/delete_page.twig:23 admin/pages/delete_post.twig:16
 #: admin/pages/delete_upload.twig:16 admin/pages/delete_user.twig:49
-#: admin/partials/page_fields.twig:102 admin/partials/post_fields.twig:237
+#: admin/partials/page_fields.twig:102 admin/partials/post_fields.twig:223
 msgid "Cancel"
 msgstr "Annuleer"
 
@@ -1368,14 +1368,12 @@ msgstr "Laag"
 msgid "Parent"
 msgstr "Bovenliggend"
 
-#: admin/partials/page_fields.twig:92 admin/partials/post_fields.twig:230
-#: admin/partials/post_fields.twig:242
+#: admin/partials/page_fields.twig:92 admin/partials/post_fields.twig:228
 msgid "Publish"
 msgstr "Publiceer"
 
 #: admin/partials/page_fields.twig:95 admin/partials/page_fields.twig:99
-#: admin/partials/post_fields.twig:234 admin/partials/post_fields.twig:246
-#: admin/partials/post_fields.twig:251
+#: admin/partials/post_fields.twig:220 admin/partials/post_fields.twig:233
 msgid "Save"
 msgstr "Opslaan"
 
