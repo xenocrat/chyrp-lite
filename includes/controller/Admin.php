@@ -422,15 +422,12 @@
                     __("You do not have sufficient privileges to edit this post.")
                 );
 
-            if (isset($_POST['publish']))
-                $_POST['status'] = Post::STATUS_PUBLIC;
-
             if (!$visitor->group->can("edit_post")) {
                 if (
                     $visitor->id != $post->user_id or
                     !$visitor->group->can("edit_own_post")
                 ) {
-                    $_POST['status'] = $post->status;
+                    $_POST['status'] = Post::STATUS_DRAFT;
                 }
             }
 
