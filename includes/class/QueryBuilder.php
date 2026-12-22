@@ -346,7 +346,7 @@
             $set = array();
 
             foreach (array_keys($data) as $field)
-                array_push($set, self::safecol($sql, $field));
+                array_push($set, $field);
 
             return "(".implode(", ", $set).")";
         }
@@ -453,7 +453,6 @@
 
             foreach ($fields as &$field) {
                 $field = self::tablefy($sql, $field, $tables);
-                $field = self::safecol($sql, $field);
             }
 
             return implode(",\n       ", $fields);
@@ -509,7 +508,6 @@
 
             foreach ($by as &$column) {
                 $column = self::tablefy($sql, $column, $tables);
-                $column = self::safecol($sql, $column);
             }
 
             return implode(
@@ -541,7 +539,6 @@
 
             foreach ($order as &$by) {
                 $by = self::tablefy($sql, $by, $tables);
-                $by = self::safecol($sql, $by);
             }
 
             return implode(",\n         ", $order);
@@ -633,7 +630,7 @@
                     ) {
                         # Val is an existing parameter.
                         $key = self::tablefy($sql, $key, $tables);
-                        $cond = self::safecol($sql, $key)." = ".$val;
+                        $cond = $key." = ".$val;
                     } else {
                         if (is_object($val) and !$val instanceof Stringable)
                             $val = null;
@@ -652,7 +649,6 @@
                             # Negation.
                             $key = substr($key, 0, -4);
                             $key = self::tablefy($sql, $key, $tables);
-                            $key = self::safecol($sql, $key);
                             $param = self::paramify($key, $params);
 
                             if (is_array($val)) {
@@ -672,7 +668,6 @@
                             # Multiple LIKE (AND).
                             $key = substr($key, 0, -9);
                             $key = self::tablefy($sql, $key, $tables);
-                            $key = self::safecol($sql, $key);
                             $likes = array();
 
                             foreach ($val as $index => $match) {
@@ -690,7 +685,6 @@
                             # Multiple NOT LIKE.
                             $key = substr($key, 0, -9);
                             $key = self::tablefy($sql, $key, $tables);
-                            $key = self::safecol($sql, $key);
                             $likes = array();
 
                             foreach ($val as $index => $match) {
@@ -708,7 +702,6 @@
                             # Multiple LIKE (OR).
                             $key = substr($key, 0, -5);
                             $key = self::tablefy($sql, $key, $tables);
-                            $key = self::safecol($sql, $key);
                             $likes = array();
 
                             foreach ($val as $index => $match) {
@@ -725,7 +718,6 @@
                             # NOT LIKE.
                             $key = substr($key, 0, -9);
                             $key = self::tablefy($sql, $key, $tables);
-                            $key = self::safecol($sql, $key);
                             $param = self::paramify($key, $params);
                             $cond = $key.$text." NOT LIKE ".$param.$escape;
                             $params[$param] = $val;
@@ -735,7 +727,6 @@
                             # LIKE.
                             $key = substr($key, 0, -5);
                             $key = self::tablefy($sql, $key, $tables);
-                            $key = self::safecol($sql, $key);
                             $param = self::paramify($key, $params);
                             $cond = $key.$text." LIKE ".$param.$escape;
                             $params[$param] = $val;
@@ -745,12 +736,11 @@
                             # Custom operation, e.g. array("foo >" => $bar).
                             [$param,] = explode(" ", $key);
                             $param = self::paramify($param, $params);
-                            $cond = self::safecol($sql, $key)." ".$param;
+                            $cond = $key." ".$param;
                             $params[$param] = $val;
                         } else {
                             # Equation.
                             $key = self::tablefy($sql, $key, $tables);
-                            $key = self::safecol($sql, $key);
 
                             if (is_array($val)) {
                                 $cond = 
@@ -854,39 +844,6 @@
                     }
                 },
                 $field
-            );
-        }
-
-        /**
-         * Function: safecol
-         * Encloses a column name in quotes if it is a subset of SQL keywords.
-         *
-         * Parameters:
-         *     $sql - The SQL instance calling this method.
-         *     $name - Name of the column.
-         *
-         * Notes:
-         *     Parameterize string literals if they contain SQL keywords.
-         */
-        public static function safecol(
-            $sql,
-            $name
-        ): string|array|null {
-            $keywords = array(
-                "BETWEEN", "CASE", "CHECK", "COLLATE", "CONSTRAINT", "CREATE",
-                "DEFAULT", "DELETE", "DISTINCT", "DROP", "EXCEPT", "FROM",
-                "GROUPS?", "HAVING", "INSERT", "INTERSECT", "INTO", "JOIN",
-                "KEY", "LEFT", "LIKE", "LIMIT", "OFFSET", "ORDER", "PRIMARY",
-                "REFERENCES", "SELECT", "SET", "TABLE", "TRANSACTION", "UNION",
-                "UNIQUE", "UPDATE", "USING", "VALUES", "WHEN", "WHERE", "WITH"
-            );
-
-            $pattern = implode("|", $keywords);
-
-            return preg_replace(
-                "/([\(\s\.,]|^)($pattern)([\)\s\.,]|$)/i",
-                '\\1"\\2"\\3',
-                $name
             );
         }
     }
