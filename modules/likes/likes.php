@@ -132,8 +132,16 @@
             });
 
             $main->display(
-                array("pages".DIR."most_likes", "pages".DIR."index"),
-                array("posts" => new Paginator($posts, $main->post_limit)),
+                array(
+                    "pages".DIR."most_likes",
+                    "pages".DIR."index"
+                ),
+                array(
+                    "posts" => new Paginator(
+                        $posts,
+                        $main->post_limit
+                    )
+                ),
                 __("Most liked posts", "likes")
             );
         }
