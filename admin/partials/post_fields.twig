@@ -216,20 +216,6 @@
 </div>
 <div class="buttons confirmation">
 {% if route.action == "edit_post" %}
-{% if
-    post.status == constant("Post::STATUS_DRAFT") and
-    (
-        visitor.group.can("edit_post") or
-        (
-            post.user_id == visitor.id and
-            visitor.group.can("edit_own_post")
-        )
-    )
-%}
-<button type="submit" class="yay" name="publish" value="true">
-{{ "Publish" | translate }}
-</button>
-{% endif %}
 <button type="submit">
 {{ "Save" | translate }}
 </button>
@@ -241,12 +227,8 @@
 <button type="submit" class="yay">
 {{ "Publish" | translate }}
 </button>
-{% if visitor.group.can("view_draft") or visitor.group.can("view_own_draft") %}
-<button type="submit" name="draft" value="true">
-{{ "Save" | translate }}
-</button>
 {% endif %}
-{% else %}
+{% if visitor.group.can("add_draft") %}
 <button type="submit" name="draft" value="true">
 {{ "Save" | translate }}
 </button>
