@@ -87,6 +87,7 @@
                 return false;
 
             $_SESSION['user_id'] = $user->id;
+            session_login();
             Trigger::current()->call("user_logged_in", $user);
             return true;
         }
@@ -101,7 +102,7 @@
         public static function log_out(
         ): void {
             $user = new User($_SESSION['user_id']);
-            session(logout:true);
+            session_logout();
             Trigger::current()->call("user_logged_out", $user);
         }
 
