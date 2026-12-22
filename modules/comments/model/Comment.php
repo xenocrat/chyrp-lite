@@ -125,8 +125,8 @@
             fallback($_SESSION['comments'], array());
             fallback($status,
                 (
-                    $post->user_id == $visitor->id or
-                    $visitor->group->id == $config->admin_group
+                    $visitor->group->id == $config->admin_group or
+                    (logged_in() and $post->user_id == $visitor->id)
                 ) ?
                     self::STATUS_APPROVED :
                     $config->module_comments["default_comment_status"]
