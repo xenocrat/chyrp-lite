@@ -68,12 +68,27 @@
             session_regenerate_id();
             header('Clear-Site-Data: "cache", "storage"');
         } else {
-            if (isset($_COOKIE['ChyrpSession']))
-                setcookie(
-                    session_name(),
-                    session_id(),
-                    $options_cookie
-                );
+            if (isset($_COOKIE['ChyrpSession'])) {
+                $cookie_sent = false;
+
+                # Check for an existing Set-Cookie header.
+                # A new cookie might be sent if: session.use_strict_mode
+                foreach (headers_list() as $header) {
+                    if (str_starts_with($header, "Set-Cookie:")) {
+                        $cookie_sent = true;
+                        break;
+                    }
+                }
+
+                # Refresh the cookie to prevent expiry.
+                if (!$cookie_sent) {
+                    setcookie(
+                        session_name(),
+                        session_id(),
+                        $options_cookie
+                    );
+                }
+            }
 
             if (!ini_get("session.gc_probability")) {
                 if (random_int(1, 100) === 42) {
