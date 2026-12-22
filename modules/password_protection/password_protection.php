@@ -11,7 +11,7 @@
             SQL::current()->create(
                 table:"logins",
                 cols:array(
-                    "success BOOLEAN DEFAULT '0'",
+                    "success BOOLEAN DEFAULT FALSE",
                     "user_id INTEGER",
                     "session_id VARCHAR(40) DEFAULT ''",
                     "visitor_ip VARCHAR(45) DEFAULT ''",
