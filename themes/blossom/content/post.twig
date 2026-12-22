@@ -22,9 +22,9 @@
 <ul>
 <li>
 <a href="{{ post.url() }}" rel="bookmark" title="{{ 'Permanent link to &#8220;%s&#8221;' | translate | format(post.title() | striptags | fix(true)) }}">
-{% if post.status == "draft" %}
+{% if post.status == constant("Post::STATUS_DRAFT") %}
 {{- "Draft" | translate -}}
-{% elseif post.status == "scheduled" %}
+{% elseif post.status == constant("Post::STATUS_SCHEDULED") %}
 {{- "Scheduled" | translate -}}
 {% elseif post.pinned %}
 {{- "Pinned" | translate -}}
