@@ -1243,6 +1243,7 @@
 
             # Clean up.
             @unlink(INCLUDES_DIR.DIR."upgrading.lock");
+            @unlink(MAIN_DIR.DIR."error_log.txt");
             @unlink(MAIN_DIR.DIR."Dockerfile");
             @unlink(MAIN_DIR.DIR."docker-compose.yaml");
             @unlink(MAIN_DIR.DIR."entrypoint.sh");
