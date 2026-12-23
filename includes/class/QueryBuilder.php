@@ -735,6 +735,7 @@
                         ) {
                             # Custom operation, e.g. array("foo >" => $bar).
                             [$param,] = explode(" ", $key);
+                            $key = self::tablefy($sql, $key, $tables);
                             $param = self::paramify($param, $params);
                             $cond = $key." ".$param;
                             $params[$param] = $val;
