@@ -341,7 +341,7 @@
                         conds:array("parent_id" => $page_id)
                     )->fetchAll() as $page
                 ) {
-                    self::delete($page["id"]);
+                    self::delete($page["id"], $recursive);
                 }
             } else {
                 $sql->update(
