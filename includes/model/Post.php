@@ -649,10 +649,7 @@
          * Checks if a post exists.
          *
          * Parameters:
-         *     $post_id - The post ID to check
-         *
-         * Returns:
-         *     true - if a post with that ID is in the database.
+         *     $post_id - The post ID to check.
          */
         public static function exists(
             $post_id
@@ -722,7 +719,7 @@
                     true
                 );
 
-            $login = (strpos($config->post_url, "(author)") !== false) ?
+            $login = str_contains($config->post_url, "(author)") ?
                 $this->user->login :
                 "" ;
 
