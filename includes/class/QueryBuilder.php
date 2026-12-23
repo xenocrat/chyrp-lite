@@ -835,7 +835,7 @@
                     $name   = $matches[2];
                     $after  = $matches[3];
 
-                    if (substr_count($name, ".")) {
+                    if (str_contains($name, ".")) {
                         return $before."\"__".implode(
                             "\".",
                             explode(".", $name, 2)
