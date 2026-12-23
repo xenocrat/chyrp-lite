@@ -98,7 +98,7 @@ msgstr "Route wurde mit einem ungültigen Controller initiiert."
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
 #: includes/controller/Ajax.php:298 includes/controller/Main.php:1387
-#: includes/download.php:14 includes/error.php:209 includes/helpers.php:2602
+#: includes/download.php:14 includes/error.php:210 includes/helpers.php:2602
 #: includes/helpers.php:2609 includes/helpers.php:2616
 #: includes/helpers.php:2631 includes/helpers.php:2640
 #: includes/helpers.php:2654 includes/helpers.php:2661
@@ -1093,7 +1093,7 @@ msgstr "Du musst Deinen Account aktivieren bevor Du Dich einloggen kannst."
 msgid "Logged in."
 msgstr "Eingeloggt."
 
-#: includes/controller/Main.php:1098 includes/error.php:285
+#: includes/controller/Main.php:1098 includes/error.php:286
 msgid "Log in"
 msgstr "Einloggen"
 
@@ -1152,20 +1152,20 @@ msgstr "Passwort zurücksetzen"
 msgid "Webmention support is disabled for this site."
 msgstr "Webmention Unterstützung ist auf dieser Seite deaktiviert."
 
-#: includes/error.php:210
+#: includes/error.php:211
 msgid "An unspecified error has occurred."
 msgstr "Ein unbekannter Fehler ist aufgetreten."
 
-#: includes/error.php:252
+#: includes/error.php:253
 #, php-format
 msgid "%s on line %d"
 msgstr "%s in Zeile %d"
 
-#: includes/error.php:273
+#: includes/error.php:274
 msgid "Backtrace"
 msgstr "Backtrace"
 
-#: includes/error.php:290
+#: includes/error.php:291
 msgid "Go back"
 msgstr "Zurück"
 
@@ -1614,48 +1614,48 @@ msgstr "Bitte mache die Datenbank vom Server beschreibbar."
 msgid "Could not write the configuration file."
 msgstr "Konfigurationsdatei konnte nicht geschrieben werden."
 
-#: install.php:1265
+#: install.php:1266
 msgid "Database Setup"
 msgstr "Datenbank Setup"
 
-#: install.php:1267
+#: install.php:1268
 msgid "Adapter"
 msgstr "Adapter"
 
-#: install.php:1281
+#: install.php:1282
 msgid "Host"
 msgstr "Host"
 
-#: install.php:1285
+#: install.php:1286
 msgid "Port"
 msgstr "Computeranschluss"
 
-#: install.php:1285 install.php:1314
+#: install.php:1286 install.php:1315
 msgid "(optional)"
 msgstr "(optional)"
 
-#: install.php:1289 install.php:1352
+#: install.php:1290 install.php:1353
 msgid "Username"
 msgstr "Benutzername"
 
-#: install.php:1293 install.php:1356
+#: install.php:1294 install.php:1357
 msgid "Password"
 msgstr "Passwort"
 
-#: install.php:1297
+#: install.php:1298
 msgid "Database"
 msgstr "Datenbank"
 
-#: install.php:1299
+#: install.php:1300
 msgid "(absolute or relative path)"
 msgstr "(absoluter oder relativer Pfad)"
 
-#: install.php:1305
+#: install.php:1306
 msgid "Make sure your PostgreSQL database uses UTF-8 encoding."
 msgstr ""
 "Stellen Sie sicher, dass Ihre PostgreSQL-Datenbank UTF-8-Codierung verwendet."
 
-#: install.php:1308
+#: install.php:1309
 msgid ""
 "The collation <code>utf8mb4_general_ci</code> is recommended for your MySQL "
 "database."
@@ -1663,7 +1663,7 @@ msgstr ""
 "Für die MySQL-Datenbank wird die Sortierung <code>utf8mb4_general_ci</code> "
 "empfohlen."
 
-#: install.php:1311
+#: install.php:1312
 msgid ""
 "Be sure to put your SQLite database outside the document root directory, "
 "otherwise visitors will be able to download it."
@@ -1671,72 +1671,72 @@ msgstr ""
 "Bitte stelle sicher, dass die SQLite Datenbank außerhalb des "
 "Webserververzeichnisses ist, so dass Benutzer sie nicht herunterladen können."
 
-#: install.php:1314
+#: install.php:1315
 msgid "Table Prefix"
 msgstr "Tabellenpräfix"
 
-#: install.php:1317
+#: install.php:1318
 msgid "Website Setup"
 msgstr "Website Setup"
 
-#: install.php:1319
+#: install.php:1320
 msgid "Chyrp URL"
 msgstr "Chyrp URL"
 
-#: install.php:1323
+#: install.php:1324
 msgid "Site Name"
 msgstr "Blogname"
 
-#: install.php:1324
+#: install.php:1325
 msgid "My Awesome Site"
 msgstr "Meine coole Seite"
 
-#: install.php:1327
+#: install.php:1328
 msgid "Description"
 msgstr "Beschreibung"
 
-#: install.php:1331
+#: install.php:1332
 msgid "Time Zone"
 msgstr "Zeitzone"
 
-#: install.php:1341
+#: install.php:1342
 msgid "Language"
 msgstr "Sprache"
 
-#: install.php:1350
+#: install.php:1351
 msgid "Admin Account"
 msgstr "Admin Account"
 
-#: install.php:1360
+#: install.php:1361
 msgid "Confirm Password"
 msgstr "Passwort bestätigen"
 
-#: install.php:1364
+#: install.php:1365
 msgid "Email Address"
 msgstr "E-Mail Addresse"
 
-#: install.php:1367
+#: install.php:1368
 msgid "Install me!"
 msgstr "Installieren!"
 
-#: install.php:1370
+#: install.php:1371
 msgid "Installation Complete"
 msgstr "Installation vollständig"
 
-#: install.php:1371 upgrade.php:1546
+#: install.php:1372 upgrade.php:1547
 msgid "What now?"
 msgstr "Und weiter?"
 
-#: install.php:1373
+#: install.php:1374
 msgid "Delete <em>install.php</em>, you won't need it anymore."
 msgstr "Lösche die <em>install.php</em>. Die brauchst Du nicht mehr."
 
-#: install.php:1374
+#: install.php:1375
 msgid "Log in to your site and configure things to your liking."
 msgstr ""
 "Logge Dich auf deiner Seite ein und passe die Dinge deiner Vorstellung an."
 
-#: install.php:1377 upgrade.php:1553
+#: install.php:1378 upgrade.php:1554
 msgid "Take me to my site!"
 msgstr "Bring mich zur Seite!"
 
@@ -1752,43 +1752,43 @@ msgstr "Das Passwort darf nicht leer sein."
 msgid "Invalid password."
 msgstr "Ungültiges Passwort."
 
-#: upgrade.php:1531
+#: upgrade.php:1532
 msgid "Halt!"
 msgstr "Halt!"
 
-#: upgrade.php:1532
+#: upgrade.php:1533
 msgid "Please take these precautionary measures before you upgrade:"
 msgstr "Bitte beachte diese Vorsichtsmaßnahmen bevor Du das Upgrade ausführst:"
 
-#: upgrade.php:1534
+#: upgrade.php:1535
 msgid "<strong>Backup your database before proceeding!</strong>"
 msgstr ""
 "<strong>Erstelle ein Backup Deiner Datenbank bevor Du fortfährst!</strong>"
 
-#: upgrade.php:1535
+#: upgrade.php:1536
 msgid "Tell your users that your site is offline for maintenance."
 msgstr "Sag Deinen Besuchern Bescheid, dass diese Seite offline sein wird."
 
-#: upgrade.php:1539
+#: upgrade.php:1540
 msgid "Administrator Password"
 msgstr "Administrator Passwort"
 
-#: upgrade.php:1542
+#: upgrade.php:1543
 msgid "Upgrade me!"
 msgstr "Upgrade!"
 
-#: upgrade.php:1545
+#: upgrade.php:1546
 msgid "Upgrade Complete"
 msgstr "Upgrade vollständig"
 
-#: upgrade.php:1548
+#: upgrade.php:1549
 msgid "Take action to resolve any errors reported on this page."
 msgstr "Bitte löse alle auf dieser Seite stehenden Fehler."
 
-#: upgrade.php:1549
+#: upgrade.php:1550
 msgid "Run this upgrader again if you need to."
 msgstr "Führe diesen Upgrader erneut aus, wenn es benötigt wird."
 
-#: upgrade.php:1550
+#: upgrade.php:1551
 msgid "Delete <em>upgrade.php</em> once you are finished upgrading."
 msgstr "Lösche <em>upgrade.php</em>, wenn du fertig mit dem Upgraden bist."

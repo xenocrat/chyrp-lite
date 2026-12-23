@@ -60,60 +60,61 @@ msgstr "Like post"
 msgid "Unlike Posts"
 msgstr "Unlike post"
 
-#: modules/likes/likes.php:137
+#: modules/likes/likes.php:145
 msgid "Most liked posts"
 msgstr "Post più like"
 
-#: modules/likes/likes.php:146 modules/likes/likes.php:206
+#: modules/likes/likes.php:156 modules/likes/likes.php:250
 msgid "An ID is required to like a post."
 msgstr "Un ID è necessario per aggiungere like a un post."
 
-#: modules/likes/likes.php:153 modules/likes/likes.php:213
-msgid "You do not have sufficient privileges to like posts."
-msgstr "Non si dispone di privilegi sufficienti per aggiungere like ai post."
-
-#: modules/likes/likes.php:166
-msgid "Post liked."
-msgstr "Like aggiunto al post."
-
-#: modules/likes/likes.php:176 modules/likes/likes.php:245
-msgid "An ID is required to unlike a post."
-msgstr "Un ID è richiesto per aggiungere unlike a un post."
-
-#: modules/likes/likes.php:183 modules/likes/likes.php:252
+#: modules/likes/likes.php:163 modules/likes/likes.php:208
+#: modules/likes/likes.php:305
 msgid "You do not have sufficient privileges to unlike posts."
 msgstr "Non si dispone di privilegi sufficienti per aggiungere unlike ai post."
 
-#: modules/likes/likes.php:196
+#: modules/likes/likes.php:189
+msgid "Post liked."
+msgstr "Like aggiunto al post."
+
+#: modules/likes/likes.php:201 modules/likes/likes.php:298
+msgid "An ID is required to unlike a post."
+msgstr "Un ID è richiesto per aggiungere unlike a un post."
+
+#: modules/likes/likes.php:234
 msgid "Post unliked."
 msgstr "Unlike aggiunto al post."
 
-#: modules/likes/likes.php:231 modules/likes/likes.php:462
+#: modules/likes/likes.php:257
+msgid "You do not have sufficient privileges to like posts."
+msgstr "Non si dispone di privilegi sufficienti per aggiungere like ai post."
+
+#: modules/likes/likes.php:278 modules/likes/likes.php:522
 msgid "You like this."
 msgstr "Hai aggiunto like."
 
-#: modules/likes/likes.php:233 modules/likes/likes.php:459
+#: modules/likes/likes.php:280 modules/likes/likes.php:519
 #, php-format
 msgid "You and %d person like this."
 msgid_plural "You and %d people like this."
 msgstr[0] "Tu e %d altra persona avete aggiunto like."
 msgstr[1] "Tu e altre %d persone avete aggiunto like."
 
-#: modules/likes/likes.php:267 modules/likes/likes.php:428
+#: modules/likes/likes.php:323 modules/likes/likes.php:486
 msgid "No likes yet."
 msgstr "Nessun like."
 
-#: modules/likes/likes.php:269 modules/likes/likes.php:425
+#: modules/likes/likes.php:325 modules/likes/likes.php:483
 #, php-format
 msgid "%d person likes this."
 msgid_plural "%d people like this."
 msgstr[0] "%d persona ha aggiunto like."
 msgstr[1] "%d persone hanno aggiunto like."
 
-#: modules/likes/likes.php:409 modules/likes/likes.php:443
+#: modules/likes/likes.php:467 modules/likes/likes.php:503
 msgid "Like!"
 msgstr "Like!"
 
-#: modules/likes/likes.php:414 modules/likes/likes.php:448
+#: modules/likes/likes.php:472 modules/likes/likes.php:508
 msgid "Unlike!"
 msgstr "Unlike!"

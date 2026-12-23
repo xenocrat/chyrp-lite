@@ -98,7 +98,7 @@ msgstr "Route gestart met een ongeldige controller."
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
 #: includes/controller/Ajax.php:298 includes/controller/Main.php:1387
-#: includes/download.php:14 includes/error.php:209 includes/helpers.php:2602
+#: includes/download.php:14 includes/error.php:210 includes/helpers.php:2602
 #: includes/helpers.php:2609 includes/helpers.php:2616
 #: includes/helpers.php:2631 includes/helpers.php:2640
 #: includes/helpers.php:2654 includes/helpers.php:2661
@@ -1085,7 +1085,7 @@ msgstr "Je moet eerst je account activeren voordat je kunt inloggen."
 msgid "Logged in."
 msgstr "Ingelogd."
 
-#: includes/controller/Main.php:1098 includes/error.php:285
+#: includes/controller/Main.php:1098 includes/error.php:286
 msgid "Log in"
 msgstr "Log in"
 
@@ -1142,20 +1142,20 @@ msgstr "Wijzig wachtwoord"
 msgid "Webmention support is disabled for this site."
 msgstr "Webmention ondersteuning is uitgeschakeld voor deze website."
 
-#: includes/error.php:210
+#: includes/error.php:211
 msgid "An unspecified error has occurred."
 msgstr "Er is een onbekende fout opgetreden."
 
-#: includes/error.php:252
+#: includes/error.php:253
 #, php-format
 msgid "%s on line %d"
 msgstr "%s op regel %d"
 
-#: includes/error.php:273
+#: includes/error.php:274
 msgid "Backtrace"
 msgstr "Backtrace"
 
-#: includes/error.php:290
+#: includes/error.php:291
 msgid "Go back"
 msgstr "Ga terug"
 
@@ -1605,48 +1605,48 @@ msgstr "Maak de database alsjeblieft schrijfbaar voor de server."
 msgid "Could not write the configuration file."
 msgstr "Kan het configuratiebestand niet schrijven."
 
-#: install.php:1265
+#: install.php:1266
 msgid "Database Setup"
 msgstr "Database Setup"
 
-#: install.php:1267
+#: install.php:1268
 msgid "Adapter"
 msgstr "Adapter"
 
-#: install.php:1281
+#: install.php:1282
 msgid "Host"
 msgstr "Hostnaam"
 
-#: install.php:1285
+#: install.php:1286
 msgid "Port"
 msgstr "Poort"
 
-#: install.php:1285 install.php:1314
+#: install.php:1286 install.php:1315
 msgid "(optional)"
 msgstr "(optioneel)"
 
-#: install.php:1289 install.php:1352
+#: install.php:1290 install.php:1353
 msgid "Username"
 msgstr "Gebruikersnaam"
 
-#: install.php:1293 install.php:1356
+#: install.php:1294 install.php:1357
 msgid "Password"
 msgstr "Wachtwoord"
 
-#: install.php:1297
+#: install.php:1298
 msgid "Database"
 msgstr "Datbasenaam"
 
-#: install.php:1299
+#: install.php:1300
 msgid "(absolute or relative path)"
 msgstr "(absoluut of relatief pad)"
 
-#: install.php:1305
+#: install.php:1306
 msgid "Make sure your PostgreSQL database uses UTF-8 encoding."
 msgstr ""
 "Verzeker jezelf ervan dat de PostgreSQL database UTF-8 codering gebruikt."
 
-#: install.php:1308
+#: install.php:1309
 msgid ""
 "The collation <code>utf8mb4_general_ci</code> is recommended for your MySQL "
 "database."
@@ -1654,7 +1654,7 @@ msgstr ""
 "De collatie <code>utf8mb4_general_ci</code> wordt aangeraden voor je MySQL "
 "database."
 
-#: install.php:1311
+#: install.php:1312
 msgid ""
 "Be sure to put your SQLite database outside the document root directory, "
 "otherwise visitors will be able to download it."
@@ -1662,71 +1662,71 @@ msgstr ""
 "Verzeker je ervan dat je SQLite database zich buiten de root map bevindt, "
 "anders kan iedereen hem downloaden."
 
-#: install.php:1314
+#: install.php:1315
 msgid "Table Prefix"
 msgstr "Tabel-prefix"
 
-#: install.php:1317
+#: install.php:1318
 msgid "Website Setup"
 msgstr "Website Setup"
 
-#: install.php:1319
+#: install.php:1320
 msgid "Chyrp URL"
 msgstr "Chyrp URL"
 
-#: install.php:1323
+#: install.php:1324
 msgid "Site Name"
 msgstr "Website naam"
 
-#: install.php:1324
+#: install.php:1325
 msgid "My Awesome Site"
 msgstr "Mijn gave website"
 
-#: install.php:1327
+#: install.php:1328
 msgid "Description"
 msgstr "Beschrijving"
 
-#: install.php:1331
+#: install.php:1332
 msgid "Time Zone"
 msgstr "Tijdzone"
 
-#: install.php:1341
+#: install.php:1342
 msgid "Language"
 msgstr "Taal"
 
-#: install.php:1350
+#: install.php:1351
 msgid "Admin Account"
 msgstr "Beheerders- account"
 
-#: install.php:1360
+#: install.php:1361
 msgid "Confirm Password"
 msgstr "Bevestig wachtwoord"
 
-#: install.php:1364
+#: install.php:1365
 msgid "Email Address"
 msgstr "Emailadres"
 
-#: install.php:1367
+#: install.php:1368
 msgid "Install me!"
 msgstr "Installeer me!"
 
-#: install.php:1370
+#: install.php:1371
 msgid "Installation Complete"
 msgstr "Installatie voltooid"
 
-#: install.php:1371 upgrade.php:1546
+#: install.php:1372 upgrade.php:1547
 msgid "What now?"
 msgstr "Wat nu?"
 
-#: install.php:1373
+#: install.php:1374
 msgid "Delete <em>install.php</em>, you won't need it anymore."
 msgstr "Verwijder <em>install.php</em>, je zult het niet meer nodig hebben."
 
-#: install.php:1374
+#: install.php:1375
 msgid "Log in to your site and configure things to your liking."
 msgstr "Login bij je website en maak de door jou gewenste aanpassingen."
 
-#: install.php:1377 upgrade.php:1553
+#: install.php:1378 upgrade.php:1554
 msgid "Take me to my site!"
 msgstr "Breng me naar mijn website!"
 
@@ -1742,46 +1742,46 @@ msgstr "Wachtwoord mag niet leeg zijn."
 msgid "Invalid password."
 msgstr "Ongeldig wachtwoord."
 
-#: upgrade.php:1531
+#: upgrade.php:1532
 msgid "Halt!"
 msgstr "Stop!"
 
-#: upgrade.php:1532
+#: upgrade.php:1533
 msgid "Please take these precautionary measures before you upgrade:"
 msgstr ""
 "Neem alsjeblieft deze voorzorgsmaatregelen, voordat je met de upgrade begint:"
 
-#: upgrade.php:1534
+#: upgrade.php:1535
 msgid "<strong>Backup your database before proceeding!</strong>"
 msgstr ""
 "<strong>Maak een backup van je database, voordat je verder gaat!</strong>"
 
-#: upgrade.php:1535
+#: upgrade.php:1536
 msgid "Tell your users that your site is offline for maintenance."
 msgstr ""
 "Vertel je gebruikers dat je website offline zal zijn, in verband met "
 "onderhoud."
 
-#: upgrade.php:1539
+#: upgrade.php:1540
 msgid "Administrator Password"
 msgstr "Beheerderswachtwoord"
 
-#: upgrade.php:1542
+#: upgrade.php:1543
 msgid "Upgrade me!"
 msgstr "Upgrade me!"
 
-#: upgrade.php:1545
+#: upgrade.php:1546
 msgid "Upgrade Complete"
 msgstr "Upgrade voltooid"
 
-#: upgrade.php:1548
+#: upgrade.php:1549
 msgid "Take action to resolve any errors reported on this page."
 msgstr "Onderneem acties om de fouten op deze pagina op te lossen."
 
-#: upgrade.php:1549
+#: upgrade.php:1550
 msgid "Run this upgrader again if you need to."
 msgstr "Herhaal het upgradeprogramma indien noodzakelijk."
 
-#: upgrade.php:1550
+#: upgrade.php:1551
 msgid "Delete <em>upgrade.php</em> once you are finished upgrading."
 msgstr "Verwijder <em>upgrade.php</em> nadat de upgrade-procedure voltooid is."

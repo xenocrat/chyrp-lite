@@ -98,7 +98,7 @@ msgstr "路由启动了一个无效的控制器。"
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
 #: includes/controller/Ajax.php:298 includes/controller/Main.php:1387
-#: includes/download.php:14 includes/error.php:209 includes/helpers.php:2602
+#: includes/download.php:14 includes/error.php:210 includes/helpers.php:2602
 #: includes/helpers.php:2609 includes/helpers.php:2616
 #: includes/helpers.php:2631 includes/helpers.php:2640
 #: includes/helpers.php:2654 includes/helpers.php:2661
@@ -1076,7 +1076,7 @@ msgstr "在登陆前必须激活您的账户。"
 msgid "Logged in."
 msgstr "已登陆。"
 
-#: includes/controller/Main.php:1098 includes/error.php:285
+#: includes/controller/Main.php:1098 includes/error.php:286
 msgid "Log in"
 msgstr "登陆"
 
@@ -1132,20 +1132,20 @@ msgstr "重置密码"
 msgid "Webmention support is disabled for this site."
 msgstr "此站点禁用Webmention支持。"
 
-#: includes/error.php:210
+#: includes/error.php:211
 msgid "An unspecified error has occurred."
 msgstr "发生未指定错误。"
 
-#: includes/error.php:252
+#: includes/error.php:253
 #, php-format
 msgid "%s on line %d"
 msgstr "%s 在行 %d"
 
-#: includes/error.php:273
+#: includes/error.php:274
 msgid "Backtrace"
 msgstr "回溯"
 
-#: includes/error.php:290
+#: includes/error.php:291
 msgid "Go back"
 msgstr "返回"
 
@@ -1583,123 +1583,123 @@ msgstr "请确保您的数据库在这个服务器上可写。"
 msgid "Could not write the configuration file."
 msgstr "不能写入配置文件。"
 
-#: install.php:1265
+#: install.php:1266
 msgid "Database Setup"
 msgstr "数据库设置"
 
-#: install.php:1267
+#: install.php:1268
 msgid "Adapter"
 msgstr "适配器"
 
-#: install.php:1281
+#: install.php:1282
 msgid "Host"
 msgstr "主机"
 
-#: install.php:1285
+#: install.php:1286
 msgid "Port"
 msgstr ""
 
-#: install.php:1285 install.php:1314
+#: install.php:1286 install.php:1315
 msgid "(optional)"
 msgstr "(可选)"
 
-#: install.php:1289 install.php:1352
+#: install.php:1290 install.php:1353
 msgid "Username"
 msgstr "用户名"
 
-#: install.php:1293 install.php:1356
+#: install.php:1294 install.php:1357
 msgid "Password"
 msgstr "密码"
 
-#: install.php:1297
+#: install.php:1298
 msgid "Database"
 msgstr "数据库"
 
-#: install.php:1299
+#: install.php:1300
 msgid "(absolute or relative path)"
 msgstr "（相对或者绝对路径）"
 
-#: install.php:1305
+#: install.php:1306
 msgid "Make sure your PostgreSQL database uses UTF-8 encoding."
 msgstr "确保您的PostgresQL数据库使用 UTF-8 编码。"
 
-#: install.php:1308
+#: install.php:1309
 msgid ""
 "The collation <code>utf8mb4_general_ci</code> is recommended for your MySQL "
 "database."
 msgstr "推荐为您的 MySQL 数据库使用排序规则 <code>utf8mb4_general_ci</code>。"
 
-#: install.php:1311
+#: install.php:1312
 msgid ""
 "Be sure to put your SQLite database outside the document root directory, "
 "otherwise visitors will be able to download it."
 msgstr "请务必将您的SQLite数据库放在网站根目录之外，否则访问者将能够下载它。"
 
-#: install.php:1314
+#: install.php:1315
 msgid "Table Prefix"
 msgstr "表前缀"
 
-#: install.php:1317
+#: install.php:1318
 msgid "Website Setup"
 msgstr "网站设置"
 
-#: install.php:1319
+#: install.php:1320
 msgid "Chyrp URL"
 msgstr ""
 
-#: install.php:1323
+#: install.php:1324
 msgid "Site Name"
 msgstr "站点名"
 
-#: install.php:1324
+#: install.php:1325
 msgid "My Awesome Site"
 msgstr "我最棒的站点"
 
-#: install.php:1327
+#: install.php:1328
 msgid "Description"
 msgstr "描述"
 
-#: install.php:1331
+#: install.php:1332
 msgid "Time Zone"
 msgstr "时区"
 
-#: install.php:1341
+#: install.php:1342
 msgid "Language"
 msgstr "语言"
 
-#: install.php:1350
+#: install.php:1351
 msgid "Admin Account"
 msgstr "管理员账号"
 
-#: install.php:1360
+#: install.php:1361
 msgid "Confirm Password"
 msgstr "确认密码"
 
-#: install.php:1364
+#: install.php:1365
 msgid "Email Address"
 msgstr "联系的邮件地址"
 
-#: install.php:1367
+#: install.php:1368
 msgid "Install me!"
 msgstr "安装！"
 
-#: install.php:1370
+#: install.php:1371
 msgid "Installation Complete"
 msgstr "安装完成"
 
-#: install.php:1371 upgrade.php:1546
+#: install.php:1372 upgrade.php:1547
 msgid "What now?"
 msgstr "现在做什么？"
 
-#: install.php:1373
+#: install.php:1374
 msgid "Delete <em>install.php</em>, you won't need it anymore."
 msgstr "删除 <em>install.php</em>，您不再需要它。"
 
-#: install.php:1374
+#: install.php:1375
 msgid "Log in to your site and configure things to your liking."
 msgstr "登陆您的站点并且配置您喜欢的东西。"
 
-#: install.php:1377 upgrade.php:1553
+#: install.php:1378 upgrade.php:1554
 msgid "Take me to my site!"
 msgstr "前往我的站点！"
 
@@ -1715,42 +1715,42 @@ msgstr "密码不能为空。"
 msgid "Invalid password."
 msgstr "密码无效。"
 
-#: upgrade.php:1531
+#: upgrade.php:1532
 msgid "Halt!"
 msgstr "等一下！"
 
-#: upgrade.php:1532
+#: upgrade.php:1533
 msgid "Please take these precautionary measures before you upgrade:"
 msgstr "升级前请采取以下预防措施："
 
-#: upgrade.php:1534
+#: upgrade.php:1535
 msgid "<strong>Backup your database before proceeding!</strong>"
 msgstr "<strong>继续操作之前请备份您的数据库！</strong>"
 
-#: upgrade.php:1535
+#: upgrade.php:1536
 msgid "Tell your users that your site is offline for maintenance."
 msgstr "告知您的用户站点处于离线状态以进行维护。"
 
-#: upgrade.php:1539
+#: upgrade.php:1540
 msgid "Administrator Password"
 msgstr "管理员 密码"
 
-#: upgrade.php:1542
+#: upgrade.php:1543
 msgid "Upgrade me!"
 msgstr "升级！"
 
-#: upgrade.php:1545
+#: upgrade.php:1546
 msgid "Upgrade Complete"
 msgstr "升级完成"
 
-#: upgrade.php:1548
+#: upgrade.php:1549
 msgid "Take action to resolve any errors reported on this page."
 msgstr "采取措施解决此页面上报告的任何错误。"
 
-#: upgrade.php:1549
+#: upgrade.php:1550
 msgid "Run this upgrader again if you need to."
 msgstr "如果需要，再次运行此升级程序。"
 
-#: upgrade.php:1550
+#: upgrade.php:1551
 msgid "Delete <em>upgrade.php</em> once you are finished upgrading."
 msgstr "删除 <em>upgrade.php</em> 一旦您升级完成后。"
