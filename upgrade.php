@@ -1441,7 +1441,7 @@
                 tables:"users",
                 fields:"password",
                 conds:array(
-                    "group_id" => $config->admin_group
+                    "group_id" => ($config->admin_group ?? 1)
                 )
             )->fetchAll();
 
