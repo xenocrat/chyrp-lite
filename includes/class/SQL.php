@@ -191,7 +191,7 @@
 
             # Unset parameters that do not exist in the query.
             foreach ($params as $name => $val) {
-                if (!strpos($query, $name))
+                if (!str_contains($query, $name))
                     unset($params[$name]);
             }
 
