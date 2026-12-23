@@ -689,4 +689,20 @@
                 conds:array("name" => "comment_status")
             );
         }
+
+        /**
+         * Function: exists
+         * Checks if a comment exists.
+         *
+         * Parameters:
+         *     $comment_id - The comment ID to check.
+         */
+        public static function exists(
+            $comment_id
+        ): bool {
+            return SQL::current()->count(
+                tables:"comments",
+                conds:array("id" => $comment_id)
+            ) == 1;
+        }
     }
