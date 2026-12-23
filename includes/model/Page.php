@@ -363,7 +363,7 @@
          * Checks if a page exists.
          *
          * Parameters:
-         *     $page_id - The page ID to check
+         *     $page_id - The page ID to check.
          */
         public static function exists(
             $page_id
