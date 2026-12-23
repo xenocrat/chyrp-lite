@@ -2656,7 +2656,7 @@
                 code:404
             );
 
-        if (strpos($content, $target) === false)
+        if (!str_contains($content, $target))
             error(
                 __("Error"),
                 __("Your page does not link to our page."),
