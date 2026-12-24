@@ -1546,7 +1546,7 @@ msgstr "Elimina caricamenti"
 msgid "Manage Caches"
 msgstr "Gestione delle cache"
 
-#: includes/model/Page.php:556 includes/model/Post.php:1118
+#: includes/model/Page.php:556 includes/model/Post.php:1115
 msgid "[Guest]"
 msgstr "[Ospite]"
 

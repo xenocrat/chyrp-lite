@@ -1537,7 +1537,7 @@ msgstr "Usuń pliki"
 msgid "Manage Caches"
 msgstr "Zarządzanie pamięcią podręczną"
 
-#: includes/model/Page.php:556 includes/model/Post.php:1118
+#: includes/model/Page.php:556 includes/model/Post.php:1115
 msgid "[Guest]"
 msgstr "[Gość]"
 

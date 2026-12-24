@@ -3983,7 +3983,7 @@ Function: exists
 Checks if a page exists.
 
 Parameters:
-    $page_id - The page ID to check
+    $page_id - The page ID to check.
 
 
 Function: check_url
@@ -4132,10 +4132,7 @@ Function: exists
 Checks if a post exists.
 
 Parameters:
-    $post_id - The post ID to check
-
-Returns:
-    true - if a post with that ID is in the database.
+    $post_id - The post ID to check.
 
 
 Function: check_url

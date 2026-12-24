@@ -1519,7 +1519,7 @@ msgstr "删除上传"
 msgid "Manage Caches"
 msgstr "管理缓存"
 
-#: includes/model/Page.php:556 includes/model/Post.php:1118
+#: includes/model/Page.php:556 includes/model/Post.php:1115
 msgid "[Guest]"
 msgstr "[客人]"
 

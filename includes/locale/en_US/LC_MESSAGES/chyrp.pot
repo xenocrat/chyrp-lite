@@ -1793,7 +1793,7 @@ msgid "Manage Caches"
 msgstr ""
 
 #: includes/model/Page.php:556
-#: includes/model/Post.php:1118
+#: includes/model/Post.php:1115
 msgid "[Guest]"
 msgstr ""
 

@@ -1538,7 +1538,7 @@ msgstr "حذف التحميلات"
 msgid "Manage Caches"
 msgstr "إدارة التخزين المؤقت"
 
-#: includes/model/Page.php:556 includes/model/Post.php:1118
+#: includes/model/Page.php:556 includes/model/Post.php:1115
 msgid "[Guest]"
 msgstr "[ضيف]"
 
