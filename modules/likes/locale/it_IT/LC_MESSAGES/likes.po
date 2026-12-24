@@ -68,10 +68,9 @@ msgstr "Post più like"
 msgid "An ID is required to like a post."
 msgstr "Un ID è necessario per aggiungere like a un post."
 
-#: modules/likes/likes.php:163 modules/likes/likes.php:208
-#: modules/likes/likes.php:305
-msgid "You do not have sufficient privileges to unlike posts."
-msgstr "Non si dispone di privilegi sufficienti per aggiungere unlike ai post."
+#: modules/likes/likes.php:163 modules/likes/likes.php:257
+msgid "You do not have sufficient privileges to like posts."
+msgstr "Non si dispone di privilegi sufficienti per aggiungere like ai post."
 
 #: modules/likes/likes.php:189
 msgid "Post liked."
@@ -81,13 +80,13 @@ msgstr "Like aggiunto al post."
 msgid "An ID is required to unlike a post."
 msgstr "Un ID è richiesto per aggiungere unlike a un post."
 
+#: modules/likes/likes.php:208 modules/likes/likes.php:305
+msgid "You do not have sufficient privileges to unlike posts."
+msgstr "Non si dispone di privilegi sufficienti per aggiungere unlike ai post."
+
 #: modules/likes/likes.php:234
 msgid "Post unliked."
 msgstr "Unlike aggiunto al post."
-
-#: modules/likes/likes.php:257
-msgid "You do not have sufficient privileges to like posts."
-msgstr "Non si dispone di privilegi sufficienti per aggiungere like ai post."
 
 #: modules/likes/likes.php:278 modules/likes/likes.php:522
 msgid "You like this."

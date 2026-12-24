@@ -68,12 +68,10 @@ msgstr "Beiträge mit den meisten Likes"
 msgid "An ID is required to like a post."
 msgstr "Zum liken einer Blogpost ist eine ID erforderlich."
 
-#: modules/likes/likes.php:163 modules/likes/likes.php:208
-#: modules/likes/likes.php:305
-msgid "You do not have sufficient privileges to unlike posts."
+#: modules/likes/likes.php:163 modules/likes/likes.php:257
+msgid "You do not have sufficient privileges to like posts."
 msgstr ""
-"Sie verfügen nicht über ausreichende Berechtigungen zum Unliken von "
-"Blogposts."
+"Sie verfügen nicht über ausreichende Berechtigungen zum Liken von Blogposts."
 
 #: modules/likes/likes.php:189
 msgid "Post liked."
@@ -83,14 +81,15 @@ msgstr "Blogpost geliked."
 msgid "An ID is required to unlike a post."
 msgstr "Zum unliken einer Blogpost ist eine ID erforderlich."
 
+#: modules/likes/likes.php:208 modules/likes/likes.php:305
+msgid "You do not have sufficient privileges to unlike posts."
+msgstr ""
+"Sie verfügen nicht über ausreichende Berechtigungen zum Unliken von "
+"Blogposts."
+
 #: modules/likes/likes.php:234
 msgid "Post unliked."
 msgstr "Blogpost unliked."
-
-#: modules/likes/likes.php:257
-msgid "You do not have sufficient privileges to like posts."
-msgstr ""
-"Sie verfügen nicht über ausreichende Berechtigungen zum Liken von Blogposts."
 
 #: modules/likes/likes.php:278 modules/likes/likes.php:522
 msgid "You like this."

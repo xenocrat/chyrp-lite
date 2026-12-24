@@ -66,10 +66,9 @@ msgstr "最喜欢的帖子"
 msgid "An ID is required to like a post."
 msgstr "喜欢一个帖子需要ID。"
 
-#: modules/likes/likes.php:163 modules/likes/likes.php:208
-#: modules/likes/likes.php:305
-msgid "You do not have sufficient privileges to unlike posts."
-msgstr "你没有权限不喜欢这篇帖子。"
+#: modules/likes/likes.php:163 modules/likes/likes.php:257
+msgid "You do not have sufficient privileges to like posts."
+msgstr "你没有权限喜欢这篇帖子。"
 
 #: modules/likes/likes.php:189
 msgid "Post liked."
@@ -79,13 +78,13 @@ msgstr "帖子已喜欢。"
 msgid "An ID is required to unlike a post."
 msgstr "不喜欢一个帖子需要ID。"
 
+#: modules/likes/likes.php:208 modules/likes/likes.php:305
+msgid "You do not have sufficient privileges to unlike posts."
+msgstr "你没有权限不喜欢这篇帖子。"
+
 #: modules/likes/likes.php:234
 msgid "Post unliked."
 msgstr "帖子已不喜欢。"
-
-#: modules/likes/likes.php:257
-msgid "You do not have sufficient privileges to like posts."
-msgstr "你没有权限喜欢这篇帖子。"
 
 #: modules/likes/likes.php:278 modules/likes/likes.php:522
 msgid "You like this."

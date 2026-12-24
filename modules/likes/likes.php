@@ -157,10 +157,10 @@
                     code:400
                 );
 
-            if (BOT_UA or !Visitor::current()->group->can("unlike_post")) {
+            if (BOT_UA or !Visitor::current()->group->can("like_post")) {
                 show_403(
                     __("Access Denied"),
-                    __("You do not have sufficient privileges to unlike posts.", "likes")
+                    __("You do not have sufficient privileges to like posts.", "likes")
                 );
             }
 

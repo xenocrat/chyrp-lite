@@ -56,9 +56,8 @@ msgid "An ID is required to like a post."
 msgstr ""
 
 #: modules/likes/likes.php:163
-#: modules/likes/likes.php:208
-#: modules/likes/likes.php:305
-msgid "You do not have sufficient privileges to unlike posts."
+#: modules/likes/likes.php:257
+msgid "You do not have sufficient privileges to like posts."
 msgstr ""
 
 #: modules/likes/likes.php:189
@@ -70,12 +69,13 @@ msgstr ""
 msgid "An ID is required to unlike a post."
 msgstr ""
 
-#: modules/likes/likes.php:234
-msgid "Post unliked."
+#: modules/likes/likes.php:208
+#: modules/likes/likes.php:305
+msgid "You do not have sufficient privileges to unlike posts."
 msgstr ""
 
-#: modules/likes/likes.php:257
-msgid "You do not have sufficient privileges to like posts."
+#: modules/likes/likes.php:234
+msgid "Post unliked."
 msgstr ""
 
 #: modules/likes/likes.php:278
