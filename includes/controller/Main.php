@@ -973,6 +973,14 @@
          */
         public function main_activate(
         ): never {
+            $config = Config::current();
+
+            if ($config->user_activation != User::ACTIVATION_EMAIL)
+                Flash::notice(
+                    __("Please contact the blog administrator for help with your account."),
+                    "/"
+                );
+
             if (logged_in())
                 Flash::notice(
                     __("You cannot activate an account because you are already logged in."),
@@ -995,7 +1003,8 @@
             $hash = token(
                 array(
                     $user->id,
-                    $user->login
+                    $user->login,
+                    $user->email
                 )
             );
 
@@ -1316,7 +1325,8 @@
                 array(
                     $created_at,
                     $user->id,
-                    $user->login
+                    $user->login,
+                    $user->email
                 )
             );
 
