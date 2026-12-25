@@ -4209,7 +4209,8 @@
             token(
                 array(
                     $user->id,
-                    $user->login
+                    $user->login,
+                    $user->email
                 )
             );
 
@@ -4260,7 +4261,8 @@
                 array(
                     $created_at,
                     $user->id,
-                    $user->login
+                    $user->login,
+                    $user->email
                 )
             );
 
