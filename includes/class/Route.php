@@ -107,6 +107,7 @@
          */
         public function init(
         ): bool {
+            $config = Config::current();
             $trigger = Trigger::current();
             $visitor = Visitor::current();
 
@@ -141,6 +142,18 @@
                         __("Access Denied"),
                         __("You are not allowed to view this site.")
                     );
+                }
+
+                # Log out the user if the account is not activated.
+                if ($config->user_activation != User::ACTIVATION_NONE) {
+                    if (logged_in() and !$visitor->approved) {
+                        redirect(
+                            url(
+                                "logout",
+                                MainController::current()
+                            )
+                        );
+                    }
                 }
 
                 $name = strtolower(
