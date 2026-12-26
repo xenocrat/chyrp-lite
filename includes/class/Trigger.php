@@ -14,7 +14,7 @@
 
         /**
          * Function: __construct
-         * Add predefined filters to implement Unicode emoji and Markdown support.
+         * Add a predefined filter to implement Markdown support.
          */
         private function __construct() {
             $config = Config::current();
