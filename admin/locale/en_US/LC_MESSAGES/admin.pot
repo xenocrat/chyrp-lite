@@ -132,7 +132,7 @@ msgstr ""
 #: admin/help/markdown.twig:3
 #: admin/help/markdown.twig:6
 #: admin/help/markdown.twig:13
-#: admin/pages/content_settings.twig:105
+#: admin/pages/content_settings.twig:92
 #: admin/partials/page_fields.twig:14
 #: admin/partials/post_fields.twig:56
 msgid "Markdown"
@@ -334,24 +334,6 @@ msgstr ""
 msgid "The slug is the URL-friendly identifying name for this post or page. You can enter the slug yourself or have it auto-generated when the post or page is created. A slug may contain only the letters a-z, the numbers 0-9, and hyphen-minus (&#8220;-&#8221;)."
 msgstr ""
 
-#: admin/help/unicode_emoticons.twig:3
-#: admin/help/unicode_emoticons.twig:6
-#: admin/pages/content_settings.twig:92
-msgid "Unicode Emoticons"
-msgstr ""
-
-#: admin/help/unicode_emoticons.twig:8
-msgid "You can have some emoticons converted to equivalent Unicode emoji when your content is displayed. Your original content is not modified, so you can turn this feature on and off at any time. The following conversions will occur:"
-msgstr ""
-
-#: admin/help/unicode_emoticons.twig:13
-msgid "Emoticon"
-msgstr ""
-
-#: admin/help/unicode_emoticons.twig:14
-msgid "Emoji"
-msgstr ""
-
 #: admin/javascripts/admin.js.php:56
 #: admin/javascripts/admin.js.php:62
 msgid "Toggle All"
@@ -511,7 +493,6 @@ msgid "Send and receive notifications when URLs are mentioned."
 msgstr ""
 
 #: admin/pages/content_settings.twig:94
-#: admin/pages/content_settings.twig:107
 #: admin/pages/export.twig:20
 #: admin/pages/export.twig:38
 #: admin/pages/export.twig:56
@@ -529,22 +510,18 @@ msgid "Help"
 msgstr ""
 
 #: admin/pages/content_settings.twig:100
-msgid "Display emoticons as Unicode emoji."
-msgstr ""
-
-#: admin/pages/content_settings.twig:113
 msgid "Compose blog content using Markdown text formatting."
 msgstr ""
 
-#: admin/pages/content_settings.twig:118
+#: admin/pages/content_settings.twig:105
 msgid "Monospace Font"
 msgstr ""
 
-#: admin/pages/content_settings.twig:123
+#: admin/pages/content_settings.twig:110
 msgid "Write with a monospace font."
 msgstr ""
 
-#: admin/pages/content_settings.twig:128
+#: admin/pages/content_settings.twig:115
 #: admin/pages/edit_group.twig:26
 #: admin/pages/edit_upload.twig:19
 #: admin/pages/edit_user.twig:65

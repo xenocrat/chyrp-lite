@@ -1285,7 +1285,7 @@ Controls and keeps track of all of the Triggers and events.
 
 Function: __construct
 ---------------------
-Add predefined filters to implement Unicode emoji and Markdown support.
+Add a predefined filter to implement Markdown support.
 
 
 Function: add
@@ -2524,20 +2524,6 @@ See Also:
     https://github.com/commonmark/CommonMark
     https://github.github.com/gfm/
     https://chyrplite.net/wiki/Chyrp-Flavoured-Markdown.html
-
-
-Function: emote
----------------
-Converts emoticons to Unicode emoji HTML entities.
-
-Parameters:
-    $text - The body of the post/page to parse.
-
-Returns:
-    The text with emoticons replaced by emoji.
-
-See Also:
-    http://www.unicode.org/charts/PDF/U1F600.pdf
 
 
 Function: fix

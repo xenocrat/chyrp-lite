@@ -76,7 +76,7 @@ msgstr "خطأ في قاعدة البيانات: %s"
 msgid "Route was initiated with an invalid Controller."
 msgstr "المُتحكم بالمسار المُدخل غير صالح."
 
-#: includes/class/Route.php:80 includes/class/Route.php:128
+#: includes/class/Route.php:80 includes/class/Route.php:129
 #: includes/controller/Admin.php:303 includes/controller/Admin.php:683
 #: includes/controller/Admin.php:690 includes/controller/Admin.php:824
 #: includes/controller/Admin.php:831 includes/controller/Admin.php:1076
@@ -100,30 +100,31 @@ msgstr "المُتحكم بالمسار المُدخل غير صالح."
 #: includes/controller/Admin.php:2501 includes/controller/Admin.php:2559
 #: includes/controller/Admin.php:3544 includes/controller/Admin.php:3638
 #: includes/controller/Admin.php:3786 includes/controller/Admin.php:3793
-#: includes/controller/Admin.php:3800 includes/controller/Admin.php:4189
+#: includes/controller/Admin.php:3800 includes/controller/Admin.php:4188
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
-#: includes/controller/Ajax.php:298 includes/controller/Main.php:1387
-#: includes/download.php:14 includes/error.php:210 includes/helpers.php:2602
-#: includes/helpers.php:2609 includes/helpers.php:2616
-#: includes/helpers.php:2631 includes/helpers.php:2640
-#: includes/helpers.php:2654 includes/helpers.php:2661
-#: includes/helpers.php:3093 includes/helpers.php:3106
-#: includes/helpers.php:3112 includes/helpers.php:3118
-#: includes/helpers.php:3159 includes/helpers.php:3165
-#: includes/helpers.php:3171 includes/helpers.php:3338
-#: includes/helpers.php:3344 includes/helpers.php:3350
-#: includes/helpers.php:3356 includes/helpers.php:3361
-#: includes/helpers.php:3366 includes/helpers.php:3371
-#: includes/helpers.php:3378 includes/lib/ThumbnailFile.php:323
+#: includes/controller/Ajax.php:298 includes/controller/Main.php:1397
+#: includes/download.php:14 includes/error.php:210 includes/helpers.php:2546
+#: includes/helpers.php:2553 includes/helpers.php:2560
+#: includes/helpers.php:2575 includes/helpers.php:2584
+#: includes/helpers.php:2598 includes/helpers.php:2605
+#: includes/helpers.php:3037 includes/helpers.php:3050
+#: includes/helpers.php:3056 includes/helpers.php:3062
+#: includes/helpers.php:3103 includes/helpers.php:3109
+#: includes/helpers.php:3115 includes/helpers.php:3282
+#: includes/helpers.php:3288 includes/helpers.php:3294
+#: includes/helpers.php:3300 includes/helpers.php:3305
+#: includes/helpers.php:3310 includes/helpers.php:3315
+#: includes/helpers.php:3322 includes/lib/ThumbnailFile.php:323
 #: includes/lib/ThumbnailFile.php:354 includes/lib/ThumbnailFile.php:408
 #: includes/lib/ThumbnailFile.php:469 includes/thumbnail.php:15
-#: install.php:1240 upgrade.php:183 upgrade.php:200 upgrade.php:217
+#: install.php:1239 upgrade.php:183 upgrade.php:200 upgrade.php:217
 #: upgrade.php:234 upgrade.php:251 upgrade.php:272 upgrade.php:318
 #: upgrade.php:335 upgrade.php:356 upgrade.php:373 upgrade.php:390
 #: upgrade.php:407 upgrade.php:428 upgrade.php:445 upgrade.php:579
 #: upgrade.php:596 upgrade.php:618 upgrade.php:651 upgrade.php:784
 #: upgrade.php:805 upgrade.php:813 upgrade.php:872 upgrade.php:918
+#: upgrade.php:935
 msgid "Error"
 msgstr "خطأ"
 
@@ -131,11 +132,11 @@ msgstr "خطأ"
 msgid "You ask way too much."
 msgstr "أنت تطلب الكثير جدا."
 
-#: includes/class/Route.php:129
+#: includes/class/Route.php:130
 msgid "Invalid action."
 msgstr "إجراء غير صحيح."
 
-#: includes/class/Route.php:141 includes/controller/Admin.php:208
+#: includes/class/Route.php:142 includes/controller/Admin.php:208
 #: includes/controller/Admin.php:238 includes/controller/Admin.php:291
 #: includes/controller/Admin.php:297 includes/controller/Admin.php:364
 #: includes/controller/Admin.php:394 includes/controller/Admin.php:421
@@ -174,20 +175,20 @@ msgstr "إجراء غير صحيح."
 #: includes/controller/Admin.php:3681 includes/controller/Admin.php:3719
 #: includes/controller/Admin.php:3737 includes/controller/Admin.php:3762
 #: includes/controller/Admin.php:3780 includes/controller/Admin.php:3848
-#: includes/controller/Admin.php:3924 includes/controller/Admin.php:3984
-#: includes/controller/Admin.php:3999 includes/controller/Admin.php:4062
-#: includes/controller/Admin.php:4076 includes/controller/Admin.php:4138
+#: includes/controller/Admin.php:3924 includes/controller/Admin.php:3983
+#: includes/controller/Admin.php:3998 includes/controller/Admin.php:4061
+#: includes/controller/Admin.php:4075 includes/controller/Admin.php:4137
 #: includes/controller/Ajax.php:64 includes/controller/Ajax.php:87
 #: includes/controller/Ajax.php:103 includes/controller/Ajax.php:109
 #: includes/controller/Ajax.php:140 includes/controller/Ajax.php:155
 #: includes/controller/Ajax.php:236 includes/controller/Ajax.php:242
 #: includes/controller/Ajax.php:286 includes/controller/Ajax.php:292
 #: includes/controller/Ajax.php:382 includes/controller/Ajax.php:388
-#: includes/controller/Main.php:614 includes/helpers.php:3100
+#: includes/controller/Main.php:614 includes/helpers.php:3044
 msgid "Access Denied"
 msgstr "تم رفض الوصول"
 
-#: includes/class/Route.php:142
+#: includes/class/Route.php:143
 msgid "You are not allowed to view this site."
 msgstr "غير مسموح لك بتصفح هذا الموقع."
 
@@ -273,20 +274,20 @@ msgstr "الريشة غير موجودة."
 #: includes/controller/Admin.php:3045 includes/controller/Admin.php:3504
 #: includes/controller/Admin.php:3595 includes/controller/Admin.php:3682
 #: includes/controller/Admin.php:3738 includes/controller/Admin.php:3781
-#: includes/controller/Admin.php:3925 includes/controller/Admin.php:4000
-#: includes/controller/Admin.php:4077 includes/controller/Ajax.php:65
+#: includes/controller/Admin.php:3925 includes/controller/Admin.php:3999
+#: includes/controller/Admin.php:4076 includes/controller/Ajax.php:65
 #: includes/controller/Ajax.php:110 includes/controller/Ajax.php:141
 #: includes/controller/Ajax.php:237 includes/controller/Ajax.php:287
 #: includes/controller/Ajax.php:383 includes/controller/Main.php:840
-#: includes/controller/Main.php:1042 includes/controller/Main.php:1140
-#: includes/controller/Main.php:1242 includes/controller/Main.php:1332
+#: includes/controller/Main.php:1051 includes/controller/Main.php:1149
+#: includes/controller/Main.php:1251 includes/controller/Main.php:1342
 msgid "Invalid authentication token."
 msgstr "رمز المصادقة غير صالح."
 
 #: includes/controller/Admin.php:304 includes/controller/Admin.php:2166
 #: includes/controller/Admin.php:2222 includes/controller/Admin.php:2308
 #: includes/controller/Admin.php:2392 includes/controller/Admin.php:2502
-#: includes/controller/Admin.php:2560 includes/controller/Admin.php:4190
+#: includes/controller/Admin.php:2560 includes/controller/Admin.php:4189
 #: includes/controller/Ajax.php:39 includes/controller/Ajax.php:166
 #: includes/controller/Ajax.php:187 includes/controller/Ajax.php:252
 #: includes/controller/Ajax.php:299 includes/download.php:15
@@ -372,7 +373,7 @@ msgid "Page created!"
 msgstr "تم إنشاء الصفحة!"
 
 #: includes/controller/Admin.php:741 includes/controller/Admin.php:881
-#: includes/controller/Admin.php:2357 includes/controller/Admin.php:4099
+#: includes/controller/Admin.php:2357 includes/controller/Admin.php:4098
 msgid "View page!"
 msgstr "عرض الصفحة!"
 
@@ -435,13 +436,13 @@ msgid "That username is already in use."
 msgstr "اسم المستخدم هذا مُسجل مسبقاً."
 
 #: includes/controller/Admin.php:1102 includes/controller/Main.php:871
-#: includes/controller/Main.php:1337 install.php:897
+#: includes/controller/Main.php:1347 install.php:897
 msgid "Passwords cannot be blank."
 msgstr "لا يمكن أن تكون كلمات المرور فارغة."
 
 #: includes/controller/Admin.php:1109 includes/controller/Admin.php:1343
-#: includes/controller/Main.php:875 includes/controller/Main.php:1158
-#: includes/controller/Main.php:1341 install.php:811 install.php:899
+#: includes/controller/Main.php:875 includes/controller/Main.php:1167
+#: includes/controller/Main.php:1351 install.php:811 install.php:899
 msgid "Passwords do not match."
 msgstr "كلمة المرور غير متطابقة."
 
@@ -451,18 +452,18 @@ msgstr "الرجاء وضع كلمة مرور أقوى لهذا المستخدم
 
 #: includes/controller/Admin.php:1121 includes/controller/Admin.php:1358
 #: includes/controller/Admin.php:3787 includes/controller/Main.php:881
-#: includes/controller/Main.php:1165 install.php:902
+#: includes/controller/Main.php:1174 install.php:902
 msgid "Email address cannot be blank."
 msgstr "لا يمكن أن يكون عنوان البريد الإلكتروني فارغاً."
 
 #: includes/controller/Admin.php:1128 includes/controller/Admin.php:1365
 #: includes/controller/Admin.php:3794 includes/controller/Main.php:885
-#: includes/controller/Main.php:1169 install.php:904
+#: includes/controller/Main.php:1178 install.php:904
 msgid "Invalid email address."
 msgstr "عنوان البريد الإلكتروني غير صالح."
 
 #: includes/controller/Admin.php:1135 includes/controller/Admin.php:1372
-#: includes/controller/Main.php:892 includes/controller/Main.php:1176
+#: includes/controller/Main.php:892 includes/controller/Main.php:1185
 msgid "Invalid website URL."
 msgstr "رابط الموقع غير صالح."
 
@@ -502,7 +503,7 @@ msgstr "المستخدم غير موجود."
 msgid "You do not have sufficient privileges to edit this user."
 msgstr "ليس لديك صلاحيات كافية لتحرير هذا المستخدم."
 
-#: includes/controller/Admin.php:1335 includes/controller/Main.php:1152
+#: includes/controller/Admin.php:1335 includes/controller/Main.php:1161
 msgid "Password not confirmed."
 msgstr "كلمة المرور غير مؤكدة."
 
@@ -529,8 +530,8 @@ msgstr "لا يمكنك حذف حسابك الخاص."
 #: includes/controller/Admin.php:1577 includes/controller/Admin.php:1609
 #: includes/controller/Admin.php:1982 includes/controller/Admin.php:2011
 #: includes/controller/Admin.php:2033 includes/controller/Admin.php:2055
-#: includes/controller/Admin.php:4012 includes/controller/Admin.php:4021
-#: includes/controller/Admin.php:4030
+#: includes/controller/Admin.php:4011 includes/controller/Admin.php:4020
+#: includes/controller/Admin.php:4029
 msgid "Gone"
 msgstr "ذهب"
 
@@ -602,7 +603,7 @@ msgstr "مجموعة الأعضاء الجديدة غير موجودة."
 msgid "New member group must be specified."
 msgstr "يجب تحديد مجموعة الأعضاء الجديدة."
 
-#: includes/controller/Admin.php:2012 includes/controller/Admin.php:4013
+#: includes/controller/Admin.php:2012 includes/controller/Admin.php:4012
 msgid "New administrator group does not exist."
 msgstr "مجموعة إداريين جديدة غير موجودة."
 
@@ -610,7 +611,7 @@ msgstr "مجموعة إداريين جديدة غير موجودة."
 msgid "New administrator group must be specified."
 msgstr "يجب تحديد مجموعة إدارية جديدة."
 
-#: includes/controller/Admin.php:2034 includes/controller/Admin.php:4022
+#: includes/controller/Admin.php:2034 includes/controller/Admin.php:4021
 msgid "New default group does not exist."
 msgstr "المجموعة الافتراضية الجديدة غير موجودة."
 
@@ -618,7 +619,7 @@ msgstr "المجموعة الافتراضية الجديدة غير موجودة
 msgid "New default group must be specified."
 msgstr "يجب تحديد مجموعة افتراضية جديدة."
 
-#: includes/controller/Admin.php:2056 includes/controller/Admin.php:4031
+#: includes/controller/Admin.php:2056 includes/controller/Admin.php:4030
 msgid "New guest group does not exist."
 msgstr "مجموعة الزوار الجديدة غير موجودة."
 
@@ -651,16 +652,16 @@ msgstr "الملف غير موجود."
 msgid "You did not select anything to upload."
 msgstr "لم تحدد أي شيء لتحميله."
 
-#: includes/controller/Admin.php:2257 includes/helpers.php:3094
+#: includes/controller/Admin.php:2257 includes/helpers.php:3038
 msgid "Uploaded file is of an unsupported type."
 msgstr "إمتداد الملف المرفوع غير مدعوم."
 
-#: includes/controller/Admin.php:2276 includes/helpers.php:3101
+#: includes/controller/Admin.php:2276 includes/helpers.php:3045
 msgid "Only uploaded files are accepted."
 msgstr "يتم قبول الملفات المرفوعة فقط."
 
-#: includes/controller/Admin.php:2282 includes/helpers.php:3119
-#: includes/helpers.php:3172 includes/helpers.php:3362
+#: includes/controller/Admin.php:2282 includes/helpers.php:3063
+#: includes/helpers.php:3116 includes/helpers.php:3306
 msgid "Failed to write file to disk."
 msgstr "فشل في كتابة الملف على القرص."
 
@@ -810,8 +811,8 @@ msgid "Extension disabled."
 msgstr "تم تعطيل الملحق."
 
 #: includes/controller/Admin.php:3676 includes/controller/Admin.php:3763
-#: includes/controller/Admin.php:3849 includes/controller/Admin.php:3985
-#: includes/controller/Admin.php:4063 includes/controller/Admin.php:4139
+#: includes/controller/Admin.php:3849 includes/controller/Admin.php:3984
+#: includes/controller/Admin.php:4062 includes/controller/Admin.php:4138
 msgid "You do not have sufficient privileges to change settings."
 msgstr "ليس لديك الصلاحيات كافية لتغيير الإعدادات."
 
@@ -839,8 +840,8 @@ msgstr "تم بدء المعاينة."
 msgid "Invalid canonical URL."
 msgstr "عنوان URL الأساسي غير صالح."
 
-#: includes/controller/Admin.php:3835 includes/controller/Admin.php:3971
-#: includes/controller/Admin.php:4049 includes/controller/Admin.php:4125
+#: includes/controller/Admin.php:3835 includes/controller/Admin.php:3970
+#: includes/controller/Admin.php:4048 includes/controller/Admin.php:4124
 msgid "Settings updated."
 msgstr "تم تحديث الإعدادات."
 
@@ -856,99 +857,99 @@ msgstr ""
 msgid "JSON"
 msgstr ""
 
-#: includes/controller/Admin.php:4089
+#: includes/controller/Admin.php:4088
 msgid "My Awesome Homepage"
 msgstr "موقعي الرائع"
 
-#: includes/controller/Admin.php:4090
+#: includes/controller/Admin.php:4089
 msgid "Nothing here yet!"
 msgstr "لا شيء هنا بعد!"
 
-#: includes/controller/Admin.php:4098
+#: includes/controller/Admin.php:4097
 msgid "Page created."
 msgstr "تم إنشاء الصفحة."
 
-#: includes/controller/Admin.php:4119
+#: includes/controller/Admin.php:4118
 msgid "Clean URLs have been disabled because URL rewriting is not active."
 msgstr "تم تعطيل عناوين URL النظيفة لأن إعادة كتابة عنوان URL غير نشطة."
 
-#: includes/controller/Admin.php:4203
+#: includes/controller/Admin.php:4202
 msgid "Help"
 msgstr "مساعدة"
 
-#: includes/controller/Admin.php:4242
+#: includes/controller/Admin.php:4241
 msgid "Write"
 msgstr "الكتابة"
 
-#: includes/controller/Admin.php:4247
+#: includes/controller/Admin.php:4246
 msgid "Manage"
 msgstr "الإدارة"
 
-#: includes/controller/Admin.php:4252
+#: includes/controller/Admin.php:4251
 msgid "Settings"
 msgstr "الإعدادات"
 
-#: includes/controller/Admin.php:4257
+#: includes/controller/Admin.php:4256
 msgid "Extend"
 msgstr "التخصيص"
 
-#: includes/controller/Admin.php:4268
+#: includes/controller/Admin.php:4267
 msgid "Page"
 msgstr "الصفحة"
 
-#: includes/controller/Admin.php:4308
+#: includes/controller/Admin.php:4307
 msgid "Posts"
 msgstr "المنشورات"
 
-#: includes/controller/Admin.php:4320
+#: includes/controller/Admin.php:4319
 msgid "Pages"
 msgstr "الصفحات"
 
-#: includes/controller/Admin.php:4332 includes/controller/Admin.php:4403
+#: includes/controller/Admin.php:4331 includes/controller/Admin.php:4402
 msgid "Users"
 msgstr "المستخدمون"
 
-#: includes/controller/Admin.php:4345
+#: includes/controller/Admin.php:4344
 msgid "Groups"
 msgstr "المجموعات"
 
-#: includes/controller/Admin.php:4358
+#: includes/controller/Admin.php:4357
 msgid "Uploads"
 msgstr "التحميلات"
 
-#: includes/controller/Admin.php:4370
+#: includes/controller/Admin.php:4369
 msgid "Caches"
 msgstr "التخزين المؤقت"
 
-#: includes/controller/Admin.php:4380
+#: includes/controller/Admin.php:4379
 msgid "Import"
 msgstr "استيراد"
 
-#: includes/controller/Admin.php:4383
+#: includes/controller/Admin.php:4382
 msgid "Export"
 msgstr "تصدير"
 
-#: includes/controller/Admin.php:4401
+#: includes/controller/Admin.php:4400
 msgid "General"
 msgstr "عام"
 
-#: includes/controller/Admin.php:4402
+#: includes/controller/Admin.php:4401
 msgid "Content"
 msgstr "المحتوى"
 
-#: includes/controller/Admin.php:4404
+#: includes/controller/Admin.php:4403
 msgid "Routes"
 msgstr "المسارات"
 
-#: includes/controller/Admin.php:4425
+#: includes/controller/Admin.php:4424
 msgid "Modules"
 msgstr "الملحقات"
 
-#: includes/controller/Admin.php:4426
+#: includes/controller/Admin.php:4425
 msgid "Feathers"
 msgstr "الريش"
 
-#: includes/controller/Admin.php:4427
+#: includes/controller/Admin.php:4426
 msgid "Themes"
 msgstr "السمات"
 
@@ -1032,7 +1033,7 @@ msgstr "التسجيل متوقف."
 msgid "You cannot register an account because you are already logged in."
 msgstr "لا يمكنك التسجيل لأنك بالفعل مُسجل الدخول."
 
-#: includes/controller/Main.php:845 includes/controller/Main.php:1047
+#: includes/controller/Main.php:845 includes/controller/Main.php:1056
 msgid "Incorrect captcha response."
 msgstr "كلمة التحقق غير صحيحة."
 
@@ -1040,7 +1041,7 @@ msgstr "كلمة التحقق غير صحيحة."
 msgid "Please enter a username for your account."
 msgstr "الرجاء إدخال اسم المستخدم للحساب الخاص بك."
 
-#: includes/controller/Main.php:918 includes/controller/Main.php:1359
+#: includes/controller/Main.php:918 includes/controller/Main.php:1369
 msgid "Please consider setting a stronger password for your account."
 msgstr "الرجاء وضع كلمة مرور أقوى لحسابك."
 
@@ -1048,7 +1049,7 @@ msgstr "الرجاء وضع كلمة مرور أقوى لحسابك."
 msgid "We have emailed you an activation link."
 msgstr "تم إرسال رابط التفعيل بريدك الإلكتروني."
 
-#: includes/controller/Main.php:937 includes/controller/Main.php:1078
+#: includes/controller/Main.php:937 includes/controller/Main.php:1087
 msgid "The blog administrator must activate your account."
 msgstr "يجب على مسؤول المدونة تفعيل حسابك."
 
@@ -1056,7 +1057,7 @@ msgstr "يجب على مسؤول المدونة تفعيل حسابك."
 msgid "Your account has been created."
 msgstr "تم إنشاء حسابك."
 
-#: includes/controller/Main.php:957 includes/controller/Main.php:1017
+#: includes/controller/Main.php:957 includes/controller/Main.php:1026
 msgid "Your account is now active."
 msgstr "حسابك مُفعل الآن."
 
@@ -1064,89 +1065,89 @@ msgstr "حسابك مُفعل الآن."
 msgid "Register"
 msgstr "تسجيل"
 
-#: includes/controller/Main.php:978
-msgid "You cannot activate an account because you are already logged in."
-msgstr "لا يمكنك تفعيل الحساب لأنك مسجل الدخول مسبقاً."
-
-#: includes/controller/Main.php:991 includes/controller/Main.php:1004
-#: includes/controller/Main.php:1235 includes/controller/Main.php:1311
-#: includes/controller/Main.php:1325
+#: includes/controller/Main.php:980 includes/controller/Main.php:999
+#: includes/controller/Main.php:1013 includes/controller/Main.php:1244
+#: includes/controller/Main.php:1320 includes/controller/Main.php:1335
 msgid "Please contact the blog administrator for help with your account."
 msgstr "الرجاء الاتصال بمسؤول المدونة للحصول على المساعدة بخصوص حسابك."
 
-#: includes/controller/Main.php:1010
+#: includes/controller/Main.php:986
+msgid "You cannot activate an account because you are already logged in."
+msgstr "لا يمكنك تفعيل الحساب لأنك مسجل الدخول مسبقاً."
+
+#: includes/controller/Main.php:1019
 msgid "Your account has already been activated."
 msgstr "تم تفعيل حسابك مسبقاً."
 
-#: includes/controller/Main.php:1035
+#: includes/controller/Main.php:1044
 msgid "You are already logged in."
 msgstr "أنت مُسجل الدخول بالفعل."
 
-#: includes/controller/Main.php:1058
+#: includes/controller/Main.php:1067
 msgid "Incorrect username and/or password."
 msgstr "خطأ في اسم المستخدم أو كلمة المرور."
 
-#: includes/controller/Main.php:1070
+#: includes/controller/Main.php:1079
 msgid "You must activate your account before you log in."
 msgstr "يجب عليك تفعيل حسابك قبل تسجيل الدخول."
 
-#: includes/controller/Main.php:1089
+#: includes/controller/Main.php:1098
 msgid "Logged in."
 msgstr "تم تسجيل الدخول."
 
-#: includes/controller/Main.php:1098 includes/error.php:286
+#: includes/controller/Main.php:1107 includes/error.php:286
 msgid "Log in"
 msgstr "تسجيل الدخول"
 
-#: includes/controller/Main.php:1110
+#: includes/controller/Main.php:1119
 msgid "You aren't logged in."
 msgstr "لم تقم بتسجيل الدخول."
 
-#: includes/controller/Main.php:1117
+#: includes/controller/Main.php:1126
 msgid "Logged out."
 msgstr "تم تسجيل الخروج."
 
-#: includes/controller/Main.php:1133
+#: includes/controller/Main.php:1142
 msgid "You must be logged in to access user controls."
 msgstr "يجب عليك تسجيل الدخول للوصول إلى الملف الشخصي."
 
-#: includes/controller/Main.php:1192
+#: includes/controller/Main.php:1201
 msgid "Incorrect password."
 msgstr "كلمة مرور غير صحيحة."
 
-#: includes/controller/Main.php:1206 includes/controller/Main.php:1363
+#: includes/controller/Main.php:1215 includes/controller/Main.php:1373
 msgid "Your profile has been updated."
 msgstr "تم تحديث ملفك الشخصي."
 
-#: includes/controller/Main.php:1215
+#: includes/controller/Main.php:1224
 msgid "Controls"
 msgstr "الملف الشخصي"
 
-#: includes/controller/Main.php:1229 includes/controller/Main.php:1283
+#: includes/controller/Main.php:1238 includes/controller/Main.php:1292
 msgid "You cannot reset your password because you are already logged in."
 msgstr "لا يمكنك إعادة تعيين كلمة المرور الخاصة بك لأنك مسجل الدخول مسبقاً."
 
-#: includes/controller/Main.php:1247
+#: includes/controller/Main.php:1256
 msgid "Please enter your username."
 msgstr "رجاءاً أدخل اسم المستخدم الخاص بك."
 
-#: includes/controller/Main.php:1259
+#: includes/controller/Main.php:1268
 msgid "We have emailed you a password reset link."
 msgstr "لقد أرسلنا إليك عبر البريد الإلكتروني رابط إعادة تعيين كلمة المرور."
 
-#: includes/controller/Main.php:1268
+#: includes/controller/Main.php:1277
 msgid "Lost password"
 msgstr "نسيت كلمة المرور"
 
-#: includes/controller/Main.php:1300
+#: includes/controller/Main.php:1309
 msgid "The link has expired. Please try again."
 msgstr "انتهت صلاحية الرابط. يرجى المحاولة مرة أخرى."
 
-#: includes/controller/Main.php:1375
+#: includes/controller/Main.php:1385
 msgid "Reset password"
 msgstr "إعادة تعيين كلمة المرور"
 
-#: includes/controller/Main.php:1388 includes/helpers.php:2603
+#: includes/controller/Main.php:1398 includes/helpers.php:2547
 msgid "Webmention support is disabled for this site."
 msgstr "تم تعطيل دعم Webmention لهذا الموقع."
 
@@ -1183,101 +1184,101 @@ msgstr "ليس لديك الصلاحيّات الكافية للوصول إلى 
 msgid "The requested resource was not found."
 msgstr "لم يتم العثور على المورد المطلوب."
 
-#: includes/helpers.php:2610
+#: includes/helpers.php:2554
 msgid "The URL for your page is not valid."
 msgstr "عنوان URL لصفحتك غير صالح."
 
-#: includes/helpers.php:2617
+#: includes/helpers.php:2561
 msgid "The URL for our page is not valid."
 msgstr "عنوان URL لصفحتنا غير صالح."
 
-#: includes/helpers.php:2632
+#: includes/helpers.php:2576
 msgid "The source and target URLs cannot be the same."
 msgstr "لا يمكن أن تكون عناوين URL المصدر والهدف هي نفسها."
 
-#: includes/helpers.php:2641
+#: includes/helpers.php:2585
 msgid "We have not published at that URL."
 msgstr "لم ننشر في ذلك الرابط."
 
-#: includes/helpers.php:2655
+#: includes/helpers.php:2599
 msgid "You have not published at that URL."
 msgstr "لم تقم بالنشر في هذا الرابط."
 
-#: includes/helpers.php:2662
+#: includes/helpers.php:2606
 msgid "Your page does not link to our page."
 msgstr "الصفحة الخاصة بك غير مرتبطة بصفحتنا."
 
-#: includes/helpers.php:2866
+#: includes/helpers.php:2810
 msgid "Please create the uploads directory."
 msgstr "الرجاء إنشاء مجلد الرفع."
 
-#: includes/helpers.php:2868
+#: includes/helpers.php:2812
 msgid "Please make the uploads directory writable."
 msgstr "يرجى جعل مجلد الرفع قابل للكتابة."
 
-#: includes/helpers.php:2890
+#: includes/helpers.php:2834
 #, php-format
 msgid "%s module is missing."
 msgstr "الملحق %s غير موجود."
 
-#: includes/helpers.php:2903
+#: includes/helpers.php:2847
 #, php-format
 msgid "%s module is damaged."
 msgstr "الملحق %s معطوب."
 
-#: includes/helpers.php:2922
+#: includes/helpers.php:2866
 #, php-format
 msgid "%s feather is missing."
 msgstr "الريشة %s غير موجودة."
 
-#: includes/helpers.php:2935
+#: includes/helpers.php:2879
 #, php-format
 msgid "%s feather is damaged."
 msgstr "الريشة %s معطوبة."
 
-#: includes/helpers.php:3013 includes/helpers.php:3039
+#: includes/helpers.php:2957 includes/helpers.php:2983
 #, php-format
 msgid "Execution of %s has been canceled."
 msgstr "تم إلغاء تنفيذ %s."
 
-#: includes/helpers.php:3107 includes/helpers.php:3160
+#: includes/helpers.php:3051 includes/helpers.php:3104
 msgid "Upload path does not exist."
 msgstr "مسار مجلد الرفع غير موجود."
 
-#: includes/helpers.php:3113 includes/helpers.php:3166
+#: includes/helpers.php:3057 includes/helpers.php:3110
 msgid "Upload path is not writable."
 msgstr "مسار مجلد الرفع غير قابل للكتابة."
 
-#: includes/helpers.php:3339
+#: includes/helpers.php:3283
 msgid ""
 "The uploaded file exceeds the <code>upload_max_filesize</code> directive in "
 "php.ini."
 msgstr "الملف الذي تم رفعه يتجاوز <code>upload_max_filesize</code> في php.ini."
 
-#: includes/helpers.php:3345
+#: includes/helpers.php:3289
 msgid ""
 "The uploaded file exceeds the <code>MAX_FILE_SIZE</code> directive in the "
 "HTML form."
 msgstr "الملف الذي تم رفعه يتجاوز <code>MAX_FILE_SIZE</code> في نموذج HTML."
 
-#: includes/helpers.php:3351
+#: includes/helpers.php:3295
 msgid "The uploaded file was only partially uploaded."
 msgstr "تم رفع الملف بشكل جزئي."
 
-#: includes/helpers.php:3357
+#: includes/helpers.php:3301
 msgid "Missing a temporary folder."
 msgstr "المجلد المؤقت غير موجود."
 
-#: includes/helpers.php:3367
+#: includes/helpers.php:3311
 msgid "File upload was stopped by a PHP extension."
 msgstr "تم إيقاف رفع الملف من قبل ملحق PHP."
 
-#: includes/helpers.php:3372
+#: includes/helpers.php:3316
 #, php-format
 msgid "File upload failed with error %d."
 msgstr "فشل رفع الملف مع خطأ %d."
 
-#: includes/helpers.php:3379
+#: includes/helpers.php:3323
 #, php-format
 msgid ""
 "The uploaded file exceeds the maximum size of %d Megabytes allowed by this "
@@ -1285,76 +1286,76 @@ msgid ""
 msgstr ""
 "الملف الذي رفعته يتجاوز الحد الأقصى (%d ميجابايت) المسموح به لهذا الموقع."
 
-#: includes/helpers.php:3987
+#: includes/helpers.php:3931
 #, php-format
 msgid "JSON encoding error: %s"
 msgstr "خطأ ترميز JSON: %s"
 
-#: includes/helpers.php:4017
+#: includes/helpers.php:3961
 #, php-format
 msgid "JSON decoding error: %s"
 msgstr "خطأ في فك الترميز JSON: %s"
 
-#: includes/helpers.php:4108
+#: includes/helpers.php:4052
 msgid "Failed to create Zip archive."
 msgstr "فشل إنشاء أرشيف مضغوط."
 
-#: includes/helpers.php:4225
+#: includes/helpers.php:4170
 #, php-format
 msgid "Activate your account at %s"
 msgstr "تفعيل حسابك في %s"
 
-#: includes/helpers.php:4227 includes/helpers.php:4278
-#: includes/helpers.php:4317
+#: includes/helpers.php:4172 includes/helpers.php:4224
+#: includes/helpers.php:4263
 #, php-format
 msgid "Hello, %s."
 msgstr "مرحباً، %s."
 
-#: includes/helpers.php:4230 includes/helpers.php:4320
+#: includes/helpers.php:4175 includes/helpers.php:4266
 msgid "You are receiving this message because you registered a new account."
 msgstr "لقد تلقيت هذه الرسالة لأنك سجلت حِساب جديد."
 
-#: includes/helpers.php:4233
+#: includes/helpers.php:4178
 msgid "Visit this link to activate your account:"
 msgstr "قم بزيارة هذا الرابط لتفعيل حسابك:"
 
-#: includes/helpers.php:4276
+#: includes/helpers.php:4222
 #, php-format
 msgid "Reset your password at %s"
 msgstr "إعادة تعيين كلمة مرورك في %s"
 
-#: includes/helpers.php:4281
+#: includes/helpers.php:4227
 msgid "You are receiving this message because you requested a new password."
 msgstr "لقد تلقيت هذه الرسالة لأنك طلبت كلمة مرور جديدة."
 
-#: includes/helpers.php:4284
+#: includes/helpers.php:4230
 msgid "Visit this link to reset your password:"
 msgstr "قم بزيارة هذا الرابط لإعادة تعيين كلمة مرورك:"
 
-#: includes/helpers.php:4315
+#: includes/helpers.php:4261
 #, php-format
 msgid "Welcome to %s"
 msgstr "مرحبا بكم في %s"
 
-#: includes/helpers.php:4323
+#: includes/helpers.php:4269
 msgid "Visit this link to log in:"
 msgstr "قم بزيارة هذا الرابط لتسجيل الدخول:"
 
-#: includes/helpers.php:4354
+#: includes/helpers.php:4300
 #, php-format
 msgid "New user at %s"
 msgstr "مستخدم جديد في %s"
 
-#: includes/helpers.php:4356
+#: includes/helpers.php:4302
 msgid "Hello, administrator."
 msgstr "مرحبا، أيها المسؤول."
 
-#: includes/helpers.php:4359
+#: includes/helpers.php:4305
 msgid ""
 "You are receiving this message because a new user account was registered."
 msgstr "أنت تتلقى هذه الرسالة لأن حساب مستخدم جديد تم تسجيله."
 
-#: includes/helpers.php:4362
+#: includes/helpers.php:4308
 msgid "Visit this link to activate the user account:"
 msgstr "قم بزيارة هذا الرابط لتفعيل حساب المستخدم الخاص بهم:"
 
@@ -1362,22 +1363,22 @@ msgstr "قم بزيارة هذا الرابط لتفعيل حساب المستخ
 msgid "Guest"
 msgstr "ضيف"
 
-#: includes/lib/Leaf.php:524
+#: includes/lib/Leaf.php:523
 #, php-format
 msgid "%s GB"
 msgstr "%s جيجابايت"
 
-#: includes/lib/Leaf.php:529
+#: includes/lib/Leaf.php:528
 #, php-format
 msgid "%s MB"
 msgstr "%s ميجابايت"
 
-#: includes/lib/Leaf.php:533
+#: includes/lib/Leaf.php:532
 #, php-format
 msgid "%s KB"
 msgstr "%s كيلوبايت"
 
-#: includes/lib/Leaf.php:777
+#: includes/lib/Leaf.php:776
 msgid "Image source"
 msgstr "مصدر الصورة"
 
@@ -1593,62 +1594,63 @@ msgstr "تعذر تحديد المسار المطلق لقاعدة بيانات.
 msgid "Please make the database writable by the server."
 msgstr "الرجاء جعل قاعدة بيانات قابلة للكتابة بواسطة الخادم."
 
-#: install.php:1241 upgrade.php:184 upgrade.php:201 upgrade.php:218
+#: install.php:1240 upgrade.php:184 upgrade.php:201 upgrade.php:218
 #: upgrade.php:235 upgrade.php:252 upgrade.php:273 upgrade.php:319
 #: upgrade.php:336 upgrade.php:357 upgrade.php:374 upgrade.php:391
 #: upgrade.php:408 upgrade.php:429 upgrade.php:446 upgrade.php:580
 #: upgrade.php:597 upgrade.php:619 upgrade.php:652 upgrade.php:785
 #: upgrade.php:806 upgrade.php:814 upgrade.php:873 upgrade.php:919
+#: upgrade.php:936
 msgid "Could not write the configuration file."
 msgstr "تعذر إنشاء ملف الإعدادات."
 
-#: install.php:1266
+#: install.php:1265
 msgid "Database Setup"
 msgstr "إعداد قاعدة البيانات"
 
-#: install.php:1268
+#: install.php:1267
 msgid "Adapter"
 msgstr ""
 
-#: install.php:1282
+#: install.php:1281
 msgid "Host"
 msgstr "الخادم"
 
-#: install.php:1286
+#: install.php:1285
 msgid "Port"
 msgstr ""
 
-#: install.php:1286 install.php:1315
+#: install.php:1285 install.php:1314
 msgid "(optional)"
 msgstr "(اختياري)"
 
-#: install.php:1290 install.php:1353
+#: install.php:1289 install.php:1352
 msgid "Username"
 msgstr "اسم المستخدم"
 
-#: install.php:1294 install.php:1357
+#: install.php:1293 install.php:1356
 msgid "Password"
 msgstr "كلمة المرور"
 
-#: install.php:1298
+#: install.php:1297
 msgid "Database"
 msgstr "قاعدة البيانات"
 
-#: install.php:1300
+#: install.php:1299
 msgid "(absolute or relative path)"
 msgstr "(المسار المطلق أو النسبي)"
 
-#: install.php:1306
+#: install.php:1305
 msgid "Make sure your PostgreSQL database uses UTF-8 encoding."
 msgstr "تأكد من قاعدة بيانات PostgreSQL يستخدم الترميز UTF-8."
 
-#: install.php:1309
+#: install.php:1308
 msgid ""
 "The collation <code>utf8mb4_general_ci</code> is recommended for your MySQL "
 "database."
 msgstr "يوصى بالترتيب <code>utf8mb4_general_ci</code> لقاعدة بيانات MySQL."
 
-#: install.php:1312
+#: install.php:1311
 msgid ""
 "Be sure to put your SQLite database outside the document root directory, "
 "otherwise visitors will be able to download it."
@@ -1656,122 +1658,122 @@ msgstr ""
 "تأكد من وضع قاعدة بيانات SQLite خارج المجلد الأساسي، وإلا سيتمكن الزوار من "
 "تنزيلها."
 
-#: install.php:1315
+#: install.php:1314
 msgid "Table Prefix"
 msgstr "بادئة الجدول"
 
-#: install.php:1318
+#: install.php:1317
 msgid "Website Setup"
 msgstr "إعداد الموقع"
 
-#: install.php:1320
+#: install.php:1319
 msgid "Chyrp URL"
 msgstr "رابط Chyrp"
 
-#: install.php:1324
+#: install.php:1323
 msgid "Site Name"
 msgstr "اسم الموقع"
 
-#: install.php:1325
+#: install.php:1324
 msgid "My Awesome Site"
 msgstr "موقعي الرائع"
 
-#: install.php:1328
+#: install.php:1327
 msgid "Description"
 msgstr "الوصف"
 
-#: install.php:1332
+#: install.php:1331
 msgid "Time Zone"
 msgstr "المنطقة الزمنية"
 
-#: install.php:1342
+#: install.php:1341
 msgid "Language"
 msgstr "اللغة"
 
-#: install.php:1351
+#: install.php:1350
 msgid "Admin Account"
 msgstr "حساب المدير"
 
-#: install.php:1361
+#: install.php:1360
 msgid "Confirm Password"
 msgstr "تأكيد كلمة المرور"
 
-#: install.php:1365
+#: install.php:1364
 msgid "Email Address"
 msgstr "البريد الإلكتروني"
 
-#: install.php:1368
+#: install.php:1367
 msgid "Install me!"
 msgstr "قم بتثبيتي!"
 
-#: install.php:1371
+#: install.php:1370
 msgid "Installation Complete"
 msgstr "اكتمل التثبيت"
 
-#: install.php:1372 upgrade.php:1547
+#: install.php:1371 upgrade.php:1565
 msgid "What now?"
 msgstr "ماذا الآن؟"
 
-#: install.php:1374
+#: install.php:1373
 msgid "Delete <em>install.php</em>, you won't need it anymore."
 msgstr "احذف <em>install.php</em>، لن تحتاج إليه بعد الآن."
 
-#: install.php:1375
+#: install.php:1374
 msgid "Log in to your site and configure things to your liking."
 msgstr "سجّل الدخول إلى موقعك وقم بتهيئة الأشياء كيفما أحببت."
 
-#: install.php:1378 upgrade.php:1554
+#: install.php:1377 upgrade.php:1572
 msgid "Take me to my site!"
 msgstr "خذني إلى موقعي!"
 
-#: upgrade.php:932
+#: upgrade.php:949
 msgid "Chyrp Lite Upgrader"
 msgstr "ترقية Chyrp Lite"
 
-#: upgrade.php:1438
+#: upgrade.php:1455
 msgid "Password cannot be blank."
 msgstr "لا يمكن أن تكون كلمة المرور فارغة."
 
-#: upgrade.php:1459
+#: upgrade.php:1476
 msgid "Invalid password."
 msgstr "كلمة المرور غير صالحة."
 
-#: upgrade.php:1532
+#: upgrade.php:1550
 msgid "Halt!"
 msgstr "إيقاف!"
 
-#: upgrade.php:1533
+#: upgrade.php:1551
 msgid "Please take these precautionary measures before you upgrade:"
 msgstr "يرجى اتخاذ هذه التدابير الاحترازية قبل الترقية:"
 
-#: upgrade.php:1535
+#: upgrade.php:1553
 msgid "<strong>Backup your database before proceeding!</strong>"
 msgstr "<strong>قم بنسخ قاعدة البيانات الخاصة بك قبل المتابعة!</strong>"
 
-#: upgrade.php:1536
+#: upgrade.php:1554
 msgid "Tell your users that your site is offline for maintenance."
 msgstr "أخبر المستخدمين أن موقعك متوقف للصيانة."
 
-#: upgrade.php:1540
+#: upgrade.php:1558
 msgid "Administrator Password"
 msgstr "كلمة مرور المسؤول"
 
-#: upgrade.php:1543
+#: upgrade.php:1561
 msgid "Upgrade me!"
 msgstr "قم بالترقية!"
 
-#: upgrade.php:1546
+#: upgrade.php:1564
 msgid "Upgrade Complete"
 msgstr "تمت الترقية"
 
-#: upgrade.php:1549
+#: upgrade.php:1567
 msgid "Take action to resolve any errors reported on this page."
 msgstr "إتخذ إجراءات لحل أي أخطاء تظهر في هذه الصفحة."
 
-#: upgrade.php:1550
+#: upgrade.php:1568
 msgid "Run this upgrader again if you need to."
 msgstr "قم بتشغيل الترقية مرة أخرى إذا كنت بحاجة إلى ذلك."
 
-#: upgrade.php:1551
+#: upgrade.php:1569
 msgid "Delete <em>upgrade.php</em> once you are finished upgrading."
 msgstr "احذف <em>upgrade.php</em> بمجرد الانتهاء من الترقية."

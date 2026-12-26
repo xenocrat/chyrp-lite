@@ -260,7 +260,7 @@ Arguments:
 route_init
 ----------
 Called from:
-	includes/class/Route.php on line 113
+	includes/class/Route.php on line 114
 
 Arguments:
 	$this
@@ -269,13 +269,13 @@ Arguments:
 can_not_view_site
 -----------------
 Called from:
-	includes/class/Route.php on line 139
+	includes/class/Route.php on line 140
 
 
 route_done
 ----------
 Called from:
-	includes/class/Route.php on line 213
+	includes/class/Route.php on line 226
 
 Arguments:
 	$this
@@ -379,25 +379,25 @@ Called from:
 user_authenticating
 -------------------
 Called from:
-	includes/controller/Main.php on line 1054
+	includes/controller/Main.php on line 1063
 
 
 user_updating
 -------------
 Called from:
-	includes/controller/Main.php on line 1188
+	includes/controller/Main.php on line 1197
 
 
 user_resetting_password
 -----------------------
 Called from:
-	includes/controller/Main.php on line 1346
+	includes/controller/Main.php on line 1356
 
 
 feed_item
 ---------
 Called from:
-	includes/controller/Main.php on line 1497
+	includes/controller/Main.php on line 1507
 
 Arguments:
 	$post
@@ -413,7 +413,7 @@ Called from:
 webmention
 ----------
 Called from:
-	includes/helpers.php on line 2666
+	includes/helpers.php on line 2610
 
 Arguments:
 	$post
@@ -424,7 +424,7 @@ Arguments:
 before_delete_upload
 --------------------
 Called from:
-	includes/helpers.php on line 3532
+	includes/helpers.php on line 3476
 
 Arguments:
 	$filename
@@ -433,7 +433,7 @@ Arguments:
 delete_upload
 -------------
 Called from:
-	includes/helpers.php on line 3535
+	includes/helpers.php on line 3479
 
 Arguments:
 	$filename
@@ -442,19 +442,19 @@ Arguments:
 before_generate_captcha
 -----------------------
 Called from:
-	includes/helpers.php on line 3802
+	includes/helpers.php on line 3746
 
 
 before_check_captcha
 --------------------
 Called from:
-	includes/helpers.php on line 3823
+	includes/helpers.php on line 3767
 
 
 correspond_activate_account
 ---------------------------
 Called from:
-	includes/helpers.php on line 4217
+	includes/helpers.php on line 4162
 
 Arguments:
 	$user
@@ -464,7 +464,7 @@ Arguments:
 correspond_reset_password
 -------------------------
 Called from:
-	includes/helpers.php on line 4268
+	includes/helpers.php on line 4214
 
 Arguments:
 	$user
@@ -474,7 +474,7 @@ Arguments:
 correspond_acknowledge_user
 ---------------------------
 Called from:
-	includes/helpers.php on line 4307
+	includes/helpers.php on line 4253
 
 Arguments:
 	$user
@@ -484,7 +484,7 @@ Arguments:
 correspond_admin_activation
 ---------------------------
 Called from:
-	includes/helpers.php on line 4346
+	includes/helpers.php on line 4292
 
 Arguments:
 	$user
@@ -951,7 +951,7 @@ Called from:
 parse_urls
 ----------
 Called from:
-	includes/class/Route.php on line 259
+	includes/class/Route.php on line 272
 
 Target:
 	$urls
@@ -1112,7 +1112,7 @@ Target:
 write_nav
 ---------
 Called from:
-	includes/controller/Admin.php on line 4284
+	includes/controller/Admin.php on line 4283
 
 Target:
 	$write
@@ -1121,7 +1121,7 @@ Target:
 manage_nav
 ----------
 Called from:
-	includes/controller/Admin.php on line 4377
+	includes/controller/Admin.php on line 4376
 
 Target:
 	$manage
@@ -1130,7 +1130,7 @@ Target:
 settings_nav
 ------------
 Called from:
-	includes/controller/Admin.php on line 4407
+	includes/controller/Admin.php on line 4406
 
 Target:
 	$settings
@@ -1139,7 +1139,7 @@ Target:
 extend_nav
 ----------
 Called from:
-	includes/controller/Admin.php on line 4430
+	includes/controller/Admin.php on line 4429
 
 Target:
 	$extend
@@ -1148,7 +1148,7 @@ Target:
 twig_context_admin
 ------------------
 Called from:
-	includes/controller/Admin.php on line 4526
+	includes/controller/Admin.php on line 4525
 
 Target:
 	$this->context
@@ -1199,7 +1199,7 @@ Target:
 twig_context_main
 -----------------
 Called from:
-	includes/controller/Main.php on line 1620
+	includes/controller/Main.php on line 1630
 
 Target:
 	$this->context
@@ -1223,7 +1223,7 @@ Arguments:
 uploaded
 --------
 Called from:
-	includes/helpers.php on line 3216
+	includes/helpers.php on line 3160
 
 Target:
 	$upload_url
@@ -1235,7 +1235,7 @@ Arguments:
 send_mail
 ---------
 Called from:
-	includes/helpers.php on line 4188
+	includes/helpers.php on line 4132
 
 Target:
 	$function
@@ -1244,7 +1244,7 @@ Target:
 javascripts_nonce
 -----------------
 Called from:
-	includes/lib/Leaf.php on line 373
+	includes/lib/Leaf.php on line 372
 
 Target:
 	$nonce
@@ -1253,7 +1253,7 @@ Target:
 stylesheets_nonce
 -----------------
 Called from:
-	includes/lib/Leaf.php on line 383
+	includes/lib/Leaf.php on line 382
 
 Target:
 	$nonce

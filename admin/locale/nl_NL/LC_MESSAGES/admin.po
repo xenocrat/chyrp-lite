@@ -172,7 +172,7 @@ msgstr ""
 "voorvoegsel <code>|</code> als een escape-teken."
 
 #: admin/help/markdown.twig:3 admin/help/markdown.twig:6
-#: admin/help/markdown.twig:13 admin/pages/content_settings.twig:105
+#: admin/help/markdown.twig:13 admin/pages/content_settings.twig:92
 #: admin/partials/page_fields.twig:14 admin/partials/post_fields.twig:56
 msgid "Markdown"
 msgstr "Markdown"
@@ -374,30 +374,6 @@ msgstr ""
 "of pagina klaar is. Een slug mag alleen de letters a-z bevatten, de nummers "
 "0-9, en een liggend-streepje (&#8220;-&#8221;)."
 
-#: admin/help/unicode_emoticons.twig:3 admin/help/unicode_emoticons.twig:6
-#: admin/pages/content_settings.twig:92
-msgid "Unicode Emoticons"
-msgstr "Unicode Emoticons"
-
-#: admin/help/unicode_emoticons.twig:8
-msgid ""
-"You can have some emoticons converted to equivalent Unicode emoji when your "
-"content is displayed. Your original content is not modified, so you can turn "
-"this feature on and off at any time. The following conversions will occur:"
-msgstr ""
-"Je kunt bepaalde emoticons laten converteren naar de equivalente Unicode-"
-"emojis, wanneer je blogpost of pagina wordt getoond. De originele content "
-"wordt niet gewijzigd, dus je kunt deze functionaliteit in- en uitschakelen "
-"wanneer je maar wilt. De volgende conversies zijn mogelijk:"
-
-#: admin/help/unicode_emoticons.twig:13
-msgid "Emoticon"
-msgstr "Emoticon"
-
-#: admin/help/unicode_emoticons.twig:14
-msgid "Emoji"
-msgstr "Emoji"
-
 #: admin/javascripts/admin.js.php:56 admin/javascripts/admin.js.php:62
 msgid "Toggle All"
 msgstr "Alles selecteren"
@@ -544,34 +520,29 @@ msgstr "Webmentions"
 msgid "Send and receive notifications when URLs are mentioned."
 msgstr "Verzend en ontvang meldingen wanneer URL's worden genoemd."
 
-#: admin/pages/content_settings.twig:94 admin/pages/content_settings.twig:107
-#: admin/pages/export.twig:20 admin/pages/export.twig:38
-#: admin/pages/export.twig:56 admin/pages/export.twig:74
-#: admin/pages/general_settings.twig:37 admin/pages/manage_pages.twig:10
-#: admin/pages/manage_posts.twig:10 admin/pages/manage_users.twig:10
-#: admin/pages/route_settings.twig:12 admin/partials/page_fields.twig:27
-#: admin/partials/post_fields.twig:32 admin/partials/post_fields.twig:162
-#: admin/partials/post_fields.twig:186
+#: admin/pages/content_settings.twig:94 admin/pages/export.twig:20
+#: admin/pages/export.twig:38 admin/pages/export.twig:56
+#: admin/pages/export.twig:74 admin/pages/general_settings.twig:37
+#: admin/pages/manage_pages.twig:10 admin/pages/manage_posts.twig:10
+#: admin/pages/manage_users.twig:10 admin/pages/route_settings.twig:12
+#: admin/partials/page_fields.twig:27 admin/partials/post_fields.twig:32
+#: admin/partials/post_fields.twig:162 admin/partials/post_fields.twig:186
 msgid "Help"
 msgstr "Hulp"
 
 #: admin/pages/content_settings.twig:100
-msgid "Display emoticons as Unicode emoji."
-msgstr "Geef emoticons weer als Unicode emojis."
-
-#: admin/pages/content_settings.twig:113
 msgid "Compose blog content using Markdown text formatting."
 msgstr "Stel een blogpost samen, gebruik makende van markup syntax."
 
-#: admin/pages/content_settings.twig:118
+#: admin/pages/content_settings.twig:105
 msgid "Monospace Font"
 msgstr "Monospace-lettertype"
 
-#: admin/pages/content_settings.twig:123
+#: admin/pages/content_settings.twig:110
 msgid "Write with a monospace font."
 msgstr "Schrijf met een monospace-lettertype."
 
-#: admin/pages/content_settings.twig:128 admin/pages/edit_group.twig:26
+#: admin/pages/content_settings.twig:115 admin/pages/edit_group.twig:26
 #: admin/pages/edit_upload.twig:19 admin/pages/edit_user.twig:65
 #: admin/pages/general_settings.twig:98 admin/pages/route_settings.twig:95
 #: admin/pages/user_settings.twig:86

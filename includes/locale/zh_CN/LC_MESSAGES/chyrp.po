@@ -70,7 +70,7 @@ msgstr "数据库错误： %s"
 msgid "Route was initiated with an invalid Controller."
 msgstr "路由启动了一个无效的控制器。"
 
-#: includes/class/Route.php:80 includes/class/Route.php:128
+#: includes/class/Route.php:80 includes/class/Route.php:129
 #: includes/controller/Admin.php:303 includes/controller/Admin.php:683
 #: includes/controller/Admin.php:690 includes/controller/Admin.php:824
 #: includes/controller/Admin.php:831 includes/controller/Admin.php:1076
@@ -94,30 +94,31 @@ msgstr "路由启动了一个无效的控制器。"
 #: includes/controller/Admin.php:2501 includes/controller/Admin.php:2559
 #: includes/controller/Admin.php:3544 includes/controller/Admin.php:3638
 #: includes/controller/Admin.php:3786 includes/controller/Admin.php:3793
-#: includes/controller/Admin.php:3800 includes/controller/Admin.php:4189
+#: includes/controller/Admin.php:3800 includes/controller/Admin.php:4188
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
-#: includes/controller/Ajax.php:298 includes/controller/Main.php:1387
-#: includes/download.php:14 includes/error.php:210 includes/helpers.php:2602
-#: includes/helpers.php:2609 includes/helpers.php:2616
-#: includes/helpers.php:2631 includes/helpers.php:2640
-#: includes/helpers.php:2654 includes/helpers.php:2661
-#: includes/helpers.php:3093 includes/helpers.php:3106
-#: includes/helpers.php:3112 includes/helpers.php:3118
-#: includes/helpers.php:3159 includes/helpers.php:3165
-#: includes/helpers.php:3171 includes/helpers.php:3338
-#: includes/helpers.php:3344 includes/helpers.php:3350
-#: includes/helpers.php:3356 includes/helpers.php:3361
-#: includes/helpers.php:3366 includes/helpers.php:3371
-#: includes/helpers.php:3378 includes/lib/ThumbnailFile.php:323
+#: includes/controller/Ajax.php:298 includes/controller/Main.php:1397
+#: includes/download.php:14 includes/error.php:210 includes/helpers.php:2546
+#: includes/helpers.php:2553 includes/helpers.php:2560
+#: includes/helpers.php:2575 includes/helpers.php:2584
+#: includes/helpers.php:2598 includes/helpers.php:2605
+#: includes/helpers.php:3037 includes/helpers.php:3050
+#: includes/helpers.php:3056 includes/helpers.php:3062
+#: includes/helpers.php:3103 includes/helpers.php:3109
+#: includes/helpers.php:3115 includes/helpers.php:3282
+#: includes/helpers.php:3288 includes/helpers.php:3294
+#: includes/helpers.php:3300 includes/helpers.php:3305
+#: includes/helpers.php:3310 includes/helpers.php:3315
+#: includes/helpers.php:3322 includes/lib/ThumbnailFile.php:323
 #: includes/lib/ThumbnailFile.php:354 includes/lib/ThumbnailFile.php:408
 #: includes/lib/ThumbnailFile.php:469 includes/thumbnail.php:15
-#: install.php:1240 upgrade.php:183 upgrade.php:200 upgrade.php:217
+#: install.php:1239 upgrade.php:183 upgrade.php:200 upgrade.php:217
 #: upgrade.php:234 upgrade.php:251 upgrade.php:272 upgrade.php:318
 #: upgrade.php:335 upgrade.php:356 upgrade.php:373 upgrade.php:390
 #: upgrade.php:407 upgrade.php:428 upgrade.php:445 upgrade.php:579
 #: upgrade.php:596 upgrade.php:618 upgrade.php:651 upgrade.php:784
 #: upgrade.php:805 upgrade.php:813 upgrade.php:872 upgrade.php:918
+#: upgrade.php:935
 msgid "Error"
 msgstr "错误"
 
@@ -125,11 +126,11 @@ msgstr "错误"
 msgid "You ask way too much."
 msgstr "你要求太多了。"
 
-#: includes/class/Route.php:129
+#: includes/class/Route.php:130
 msgid "Invalid action."
 msgstr "无效动作。"
 
-#: includes/class/Route.php:141 includes/controller/Admin.php:208
+#: includes/class/Route.php:142 includes/controller/Admin.php:208
 #: includes/controller/Admin.php:238 includes/controller/Admin.php:291
 #: includes/controller/Admin.php:297 includes/controller/Admin.php:364
 #: includes/controller/Admin.php:394 includes/controller/Admin.php:421
@@ -168,20 +169,20 @@ msgstr "无效动作。"
 #: includes/controller/Admin.php:3681 includes/controller/Admin.php:3719
 #: includes/controller/Admin.php:3737 includes/controller/Admin.php:3762
 #: includes/controller/Admin.php:3780 includes/controller/Admin.php:3848
-#: includes/controller/Admin.php:3924 includes/controller/Admin.php:3984
-#: includes/controller/Admin.php:3999 includes/controller/Admin.php:4062
-#: includes/controller/Admin.php:4076 includes/controller/Admin.php:4138
+#: includes/controller/Admin.php:3924 includes/controller/Admin.php:3983
+#: includes/controller/Admin.php:3998 includes/controller/Admin.php:4061
+#: includes/controller/Admin.php:4075 includes/controller/Admin.php:4137
 #: includes/controller/Ajax.php:64 includes/controller/Ajax.php:87
 #: includes/controller/Ajax.php:103 includes/controller/Ajax.php:109
 #: includes/controller/Ajax.php:140 includes/controller/Ajax.php:155
 #: includes/controller/Ajax.php:236 includes/controller/Ajax.php:242
 #: includes/controller/Ajax.php:286 includes/controller/Ajax.php:292
 #: includes/controller/Ajax.php:382 includes/controller/Ajax.php:388
-#: includes/controller/Main.php:614 includes/helpers.php:3100
+#: includes/controller/Main.php:614 includes/helpers.php:3044
 msgid "Access Denied"
 msgstr "访问被拒绝"
 
-#: includes/class/Route.php:142
+#: includes/class/Route.php:143
 msgid "You are not allowed to view this site."
 msgstr "您不允许访问这个站点。"
 
@@ -267,20 +268,20 @@ msgstr "羽毛未找到。"
 #: includes/controller/Admin.php:3045 includes/controller/Admin.php:3504
 #: includes/controller/Admin.php:3595 includes/controller/Admin.php:3682
 #: includes/controller/Admin.php:3738 includes/controller/Admin.php:3781
-#: includes/controller/Admin.php:3925 includes/controller/Admin.php:4000
-#: includes/controller/Admin.php:4077 includes/controller/Ajax.php:65
+#: includes/controller/Admin.php:3925 includes/controller/Admin.php:3999
+#: includes/controller/Admin.php:4076 includes/controller/Ajax.php:65
 #: includes/controller/Ajax.php:110 includes/controller/Ajax.php:141
 #: includes/controller/Ajax.php:237 includes/controller/Ajax.php:287
 #: includes/controller/Ajax.php:383 includes/controller/Main.php:840
-#: includes/controller/Main.php:1042 includes/controller/Main.php:1140
-#: includes/controller/Main.php:1242 includes/controller/Main.php:1332
+#: includes/controller/Main.php:1051 includes/controller/Main.php:1149
+#: includes/controller/Main.php:1251 includes/controller/Main.php:1342
 msgid "Invalid authentication token."
 msgstr "无效的认证令牌。"
 
 #: includes/controller/Admin.php:304 includes/controller/Admin.php:2166
 #: includes/controller/Admin.php:2222 includes/controller/Admin.php:2308
 #: includes/controller/Admin.php:2392 includes/controller/Admin.php:2502
-#: includes/controller/Admin.php:2560 includes/controller/Admin.php:4190
+#: includes/controller/Admin.php:2560 includes/controller/Admin.php:4189
 #: includes/controller/Ajax.php:39 includes/controller/Ajax.php:166
 #: includes/controller/Ajax.php:187 includes/controller/Ajax.php:252
 #: includes/controller/Ajax.php:299 includes/download.php:15
@@ -366,7 +367,7 @@ msgid "Page created!"
 msgstr "页面已创建！"
 
 #: includes/controller/Admin.php:741 includes/controller/Admin.php:881
-#: includes/controller/Admin.php:2357 includes/controller/Admin.php:4099
+#: includes/controller/Admin.php:2357 includes/controller/Admin.php:4098
 msgid "View page!"
 msgstr "查看页面！"
 
@@ -429,13 +430,13 @@ msgid "That username is already in use."
 msgstr "用户名已被使用。"
 
 #: includes/controller/Admin.php:1102 includes/controller/Main.php:871
-#: includes/controller/Main.php:1337 install.php:897
+#: includes/controller/Main.php:1347 install.php:897
 msgid "Passwords cannot be blank."
 msgstr "密码不能为空。"
 
 #: includes/controller/Admin.php:1109 includes/controller/Admin.php:1343
-#: includes/controller/Main.php:875 includes/controller/Main.php:1158
-#: includes/controller/Main.php:1341 install.php:811 install.php:899
+#: includes/controller/Main.php:875 includes/controller/Main.php:1167
+#: includes/controller/Main.php:1351 install.php:811 install.php:899
 msgid "Passwords do not match."
 msgstr "密码不匹配。"
 
@@ -445,18 +446,18 @@ msgstr "请考虑为这个用户设置一个更强的密码。"
 
 #: includes/controller/Admin.php:1121 includes/controller/Admin.php:1358
 #: includes/controller/Admin.php:3787 includes/controller/Main.php:881
-#: includes/controller/Main.php:1165 install.php:902
+#: includes/controller/Main.php:1174 install.php:902
 msgid "Email address cannot be blank."
 msgstr "邮件地址不能为空。"
 
 #: includes/controller/Admin.php:1128 includes/controller/Admin.php:1365
 #: includes/controller/Admin.php:3794 includes/controller/Main.php:885
-#: includes/controller/Main.php:1169 install.php:904
+#: includes/controller/Main.php:1178 install.php:904
 msgid "Invalid email address."
 msgstr "无效的邮件地址。"
 
 #: includes/controller/Admin.php:1135 includes/controller/Admin.php:1372
-#: includes/controller/Main.php:892 includes/controller/Main.php:1176
+#: includes/controller/Main.php:892 includes/controller/Main.php:1185
 msgid "Invalid website URL."
 msgstr "无效的网站URL。"
 
@@ -496,7 +497,7 @@ msgstr "用户未找到。"
 msgid "You do not have sufficient privileges to edit this user."
 msgstr "你没有足够的权限编辑这个用户。"
 
-#: includes/controller/Admin.php:1335 includes/controller/Main.php:1152
+#: includes/controller/Admin.php:1335 includes/controller/Main.php:1161
 msgid "Password not confirmed."
 msgstr "密码未确认。"
 
@@ -523,8 +524,8 @@ msgstr "您不能删除您自己的账户。"
 #: includes/controller/Admin.php:1577 includes/controller/Admin.php:1609
 #: includes/controller/Admin.php:1982 includes/controller/Admin.php:2011
 #: includes/controller/Admin.php:2033 includes/controller/Admin.php:2055
-#: includes/controller/Admin.php:4012 includes/controller/Admin.php:4021
-#: includes/controller/Admin.php:4030
+#: includes/controller/Admin.php:4011 includes/controller/Admin.php:4020
+#: includes/controller/Admin.php:4029
 msgid "Gone"
 msgstr "前往"
 
@@ -596,7 +597,7 @@ msgstr "新成员组不存在。"
 msgid "New member group must be specified."
 msgstr "新成员组必须被自定。"
 
-#: includes/controller/Admin.php:2012 includes/controller/Admin.php:4013
+#: includes/controller/Admin.php:2012 includes/controller/Admin.php:4012
 msgid "New administrator group does not exist."
 msgstr "新的管理员组不存在。"
 
@@ -604,7 +605,7 @@ msgstr "新的管理员组不存在。"
 msgid "New administrator group must be specified."
 msgstr "必须指定新的管理员组。"
 
-#: includes/controller/Admin.php:2034 includes/controller/Admin.php:4022
+#: includes/controller/Admin.php:2034 includes/controller/Admin.php:4021
 msgid "New default group does not exist."
 msgstr "新的默认组不存在。"
 
@@ -612,7 +613,7 @@ msgstr "新的默认组不存在。"
 msgid "New default group must be specified."
 msgstr "新的默认组必须被指定。"
 
-#: includes/controller/Admin.php:2056 includes/controller/Admin.php:4031
+#: includes/controller/Admin.php:2056 includes/controller/Admin.php:4030
 msgid "New guest group does not exist."
 msgstr "新的访问组不存在。"
 
@@ -645,16 +646,16 @@ msgstr "未找到。"
 msgid "You did not select anything to upload."
 msgstr "您没有选择要上传的任何内容。"
 
-#: includes/controller/Admin.php:2257 includes/helpers.php:3094
+#: includes/controller/Admin.php:2257 includes/helpers.php:3038
 msgid "Uploaded file is of an unsupported type."
 msgstr "上传的文件是不支持的类型。"
 
-#: includes/controller/Admin.php:2276 includes/helpers.php:3101
+#: includes/controller/Admin.php:2276 includes/helpers.php:3045
 msgid "Only uploaded files are accepted."
 msgstr "只有上传的文件被接受。"
 
-#: includes/controller/Admin.php:2282 includes/helpers.php:3119
-#: includes/helpers.php:3172 includes/helpers.php:3362
+#: includes/controller/Admin.php:2282 includes/helpers.php:3063
+#: includes/helpers.php:3116 includes/helpers.php:3306
 msgid "Failed to write file to disk."
 msgstr "写入文件到磁盘失败。"
 
@@ -792,8 +793,8 @@ msgid "Extension disabled."
 msgstr "扩展已禁用。"
 
 #: includes/controller/Admin.php:3676 includes/controller/Admin.php:3763
-#: includes/controller/Admin.php:3849 includes/controller/Admin.php:3985
-#: includes/controller/Admin.php:4063 includes/controller/Admin.php:4139
+#: includes/controller/Admin.php:3849 includes/controller/Admin.php:3984
+#: includes/controller/Admin.php:4062 includes/controller/Admin.php:4138
 msgid "You do not have sufficient privileges to change settings."
 msgstr "您没有足够的权限改变设置。"
 
@@ -821,8 +822,8 @@ msgstr "预览已开始。"
 msgid "Invalid canonical URL."
 msgstr "无效的规范URL。"
 
-#: includes/controller/Admin.php:3835 includes/controller/Admin.php:3971
-#: includes/controller/Admin.php:4049 includes/controller/Admin.php:4125
+#: includes/controller/Admin.php:3835 includes/controller/Admin.php:3970
+#: includes/controller/Admin.php:4048 includes/controller/Admin.php:4124
 msgid "Settings updated."
 msgstr "设置已更新。"
 
@@ -838,99 +839,99 @@ msgstr ""
 msgid "JSON"
 msgstr ""
 
-#: includes/controller/Admin.php:4089
+#: includes/controller/Admin.php:4088
 msgid "My Awesome Homepage"
 msgstr "我最棒的主页"
 
-#: includes/controller/Admin.php:4090
+#: includes/controller/Admin.php:4089
 msgid "Nothing here yet!"
 msgstr "然而这里什么也没有！"
 
-#: includes/controller/Admin.php:4098
+#: includes/controller/Admin.php:4097
 msgid "Page created."
 msgstr "页面已创建。"
 
-#: includes/controller/Admin.php:4119
+#: includes/controller/Admin.php:4118
 msgid "Clean URLs have been disabled because URL rewriting is not active."
 msgstr "由于 URL 重写未激活，因此已禁用干净 URL。"
 
-#: includes/controller/Admin.php:4203
+#: includes/controller/Admin.php:4202
 msgid "Help"
 msgstr "帮助"
 
-#: includes/controller/Admin.php:4242
+#: includes/controller/Admin.php:4241
 msgid "Write"
 msgstr "写作"
 
-#: includes/controller/Admin.php:4247
+#: includes/controller/Admin.php:4246
 msgid "Manage"
 msgstr "管理所有"
 
-#: includes/controller/Admin.php:4252
+#: includes/controller/Admin.php:4251
 msgid "Settings"
 msgstr "设置"
 
-#: includes/controller/Admin.php:4257
+#: includes/controller/Admin.php:4256
 msgid "Extend"
 msgstr "扩展"
 
-#: includes/controller/Admin.php:4268
+#: includes/controller/Admin.php:4267
 msgid "Page"
 msgstr "页面"
 
-#: includes/controller/Admin.php:4308
+#: includes/controller/Admin.php:4307
 msgid "Posts"
 msgstr "所有帖子"
 
-#: includes/controller/Admin.php:4320
+#: includes/controller/Admin.php:4319
 msgid "Pages"
 msgstr "所有页面"
 
-#: includes/controller/Admin.php:4332 includes/controller/Admin.php:4403
+#: includes/controller/Admin.php:4331 includes/controller/Admin.php:4402
 msgid "Users"
 msgstr "用户"
 
-#: includes/controller/Admin.php:4345
+#: includes/controller/Admin.php:4344
 msgid "Groups"
 msgstr "所有组"
 
-#: includes/controller/Admin.php:4358
+#: includes/controller/Admin.php:4357
 msgid "Uploads"
 msgstr "上传"
 
-#: includes/controller/Admin.php:4370
+#: includes/controller/Admin.php:4369
 msgid "Caches"
 msgstr "缓存"
 
-#: includes/controller/Admin.php:4380
+#: includes/controller/Admin.php:4379
 msgid "Import"
 msgstr "导入"
 
-#: includes/controller/Admin.php:4383
+#: includes/controller/Admin.php:4382
 msgid "Export"
 msgstr "导出"
 
-#: includes/controller/Admin.php:4401
+#: includes/controller/Admin.php:4400
 msgid "General"
 msgstr "通用"
 
-#: includes/controller/Admin.php:4402
+#: includes/controller/Admin.php:4401
 msgid "Content"
 msgstr "内容"
 
-#: includes/controller/Admin.php:4404
+#: includes/controller/Admin.php:4403
 msgid "Routes"
 msgstr "路由"
 
-#: includes/controller/Admin.php:4425
+#: includes/controller/Admin.php:4424
 msgid "Modules"
 msgstr "模块"
 
-#: includes/controller/Admin.php:4426
+#: includes/controller/Admin.php:4425
 msgid "Feathers"
 msgstr "羽毛"
 
-#: includes/controller/Admin.php:4427
+#: includes/controller/Admin.php:4426
 msgid "Themes"
 msgstr "主题"
 
@@ -1014,7 +1015,7 @@ msgstr "站点不允许注册。"
 msgid "You cannot register an account because you are already logged in."
 msgstr "您不能注册账户，因为您已登陆。"
 
-#: includes/controller/Main.php:845 includes/controller/Main.php:1047
+#: includes/controller/Main.php:845 includes/controller/Main.php:1056
 msgid "Incorrect captcha response."
 msgstr "错误的验证码。"
 
@@ -1022,7 +1023,7 @@ msgstr "错误的验证码。"
 msgid "Please enter a username for your account."
 msgstr "请输入账户的用户名。"
 
-#: includes/controller/Main.php:918 includes/controller/Main.php:1359
+#: includes/controller/Main.php:918 includes/controller/Main.php:1369
 msgid "Please consider setting a stronger password for your account."
 msgstr "请考虑为您的账户设置个更强大的密码。"
 
@@ -1030,7 +1031,7 @@ msgstr "请考虑为您的账户设置个更强大的密码。"
 msgid "We have emailed you an activation link."
 msgstr "我们已经通过电子邮件发送您的激活链接。"
 
-#: includes/controller/Main.php:937 includes/controller/Main.php:1078
+#: includes/controller/Main.php:937 includes/controller/Main.php:1087
 msgid "The blog administrator must activate your account."
 msgstr "博客管理员必须激活你的账号。"
 
@@ -1038,7 +1039,7 @@ msgstr "博客管理员必须激活你的账号。"
 msgid "Your account has been created."
 msgstr "您的帐户已被创建。"
 
-#: includes/controller/Main.php:957 includes/controller/Main.php:1017
+#: includes/controller/Main.php:957 includes/controller/Main.php:1026
 msgid "Your account is now active."
 msgstr "您的账户现已激活。"
 
@@ -1046,89 +1047,89 @@ msgstr "您的账户现已激活。"
 msgid "Register"
 msgstr "注册"
 
-#: includes/controller/Main.php:978
-msgid "You cannot activate an account because you are already logged in."
-msgstr "您不能激活账户，因为您已登陆。"
-
-#: includes/controller/Main.php:991 includes/controller/Main.php:1004
-#: includes/controller/Main.php:1235 includes/controller/Main.php:1311
-#: includes/controller/Main.php:1325
+#: includes/controller/Main.php:980 includes/controller/Main.php:999
+#: includes/controller/Main.php:1013 includes/controller/Main.php:1244
+#: includes/controller/Main.php:1320 includes/controller/Main.php:1335
 msgid "Please contact the blog administrator for help with your account."
 msgstr "请联系博客管理员以获取有关您帐户的帮助。"
 
-#: includes/controller/Main.php:1010
+#: includes/controller/Main.php:986
+msgid "You cannot activate an account because you are already logged in."
+msgstr "您不能激活账户，因为您已登陆。"
+
+#: includes/controller/Main.php:1019
 msgid "Your account has already been activated."
 msgstr "您的账户已经被激活过。"
 
-#: includes/controller/Main.php:1035
+#: includes/controller/Main.php:1044
 msgid "You are already logged in."
 msgstr "您已登陆。"
 
-#: includes/controller/Main.php:1058
+#: includes/controller/Main.php:1067
 msgid "Incorrect username and/or password."
 msgstr "不正确的用户名或者密码。"
 
-#: includes/controller/Main.php:1070
+#: includes/controller/Main.php:1079
 msgid "You must activate your account before you log in."
 msgstr "在登陆前必须激活您的账户。"
 
-#: includes/controller/Main.php:1089
+#: includes/controller/Main.php:1098
 msgid "Logged in."
 msgstr "已登陆。"
 
-#: includes/controller/Main.php:1098 includes/error.php:286
+#: includes/controller/Main.php:1107 includes/error.php:286
 msgid "Log in"
 msgstr "登陆"
 
-#: includes/controller/Main.php:1110
+#: includes/controller/Main.php:1119
 msgid "You aren't logged in."
 msgstr "您没有登陆。"
 
-#: includes/controller/Main.php:1117
+#: includes/controller/Main.php:1126
 msgid "Logged out."
 msgstr "退出登陆。"
 
-#: includes/controller/Main.php:1133
+#: includes/controller/Main.php:1142
 msgid "You must be logged in to access user controls."
 msgstr "您必须登陆才能访问用户操作。"
 
-#: includes/controller/Main.php:1192
+#: includes/controller/Main.php:1201
 msgid "Incorrect password."
 msgstr "密码错误。"
 
-#: includes/controller/Main.php:1206 includes/controller/Main.php:1363
+#: includes/controller/Main.php:1215 includes/controller/Main.php:1373
 msgid "Your profile has been updated."
 msgstr "您的配置文件已经更新。"
 
-#: includes/controller/Main.php:1215
+#: includes/controller/Main.php:1224
 msgid "Controls"
 msgstr "操作"
 
-#: includes/controller/Main.php:1229 includes/controller/Main.php:1283
+#: includes/controller/Main.php:1238 includes/controller/Main.php:1292
 msgid "You cannot reset your password because you are already logged in."
 msgstr "您不能重设密码，因为您已登陆。"
 
-#: includes/controller/Main.php:1247
+#: includes/controller/Main.php:1256
 msgid "Please enter your username."
 msgstr "请在下面输入您的用户名，我们会通过电子邮件向您发送新帐户的密码。"
 
-#: includes/controller/Main.php:1259
+#: includes/controller/Main.php:1268
 msgid "We have emailed you a password reset link."
 msgstr "我们已通过电子邮件向您发送密码重置链接。"
 
-#: includes/controller/Main.php:1268
+#: includes/controller/Main.php:1277
 msgid "Lost password"
 msgstr "忘记密码"
 
-#: includes/controller/Main.php:1300
+#: includes/controller/Main.php:1309
 msgid "The link has expired. Please try again."
 msgstr "链接已过期。请重试。"
 
-#: includes/controller/Main.php:1375
+#: includes/controller/Main.php:1385
 msgid "Reset password"
 msgstr "重置密码"
 
-#: includes/controller/Main.php:1388 includes/helpers.php:2603
+#: includes/controller/Main.php:1398 includes/helpers.php:2547
 msgid "Webmention support is disabled for this site."
 msgstr "此站点禁用Webmention支持。"
 
@@ -1165,177 +1166,177 @@ msgstr "您没有权限访问这个资源。"
 msgid "The requested resource was not found."
 msgstr "请求的资源未找到。"
 
-#: includes/helpers.php:2610
+#: includes/helpers.php:2554
 msgid "The URL for your page is not valid."
 msgstr "您的页面链接无效。"
 
-#: includes/helpers.php:2617
+#: includes/helpers.php:2561
 msgid "The URL for our page is not valid."
 msgstr "我们的页面链接无效。"
 
-#: includes/helpers.php:2632
+#: includes/helpers.php:2576
 msgid "The source and target URLs cannot be the same."
 msgstr "源 URL 和目标 URL 不能相同。"
 
-#: includes/helpers.php:2641
+#: includes/helpers.php:2585
 msgid "We have not published at that URL."
 msgstr "我们尚未在该网址上发布内容。"
 
-#: includes/helpers.php:2655
+#: includes/helpers.php:2599
 msgid "You have not published at that URL."
 msgstr "您尚未在该 URL 上发布内容。"
 
-#: includes/helpers.php:2662
+#: includes/helpers.php:2606
 msgid "Your page does not link to our page."
 msgstr "您的页面没有链接到我们的页面。"
 
-#: includes/helpers.php:2866
+#: includes/helpers.php:2810
 msgid "Please create the uploads directory."
 msgstr "请创建上传目录。"
 
-#: includes/helpers.php:2868
+#: includes/helpers.php:2812
 msgid "Please make the uploads directory writable."
 msgstr "请确保上传目录科协。"
 
-#: includes/helpers.php:2890
+#: includes/helpers.php:2834
 #, php-format
 msgid "%s module is missing."
 msgstr "找不到模块 %s 。"
 
-#: includes/helpers.php:2903
+#: includes/helpers.php:2847
 #, php-format
 msgid "%s module is damaged."
 msgstr "模块 %s 破损。"
 
-#: includes/helpers.php:2922
+#: includes/helpers.php:2866
 #, php-format
 msgid "%s feather is missing."
 msgstr "找不到羽毛 %s 。"
 
-#: includes/helpers.php:2935
+#: includes/helpers.php:2879
 #, php-format
 msgid "%s feather is damaged."
 msgstr "羽毛 %s 破损。"
 
-#: includes/helpers.php:3013 includes/helpers.php:3039
+#: includes/helpers.php:2957 includes/helpers.php:2983
 #, php-format
 msgid "Execution of %s has been canceled."
 msgstr "执行 %s 已被取消。"
 
-#: includes/helpers.php:3107 includes/helpers.php:3160
+#: includes/helpers.php:3051 includes/helpers.php:3104
 msgid "Upload path does not exist."
 msgstr "上传路径不存在。"
 
-#: includes/helpers.php:3113 includes/helpers.php:3166
+#: includes/helpers.php:3057 includes/helpers.php:3110
 msgid "Upload path is not writable."
 msgstr "上传路径不可写。"
 
-#: includes/helpers.php:3339
+#: includes/helpers.php:3283
 msgid ""
 "The uploaded file exceeds the <code>upload_max_filesize</code> directive in "
 "php.ini."
 msgstr "上传的文件超过 php.ini 中<code>upload_max_filesize</code>的大小。"
 
-#: includes/helpers.php:3345
+#: includes/helpers.php:3289
 msgid ""
 "The uploaded file exceeds the <code>MAX_FILE_SIZE</code> directive in the "
 "HTML form."
 msgstr "上传的文件超过 php.ini 中<code>MAX_FILE_SIZE</code>的大小。"
 
-#: includes/helpers.php:3351
+#: includes/helpers.php:3295
 msgid "The uploaded file was only partially uploaded."
 msgstr "上传文件仅部分上传。"
 
-#: includes/helpers.php:3357
+#: includes/helpers.php:3301
 msgid "Missing a temporary folder."
 msgstr "缺少临时文件夹。"
 
-#: includes/helpers.php:3367
+#: includes/helpers.php:3311
 msgid "File upload was stopped by a PHP extension."
 msgstr "文件上传已被PHP扩展停止。"
 
-#: includes/helpers.php:3372
+#: includes/helpers.php:3316
 #, php-format
 msgid "File upload failed with error %d."
 msgstr "上传文件失败，错误：%d."
 
-#: includes/helpers.php:3379
+#: includes/helpers.php:3323
 #, php-format
 msgid ""
 "The uploaded file exceeds the maximum size of %d Megabytes allowed by this "
 "site."
 msgstr "上传的文件超过本站点允许的 %d M。"
 
-#: includes/helpers.php:3987
+#: includes/helpers.php:3931
 #, php-format
 msgid "JSON encoding error: %s"
 msgstr "JSON编码错误：%s"
 
-#: includes/helpers.php:4017
+#: includes/helpers.php:3961
 #, php-format
 msgid "JSON decoding error: %s"
 msgstr "JSON解码错误：%s"
 
-#: includes/helpers.php:4108
+#: includes/helpers.php:4052
 msgid "Failed to create Zip archive."
 msgstr "无法创建 Zip 存档。"
 
-#: includes/helpers.php:4225
+#: includes/helpers.php:4170
 #, php-format
 msgid "Activate your account at %s"
 msgstr "在 %s 上激活您的账户"
 
-#: includes/helpers.php:4227 includes/helpers.php:4278
-#: includes/helpers.php:4317
+#: includes/helpers.php:4172 includes/helpers.php:4224
+#: includes/helpers.php:4263
 #, php-format
 msgid "Hello, %s."
 msgstr "您好，%s."
 
-#: includes/helpers.php:4230 includes/helpers.php:4320
+#: includes/helpers.php:4175 includes/helpers.php:4266
 msgid "You are receiving this message because you registered a new account."
 msgstr "您收到此邮件因为您已经注册了新账户。"
 
-#: includes/helpers.php:4233
+#: includes/helpers.php:4178
 msgid "Visit this link to activate your account:"
 msgstr "访问这个链接激活您的账户："
 
-#: includes/helpers.php:4276
+#: includes/helpers.php:4222
 #, php-format
 msgid "Reset your password at %s"
 msgstr "在 %s上重置您的密码"
 
-#: includes/helpers.php:4281
+#: includes/helpers.php:4227
 msgid "You are receiving this message because you requested a new password."
 msgstr "您收到此消息是因为您请求了新密码。"
 
-#: includes/helpers.php:4284
+#: includes/helpers.php:4230
 msgid "Visit this link to reset your password:"
 msgstr "访问这个链接重置您的密码："
 
-#: includes/helpers.php:4315
+#: includes/helpers.php:4261
 #, php-format
 msgid "Welcome to %s"
 msgstr "欢迎来到 %s"
 
-#: includes/helpers.php:4323
+#: includes/helpers.php:4269
 msgid "Visit this link to log in:"
 msgstr "点击此链接登录："
 
-#: includes/helpers.php:4354
+#: includes/helpers.php:4300
 #, php-format
 msgid "New user at %s"
 msgstr "新用户%s"
 
-#: includes/helpers.php:4356
+#: includes/helpers.php:4302
 msgid "Hello, administrator."
 msgstr "你好，管理员。"
 
-#: includes/helpers.php:4359
+#: includes/helpers.php:4305
 msgid ""
 "You are receiving this message because a new user account was registered."
 msgstr "您收到此消息是因为新用户账户注册。"
 
-#: includes/helpers.php:4362
+#: includes/helpers.php:4308
 msgid "Visit this link to activate the user account:"
 msgstr "点击此链接激活用户账户："
 
@@ -1343,22 +1344,22 @@ msgstr "点击此链接激活用户账户："
 msgid "Guest"
 msgstr "访问者"
 
-#: includes/lib/Leaf.php:524
+#: includes/lib/Leaf.php:523
 #, php-format
 msgid "%s GB"
 msgstr "%s GB"
 
-#: includes/lib/Leaf.php:529
+#: includes/lib/Leaf.php:528
 #, php-format
 msgid "%s MB"
 msgstr "%s MB"
 
-#: includes/lib/Leaf.php:533
+#: includes/lib/Leaf.php:532
 #, php-format
 msgid "%s KB"
 msgstr "%s KB"
 
-#: includes/lib/Leaf.php:777
+#: includes/lib/Leaf.php:776
 msgid "Image source"
 msgstr "图片来源"
 
@@ -1574,183 +1575,184 @@ msgstr "无法确定数据库的绝对路径。"
 msgid "Please make the database writable by the server."
 msgstr "请确保您的数据库在这个服务器上可写。"
 
-#: install.php:1241 upgrade.php:184 upgrade.php:201 upgrade.php:218
+#: install.php:1240 upgrade.php:184 upgrade.php:201 upgrade.php:218
 #: upgrade.php:235 upgrade.php:252 upgrade.php:273 upgrade.php:319
 #: upgrade.php:336 upgrade.php:357 upgrade.php:374 upgrade.php:391
 #: upgrade.php:408 upgrade.php:429 upgrade.php:446 upgrade.php:580
 #: upgrade.php:597 upgrade.php:619 upgrade.php:652 upgrade.php:785
 #: upgrade.php:806 upgrade.php:814 upgrade.php:873 upgrade.php:919
+#: upgrade.php:936
 msgid "Could not write the configuration file."
 msgstr "不能写入配置文件。"
 
-#: install.php:1266
+#: install.php:1265
 msgid "Database Setup"
 msgstr "数据库设置"
 
-#: install.php:1268
+#: install.php:1267
 msgid "Adapter"
 msgstr "适配器"
 
-#: install.php:1282
+#: install.php:1281
 msgid "Host"
 msgstr "主机"
 
-#: install.php:1286
+#: install.php:1285
 msgid "Port"
 msgstr ""
 
-#: install.php:1286 install.php:1315
+#: install.php:1285 install.php:1314
 msgid "(optional)"
 msgstr "(可选)"
 
-#: install.php:1290 install.php:1353
+#: install.php:1289 install.php:1352
 msgid "Username"
 msgstr "用户名"
 
-#: install.php:1294 install.php:1357
+#: install.php:1293 install.php:1356
 msgid "Password"
 msgstr "密码"
 
-#: install.php:1298
+#: install.php:1297
 msgid "Database"
 msgstr "数据库"
 
-#: install.php:1300
+#: install.php:1299
 msgid "(absolute or relative path)"
 msgstr "（相对或者绝对路径）"
 
-#: install.php:1306
+#: install.php:1305
 msgid "Make sure your PostgreSQL database uses UTF-8 encoding."
 msgstr "确保您的PostgresQL数据库使用 UTF-8 编码。"
 
-#: install.php:1309
+#: install.php:1308
 msgid ""
 "The collation <code>utf8mb4_general_ci</code> is recommended for your MySQL "
 "database."
 msgstr "推荐为您的 MySQL 数据库使用排序规则 <code>utf8mb4_general_ci</code>。"
 
-#: install.php:1312
+#: install.php:1311
 msgid ""
 "Be sure to put your SQLite database outside the document root directory, "
 "otherwise visitors will be able to download it."
 msgstr "请务必将您的SQLite数据库放在网站根目录之外，否则访问者将能够下载它。"
 
-#: install.php:1315
+#: install.php:1314
 msgid "Table Prefix"
 msgstr "表前缀"
 
-#: install.php:1318
+#: install.php:1317
 msgid "Website Setup"
 msgstr "网站设置"
 
-#: install.php:1320
+#: install.php:1319
 msgid "Chyrp URL"
 msgstr ""
 
-#: install.php:1324
+#: install.php:1323
 msgid "Site Name"
 msgstr "站点名"
 
-#: install.php:1325
+#: install.php:1324
 msgid "My Awesome Site"
 msgstr "我最棒的站点"
 
-#: install.php:1328
+#: install.php:1327
 msgid "Description"
 msgstr "描述"
 
-#: install.php:1332
+#: install.php:1331
 msgid "Time Zone"
 msgstr "时区"
 
-#: install.php:1342
+#: install.php:1341
 msgid "Language"
 msgstr "语言"
 
-#: install.php:1351
+#: install.php:1350
 msgid "Admin Account"
 msgstr "管理员账号"
 
-#: install.php:1361
+#: install.php:1360
 msgid "Confirm Password"
 msgstr "确认密码"
 
-#: install.php:1365
+#: install.php:1364
 msgid "Email Address"
 msgstr "联系的邮件地址"
 
-#: install.php:1368
+#: install.php:1367
 msgid "Install me!"
 msgstr "安装！"
 
-#: install.php:1371
+#: install.php:1370
 msgid "Installation Complete"
 msgstr "安装完成"
 
-#: install.php:1372 upgrade.php:1547
+#: install.php:1371 upgrade.php:1565
 msgid "What now?"
 msgstr "现在做什么？"
 
-#: install.php:1374
+#: install.php:1373
 msgid "Delete <em>install.php</em>, you won't need it anymore."
 msgstr "删除 <em>install.php</em>，您不再需要它。"
 
-#: install.php:1375
+#: install.php:1374
 msgid "Log in to your site and configure things to your liking."
 msgstr "登陆您的站点并且配置您喜欢的东西。"
 
-#: install.php:1378 upgrade.php:1554
+#: install.php:1377 upgrade.php:1572
 msgid "Take me to my site!"
 msgstr "前往我的站点！"
 
-#: upgrade.php:932
+#: upgrade.php:949
 msgid "Chyrp Lite Upgrader"
 msgstr "Chyrp Lite升级程序"
 
-#: upgrade.php:1438
+#: upgrade.php:1455
 msgid "Password cannot be blank."
 msgstr "密码不能为空。"
 
-#: upgrade.php:1459
+#: upgrade.php:1476
 msgid "Invalid password."
 msgstr "密码无效。"
 
-#: upgrade.php:1532
+#: upgrade.php:1550
 msgid "Halt!"
 msgstr "等一下！"
 
-#: upgrade.php:1533
+#: upgrade.php:1551
 msgid "Please take these precautionary measures before you upgrade:"
 msgstr "升级前请采取以下预防措施："
 
-#: upgrade.php:1535
+#: upgrade.php:1553
 msgid "<strong>Backup your database before proceeding!</strong>"
 msgstr "<strong>继续操作之前请备份您的数据库！</strong>"
 
-#: upgrade.php:1536
+#: upgrade.php:1554
 msgid "Tell your users that your site is offline for maintenance."
 msgstr "告知您的用户站点处于离线状态以进行维护。"
 
-#: upgrade.php:1540
+#: upgrade.php:1558
 msgid "Administrator Password"
 msgstr "管理员 密码"
 
-#: upgrade.php:1543
+#: upgrade.php:1561
 msgid "Upgrade me!"
 msgstr "升级！"
 
-#: upgrade.php:1546
+#: upgrade.php:1564
 msgid "Upgrade Complete"
 msgstr "升级完成"
 
-#: upgrade.php:1549
+#: upgrade.php:1567
 msgid "Take action to resolve any errors reported on this page."
 msgstr "采取措施解决此页面上报告的任何错误。"
 
-#: upgrade.php:1550
+#: upgrade.php:1568
 msgid "Run this upgrader again if you need to."
 msgstr "如果需要，再次运行此升级程序。"
 
-#: upgrade.php:1551
+#: upgrade.php:1569
 msgid "Delete <em>upgrade.php</em> once you are finished upgrading."
 msgstr "删除 <em>upgrade.php</em> 一旦您升级完成后。"

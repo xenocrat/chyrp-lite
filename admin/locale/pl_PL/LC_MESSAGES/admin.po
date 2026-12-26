@@ -169,7 +169,7 @@ msgstr ""
 "znaki dosłownie, poprzedź je znakiem ucieczki <code>|</code>."
 
 #: admin/help/markdown.twig:3 admin/help/markdown.twig:6
-#: admin/help/markdown.twig:13 admin/pages/content_settings.twig:105
+#: admin/help/markdown.twig:13 admin/pages/content_settings.twig:92
 #: admin/partials/page_fields.twig:14 admin/partials/post_fields.twig:56
 msgid "Markdown"
 msgstr "Markdown"
@@ -370,30 +370,6 @@ msgstr ""
 "ją wpisać ręcznie lub wygenerować automatycznie podczas tworzenia. Slug może "
 "zawierać tylko litery a-z, cyfry 0-9 i znak minus (&#8222;-&#8221;)."
 
-#: admin/help/unicode_emoticons.twig:3 admin/help/unicode_emoticons.twig:6
-#: admin/pages/content_settings.twig:92
-msgid "Unicode Emoticons"
-msgstr "Unicode emotikony"
-
-#: admin/help/unicode_emoticons.twig:8
-msgid ""
-"You can have some emoticons converted to equivalent Unicode emoji when your "
-"content is displayed. Your original content is not modified, so you can turn "
-"this feature on and off at any time. The following conversions will occur:"
-msgstr ""
-"Możesz skonwertować niektóre emotikony na odpowiadające im emoji Unicode "
-"podczas wyświetlania treści. Treść źródłowa nie jest modyfikowana, więc "
-"możesz włączać lub wyłączać tę funkcję. Dokonane zostaną następujące "
-"konwersje:"
-
-#: admin/help/unicode_emoticons.twig:13
-msgid "Emoticon"
-msgstr "Emotikona"
-
-#: admin/help/unicode_emoticons.twig:14
-msgid "Emoji"
-msgstr "Emoji"
-
 #: admin/javascripts/admin.js.php:56 admin/javascripts/admin.js.php:62
 msgid "Toggle All"
 msgstr "Zaznacz wszystko"
@@ -539,34 +515,29 @@ msgstr "Webmentions"
 msgid "Send and receive notifications when URLs are mentioned."
 msgstr "Wysyłaj i odbieraj powiadomienia, gdy adresy URL są wspominane."
 
-#: admin/pages/content_settings.twig:94 admin/pages/content_settings.twig:107
-#: admin/pages/export.twig:20 admin/pages/export.twig:38
-#: admin/pages/export.twig:56 admin/pages/export.twig:74
-#: admin/pages/general_settings.twig:37 admin/pages/manage_pages.twig:10
-#: admin/pages/manage_posts.twig:10 admin/pages/manage_users.twig:10
-#: admin/pages/route_settings.twig:12 admin/partials/page_fields.twig:27
-#: admin/partials/post_fields.twig:32 admin/partials/post_fields.twig:162
-#: admin/partials/post_fields.twig:186
+#: admin/pages/content_settings.twig:94 admin/pages/export.twig:20
+#: admin/pages/export.twig:38 admin/pages/export.twig:56
+#: admin/pages/export.twig:74 admin/pages/general_settings.twig:37
+#: admin/pages/manage_pages.twig:10 admin/pages/manage_posts.twig:10
+#: admin/pages/manage_users.twig:10 admin/pages/route_settings.twig:12
+#: admin/partials/page_fields.twig:27 admin/partials/post_fields.twig:32
+#: admin/partials/post_fields.twig:162 admin/partials/post_fields.twig:186
 msgid "Help"
 msgstr "Pomoc"
 
 #: admin/pages/content_settings.twig:100
-msgid "Display emoticons as Unicode emoji."
-msgstr "Wyświetl emotikony jako emoji Unicode."
-
-#: admin/pages/content_settings.twig:113
 msgid "Compose blog content using Markdown text formatting."
 msgstr "Twórz treści bloga za pomocą formatowania Markdown."
 
-#: admin/pages/content_settings.twig:118
+#: admin/pages/content_settings.twig:105
 msgid "Monospace Font"
 msgstr "Czcionka monospace"
 
-#: admin/pages/content_settings.twig:123
+#: admin/pages/content_settings.twig:110
 msgid "Write with a monospace font."
 msgstr "Pisz używając czcionki o stałej szerokości."
 
-#: admin/pages/content_settings.twig:128 admin/pages/edit_group.twig:26
+#: admin/pages/content_settings.twig:115 admin/pages/edit_group.twig:26
 #: admin/pages/edit_upload.twig:19 admin/pages/edit_user.twig:65
 #: admin/pages/general_settings.twig:98 admin/pages/route_settings.twig:95
 #: admin/pages/user_settings.twig:86

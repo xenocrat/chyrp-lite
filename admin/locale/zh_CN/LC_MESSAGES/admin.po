@@ -162,7 +162,7 @@ msgstr ""
 "符。要按字面意思包含这些字符，请将 prefix <code>|</code> 作为转义字符。"
 
 #: admin/help/markdown.twig:3 admin/help/markdown.twig:6
-#: admin/help/markdown.twig:13 admin/pages/content_settings.twig:105
+#: admin/help/markdown.twig:13 admin/pages/content_settings.twig:92
 #: admin/partials/page_fields.twig:14 admin/partials/post_fields.twig:56
 msgid "Markdown"
 msgstr "Markdown"
@@ -360,28 +360,6 @@ msgstr ""
 "slug是这个帖子或页面的URL友好标识名称。 您可以自己输入slug或在创建帖子或页面"
 "时自动生成。 一个slug 只能包含字母a-z，数字0-9和连字符减号（“ - ”）。"
 
-#: admin/help/unicode_emoticons.twig:3 admin/help/unicode_emoticons.twig:6
-#: admin/pages/content_settings.twig:92
-msgid "Unicode Emoticons"
-msgstr "Unicode表情符号"
-
-#: admin/help/unicode_emoticons.twig:8
-msgid ""
-"You can have some emoticons converted to equivalent Unicode emoji when your "
-"content is displayed. Your original content is not modified, so you can turn "
-"this feature on and off at any time. The following conversions will occur:"
-msgstr ""
-"显示内容时，可以将一些表情符号转换为等效的Unicode表情符号。 不会修改原本的内"
-"容，因此您可以随时开启或关闭此功能。 将发生以下转换："
-
-#: admin/help/unicode_emoticons.twig:13
-msgid "Emoticon"
-msgstr "表情"
-
-#: admin/help/unicode_emoticons.twig:14
-msgid "Emoji"
-msgstr "表情符号"
-
 #: admin/javascripts/admin.js.php:56 admin/javascripts/admin.js.php:62
 msgid "Toggle All"
 msgstr "全部切换"
@@ -527,34 +505,29 @@ msgstr ""
 msgid "Send and receive notifications when URLs are mentioned."
 msgstr "在提及 URL 时发送和接收通知。"
 
-#: admin/pages/content_settings.twig:94 admin/pages/content_settings.twig:107
-#: admin/pages/export.twig:20 admin/pages/export.twig:38
-#: admin/pages/export.twig:56 admin/pages/export.twig:74
-#: admin/pages/general_settings.twig:37 admin/pages/manage_pages.twig:10
-#: admin/pages/manage_posts.twig:10 admin/pages/manage_users.twig:10
-#: admin/pages/route_settings.twig:12 admin/partials/page_fields.twig:27
-#: admin/partials/post_fields.twig:32 admin/partials/post_fields.twig:162
-#: admin/partials/post_fields.twig:186
+#: admin/pages/content_settings.twig:94 admin/pages/export.twig:20
+#: admin/pages/export.twig:38 admin/pages/export.twig:56
+#: admin/pages/export.twig:74 admin/pages/general_settings.twig:37
+#: admin/pages/manage_pages.twig:10 admin/pages/manage_posts.twig:10
+#: admin/pages/manage_users.twig:10 admin/pages/route_settings.twig:12
+#: admin/partials/page_fields.twig:27 admin/partials/post_fields.twig:32
+#: admin/partials/post_fields.twig:162 admin/partials/post_fields.twig:186
 msgid "Help"
 msgstr "帮助"
 
 #: admin/pages/content_settings.twig:100
-msgid "Display emoticons as Unicode emoji."
-msgstr "将表情符号显示为Unicode表情符号。"
-
-#: admin/pages/content_settings.twig:113
 msgid "Compose blog content using Markdown text formatting."
 msgstr "使用Markdown语法撰写博客内容。"
 
-#: admin/pages/content_settings.twig:118
+#: admin/pages/content_settings.twig:105
 msgid "Monospace Font"
 msgstr "等宽字体"
 
-#: admin/pages/content_settings.twig:123
+#: admin/pages/content_settings.twig:110
 msgid "Write with a monospace font."
 msgstr "使用等宽字体书写。"
 
-#: admin/pages/content_settings.twig:128 admin/pages/edit_group.twig:26
+#: admin/pages/content_settings.twig:115 admin/pages/edit_group.twig:26
 #: admin/pages/edit_upload.twig:19 admin/pages/edit_user.twig:65
 #: admin/pages/general_settings.twig:98 admin/pages/route_settings.twig:95
 #: admin/pages/user_settings.twig:86
