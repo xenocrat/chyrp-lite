@@ -20,7 +20,7 @@ abstract class Parser
 {
 	const VERSION_MAJOR = 4;
 	const VERSION_MINOR = 19;
-	const VERSION_PATCH = 0;
+	const VERSION_PATCH = 1;
 
 	/**
 	 * @var integer - The maximum nesting level for language elements.
@@ -538,7 +538,7 @@ abstract class Parser
 		$this->_inlineMarkers = [];
 
 		foreach ($this->inlineMarkers() as $marker => $method) {
-			if (strpos($text, $marker) !== false) {
+			if (str_contains($text, $marker)) {
 				$m = $marker[0];
 
 				// Put the longest marker first.

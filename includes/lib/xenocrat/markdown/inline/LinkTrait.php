@@ -276,7 +276,7 @@ trait LinkTrait
 	protected function parseBracketedLink(
 		$markdown
 	): array {
-		if (strpos($markdown, '>') !== false) {
+		if (strpos($markdown, '>', 1) !== false) {
 			if (
 				// Do not allow links within links.
 				!in_array('parseLink', $this->context)

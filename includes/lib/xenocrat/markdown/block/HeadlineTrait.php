@@ -101,7 +101,7 @@ trait HeadlineTrait
 		$block = [
 			'headline',
 			'content' => $this->parseInline(trim(implode("\n", $content))),
-			'level' => substr_count($lines[$i], '=') ? 1 : 2,
+			'level' => str_contains($lines[$i], '=') ? 1 : 2,
 		];
 
 		return [$block, $i];
