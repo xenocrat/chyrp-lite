@@ -53,7 +53,6 @@
                 new \Twig\TwigFilter("pluralize",           "pluralize"),
                 new \Twig\TwigFilter("depluralize",         "depluralize"),
                 new \Twig\TwigFilter("markdown",            "markdown"),
-                new \Twig\TwigFilter("emote",               "emote"),
                 new \Twig\TwigFilter("oneof",               "oneof"),
                 new \Twig\TwigFilter("fix",                 "fix"),
                 new \Twig\TwigFilter("unfix",               "unfix"),

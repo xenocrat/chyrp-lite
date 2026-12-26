@@ -1218,7 +1218,6 @@
                 $config->set("uploads_limit", 10),
                 $config->set("search_pages", false),
                 $config->set("send_pingbacks", false),
-                $config->set("enable_emoji", true),
                 $config->set("enable_markdown", true),
                 $config->set("can_register", false),
                 $config->set("user_activation", "none"),

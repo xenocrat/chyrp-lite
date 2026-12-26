@@ -19,9 +19,6 @@
         private function __construct() {
             $config = Config::current();
 
-            if ($config->enable_emoji)
-                $this->add("markup_text", 10, "emote");
-
             if ($config->enable_markdown)
                 $this->add("markup_text", 5, "markdown");
         }

@@ -920,6 +920,23 @@
             );
     }
 
+    /**
+     * Function: remove_enable_emoji
+     * Removes the enable_emoji config setting.
+     *
+     * Versions: 2026.03 => 2027.01
+     */
+    function remove_enable_emoji(
+    ): void {
+        $set = Config::current()->remove("enable_emoji");
+
+        if ($set === false)
+            error(
+                __("Error"),
+                __("Could not write the configuration file.")
+            );
+    }
+
     #---------------------------------------------
     # Output Starts
     #---------------------------------------------
@@ -1495,6 +1512,7 @@
             add_admin_group();
             remove_routes();
             add_view_for_group();
+            remove_enable_emoji();
 
             # Perform module upgrades.
             foreach ($config->enabled_modules as $module) {

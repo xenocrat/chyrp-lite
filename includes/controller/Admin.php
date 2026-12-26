@@ -3963,7 +3963,6 @@
             $config->set("uploads_limit", abs((int) $_POST['uploads_limit']));
             $config->set("search_pages", !empty($_POST['search_pages']));
             $config->set("send_pingbacks", !empty($_POST['send_pingbacks']));
-            $config->set("enable_emoji", !empty($_POST['enable_emoji']));
             $config->set("enable_markdown", !empty($_POST['enable_markdown']));
             $config->set("monospace_font", !empty($_POST['monospace_font']));
 

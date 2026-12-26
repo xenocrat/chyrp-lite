@@ -1854,62 +1854,6 @@
     }
 
     /**
-     * Function: emote
-     * Converts emoticons to Unicode emoji HTML entities.
-     *
-     * Parameters:
-     *     $text - The body of the post/page to parse.
-     *
-     * Returns:
-     *     The text with emoticons replaced by emoji.
-     *
-     * See Also:
-     *     http://www.unicode.org/charts/PDF/U1F600.pdf
-     */
-    function emote(
-        $text
-    ): string {
-        $emoji = array(
-            "o:-)"    => "&#x1f607;",
-            "&gt;:-)" => "&#x1f608;",
-            ">:-)"    => "&#x1f608;",
-            ":-)"     => "&#x1f600;",
-            "^_^"     => "&#x1f601;",
-            ":-D"     => "&#x1f603;",
-            ";-)"     => "&#x1f609;",
-            "&lt;3"   => "&#x1f60d;",
-            "<3"      => "&#x1f60d;",
-            "B-)"     => "&#x1f60e;",
-            ":-&gt;"  => "&#x1f60f;",
-            ":->"     => "&#x1f60f;",
-            ":-||"    => "&#x1f62c;",
-            ":-|"     => "&#x1f611;",
-            "-_-"     => "&#x1f612;",
-            ":-/"     => "&#x1f615;",
-            ":-s"     => "&#x1f616;",
-            ":-*"     => "&#x1f618;",
-            ":-P"     => "&#x1f61b;",
-            ":-(("    => "&#x1f629;",
-            ":-("     => "&#x1f61f;",
-            ";_;"     => "&#x1f622;",
-            ":-o"     => "&#x1f62e;",
-            "O_O"     => "&#x1f632;",
-            ":-$"     => "&#x1f633;",
-            "x_x"     => "&#x1f635;",
-            ":-x"     => "&#x1f636;"
-        );
-
-        foreach ($emoji as $key => $value)
-            $text = str_replace(
-                $key,
-                '<span class="emoji">'.$value.'</span>',
-                $text
-            );
-
-        return $text;
-    }
-
-    /**
      * Function: fix
      * Neutralizes HTML and quotes in strings for display.
      *
