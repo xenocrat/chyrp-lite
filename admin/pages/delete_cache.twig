@@ -6,7 +6,7 @@
 <h2>{{ "Delete Cache?" | translate }}</h2>
 <form class="delete" action="{{ url('destroy_cache') }}" method="post" accept-charset="UTF-8">
 <p>
-{{ "The cache directory &#8220;%s&#8221; will be permanently deleted." | translate | format(name | fix) }}
+{{ "The contents of cache directory &#8220;%s&#8221; will be permanently deleted." | translate | format(name | fix) }}
 </p>
 <div class="confirmation">
 <button name="destroy" value="indubitably" class="boo">
