@@ -1710,7 +1710,7 @@ msgstr "قم بتثبيتي!"
 msgid "Installation Complete"
 msgstr "اكتمل التثبيت"
 
-#: install.php:1371 upgrade.php:1565
+#: install.php:1371 upgrade.php:1566
 msgid "What now?"
 msgstr "ماذا الآن؟"
 
@@ -1722,7 +1722,7 @@ msgstr "احذف <em>install.php</em>، لن تحتاج إليه بعد الآن
 msgid "Log in to your site and configure things to your liking."
 msgstr "سجّل الدخول إلى موقعك وقم بتهيئة الأشياء كيفما أحببت."
 
-#: install.php:1377 upgrade.php:1572
+#: install.php:1377 upgrade.php:1573
 msgid "Take me to my site!"
 msgstr "خذني إلى موقعي!"
 
@@ -1734,46 +1734,46 @@ msgstr "ترقية Chyrp Lite"
 msgid "Password cannot be blank."
 msgstr "لا يمكن أن تكون كلمة المرور فارغة."
 
-#: upgrade.php:1476
+#: upgrade.php:1477
 msgid "Invalid password."
 msgstr "كلمة المرور غير صالحة."
 
-#: upgrade.php:1550
+#: upgrade.php:1551
 msgid "Halt!"
 msgstr "إيقاف!"
 
-#: upgrade.php:1551
+#: upgrade.php:1552
 msgid "Please take these precautionary measures before you upgrade:"
 msgstr "يرجى اتخاذ هذه التدابير الاحترازية قبل الترقية:"
 
-#: upgrade.php:1553
+#: upgrade.php:1554
 msgid "<strong>Backup your database before proceeding!</strong>"
 msgstr "<strong>قم بنسخ قاعدة البيانات الخاصة بك قبل المتابعة!</strong>"
 
-#: upgrade.php:1554
+#: upgrade.php:1555
 msgid "Tell your users that your site is offline for maintenance."
 msgstr "أخبر المستخدمين أن موقعك متوقف للصيانة."
 
-#: upgrade.php:1558
+#: upgrade.php:1559
 msgid "Administrator Password"
 msgstr "كلمة مرور المسؤول"
 
-#: upgrade.php:1561
+#: upgrade.php:1562
 msgid "Upgrade me!"
 msgstr "قم بالترقية!"
 
-#: upgrade.php:1564
+#: upgrade.php:1565
 msgid "Upgrade Complete"
 msgstr "تمت الترقية"
 
-#: upgrade.php:1567
+#: upgrade.php:1568
 msgid "Take action to resolve any errors reported on this page."
 msgstr "إتخذ إجراءات لحل أي أخطاء تظهر في هذه الصفحة."
 
-#: upgrade.php:1568
+#: upgrade.php:1569
 msgid "Run this upgrader again if you need to."
 msgstr "قم بتشغيل الترقية مرة أخرى إذا كنت بحاجة إلى ذلك."
 
-#: upgrade.php:1569
+#: upgrade.php:1570
 msgid "Delete <em>upgrade.php</em> once you are finished upgrading."
 msgstr "احذف <em>upgrade.php</em> بمجرد الانتهاء من الترقية."

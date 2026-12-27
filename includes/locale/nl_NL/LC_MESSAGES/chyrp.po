@@ -1716,7 +1716,7 @@ msgstr "Installeer me!"
 msgid "Installation Complete"
 msgstr "Installatie voltooid"
 
-#: install.php:1371 upgrade.php:1565
+#: install.php:1371 upgrade.php:1566
 msgid "What now?"
 msgstr "Wat nu?"
 
@@ -1728,7 +1728,7 @@ msgstr "Verwijder <em>install.php</em>, je zult het niet meer nodig hebben."
 msgid "Log in to your site and configure things to your liking."
 msgstr "Login bij je website en maak de door jou gewenste aanpassingen."
 
-#: install.php:1377 upgrade.php:1572
+#: install.php:1377 upgrade.php:1573
 msgid "Take me to my site!"
 msgstr "Breng me naar mijn website!"
 
@@ -1740,50 +1740,50 @@ msgstr "Chyrp Lite Upgrade-programma"
 msgid "Password cannot be blank."
 msgstr "Wachtwoord mag niet leeg zijn."
 
-#: upgrade.php:1476
+#: upgrade.php:1477
 msgid "Invalid password."
 msgstr "Ongeldig wachtwoord."
 
-#: upgrade.php:1550
+#: upgrade.php:1551
 msgid "Halt!"
 msgstr "Stop!"
 
-#: upgrade.php:1551
+#: upgrade.php:1552
 msgid "Please take these precautionary measures before you upgrade:"
 msgstr ""
 "Neem alsjeblieft deze voorzorgsmaatregelen, voordat je met de upgrade begint:"
 
-#: upgrade.php:1553
+#: upgrade.php:1554
 msgid "<strong>Backup your database before proceeding!</strong>"
 msgstr ""
 "<strong>Maak een backup van je database, voordat je verder gaat!</strong>"
 
-#: upgrade.php:1554
+#: upgrade.php:1555
 msgid "Tell your users that your site is offline for maintenance."
 msgstr ""
 "Vertel je gebruikers dat je website offline zal zijn, in verband met "
 "onderhoud."
 
-#: upgrade.php:1558
+#: upgrade.php:1559
 msgid "Administrator Password"
 msgstr "Beheerderswachtwoord"
 
-#: upgrade.php:1561
+#: upgrade.php:1562
 msgid "Upgrade me!"
 msgstr "Upgrade me!"
 
-#: upgrade.php:1564
+#: upgrade.php:1565
 msgid "Upgrade Complete"
 msgstr "Upgrade voltooid"
 
-#: upgrade.php:1567
+#: upgrade.php:1568
 msgid "Take action to resolve any errors reported on this page."
 msgstr "Onderneem acties om de fouten op deze pagina op te lossen."
 
-#: upgrade.php:1568
+#: upgrade.php:1569
 msgid "Run this upgrader again if you need to."
 msgstr "Herhaal het upgradeprogramma indien noodzakelijk."
 
-#: upgrade.php:1569
+#: upgrade.php:1570
 msgid "Delete <em>upgrade.php</em> once you are finished upgrading."
 msgstr "Verwijder <em>upgrade.php</em> nadat de upgrade-procedure voltooid is."

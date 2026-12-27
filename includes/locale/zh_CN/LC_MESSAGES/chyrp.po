@@ -1689,7 +1689,7 @@ msgstr "安装！"
 msgid "Installation Complete"
 msgstr "安装完成"
 
-#: install.php:1371 upgrade.php:1565
+#: install.php:1371 upgrade.php:1566
 msgid "What now?"
 msgstr "现在做什么？"
 
@@ -1701,7 +1701,7 @@ msgstr "删除 <em>install.php</em>，您不再需要它。"
 msgid "Log in to your site and configure things to your liking."
 msgstr "登陆您的站点并且配置您喜欢的东西。"
 
-#: install.php:1377 upgrade.php:1572
+#: install.php:1377 upgrade.php:1573
 msgid "Take me to my site!"
 msgstr "前往我的站点！"
 
@@ -1713,46 +1713,46 @@ msgstr "Chyrp Lite升级程序"
 msgid "Password cannot be blank."
 msgstr "密码不能为空。"
 
-#: upgrade.php:1476
+#: upgrade.php:1477
 msgid "Invalid password."
 msgstr "密码无效。"
 
-#: upgrade.php:1550
+#: upgrade.php:1551
 msgid "Halt!"
 msgstr "等一下！"
 
-#: upgrade.php:1551
+#: upgrade.php:1552
 msgid "Please take these precautionary measures before you upgrade:"
 msgstr "升级前请采取以下预防措施："
 
-#: upgrade.php:1553
+#: upgrade.php:1554
 msgid "<strong>Backup your database before proceeding!</strong>"
 msgstr "<strong>继续操作之前请备份您的数据库！</strong>"
 
-#: upgrade.php:1554
+#: upgrade.php:1555
 msgid "Tell your users that your site is offline for maintenance."
 msgstr "告知您的用户站点处于离线状态以进行维护。"
 
-#: upgrade.php:1558
+#: upgrade.php:1559
 msgid "Administrator Password"
 msgstr "管理员 密码"
 
-#: upgrade.php:1561
+#: upgrade.php:1562
 msgid "Upgrade me!"
 msgstr "升级！"
 
-#: upgrade.php:1564
+#: upgrade.php:1565
 msgid "Upgrade Complete"
 msgstr "升级完成"
 
-#: upgrade.php:1567
+#: upgrade.php:1568
 msgid "Take action to resolve any errors reported on this page."
 msgstr "采取措施解决此页面上报告的任何错误。"
 
-#: upgrade.php:1568
+#: upgrade.php:1569
 msgid "Run this upgrader again if you need to."
 msgstr "如果需要，再次运行此升级程序。"
 
-#: upgrade.php:1569
+#: upgrade.php:1570
 msgid "Delete <em>upgrade.php</em> once you are finished upgrading."
 msgstr "删除 <em>upgrade.php</em> 一旦您升级完成后。"

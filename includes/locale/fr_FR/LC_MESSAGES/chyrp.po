@@ -1724,7 +1724,7 @@ msgstr "Installez-moi !"
 msgid "Installation Complete"
 msgstr "Installation terminée"
 
-#: install.php:1371 upgrade.php:1565
+#: install.php:1371 upgrade.php:1566
 msgid "What now?"
 msgstr "Que faire maintenant ?"
 
@@ -1736,7 +1736,7 @@ msgstr "Supprimer <em>install.php</em>, vous n'en avez plus besoin."
 msgid "Log in to your site and configure things to your liking."
 msgstr "Connectez-vous à votre site et paramétrez le à votre convenance."
 
-#: install.php:1377 upgrade.php:1572
+#: install.php:1377 upgrade.php:1573
 msgid "Take me to my site!"
 msgstr "Amènes-moi vers le site !"
 
@@ -1748,51 +1748,51 @@ msgstr "Gestionnaire de mise à jour de Chyrp Lite"
 msgid "Password cannot be blank."
 msgstr "Le mot de passe ne peut être vide."
 
-#: upgrade.php:1476
+#: upgrade.php:1477
 msgid "Invalid password."
 msgstr "Mot de passe invalide."
 
-#: upgrade.php:1550
+#: upgrade.php:1551
 msgid "Halt!"
 msgstr "Halte !"
 
-#: upgrade.php:1551
+#: upgrade.php:1552
 msgid "Please take these precautionary measures before you upgrade:"
 msgstr ""
 "Merci de prendre ces mesures de précaution avant d'effectuer la mise à jour :"
 
-#: upgrade.php:1553
+#: upgrade.php:1554
 msgid "<strong>Backup your database before proceeding!</strong>"
 msgstr ""
 "<strong>Faîtes une sauvegarde de votre base de données avant d'aller plus "
 "loin !</strong>"
 
-#: upgrade.php:1554
+#: upgrade.php:1555
 msgid "Tell your users that your site is offline for maintenance."
 msgstr ""
 "Dites à vos utilisateurs que votre site est hors ligne pour maintenance."
 
-#: upgrade.php:1558
+#: upgrade.php:1559
 msgid "Administrator Password"
 msgstr "Mot de passe administrateur"
 
-#: upgrade.php:1561
+#: upgrade.php:1562
 msgid "Upgrade me!"
 msgstr "Mets-moi à jour !"
 
-#: upgrade.php:1564
+#: upgrade.php:1565
 msgid "Upgrade Complete"
 msgstr "Mise à jour terminée"
 
-#: upgrade.php:1567
+#: upgrade.php:1568
 msgid "Take action to resolve any errors reported on this page."
 msgstr ""
 "Faites le nécessaire afin de résoudre les erreurs affichées sur cette page."
 
-#: upgrade.php:1568
+#: upgrade.php:1569
 msgid "Run this upgrader again if you need to."
 msgstr "Effectuer de nouveau la mise à jour si nécessaire."
 
-#: upgrade.php:1569
+#: upgrade.php:1570
 msgid "Delete <em>upgrade.php</em> once you are finished upgrading."
 msgstr "Supprimez <em>upgrade.php</em> une fois la mise à jour effectuée."

@@ -1693,7 +1693,7 @@ msgstr "설치가 필요합니다."
 msgid "Installation Complete"
 msgstr "설치가 완료되었습니다"
 
-#: install.php:1371 upgrade.php:1565
+#: install.php:1371 upgrade.php:1566
 msgid "What now?"
 msgstr "이제 어떻게 할까?"
 
@@ -1705,7 +1705,7 @@ msgstr "더 이상 필요하지 않은 경우 <em>install.php</em>를 삭제하�
 msgid "Log in to your site and configure things to your liking."
 msgstr "사이트에 로그인하고 원하는 대로 구성하세요."
 
-#: install.php:1377 upgrade.php:1572
+#: install.php:1377 upgrade.php:1573
 msgid "Take me to my site!"
 msgstr "사이트로 이동합니다."
 
@@ -1717,46 +1717,46 @@ msgstr "Chyrp Lite 업그레이드"
 msgid "Password cannot be blank."
 msgstr "비밀번호는 비워둘 수 없습니다."
 
-#: upgrade.php:1476
+#: upgrade.php:1477
 msgid "Invalid password."
 msgstr "잘못된 비밀번호."
 
-#: upgrade.php:1550
+#: upgrade.php:1551
 msgid "Halt!"
 msgstr "정지!"
 
-#: upgrade.php:1551
+#: upgrade.php:1552
 msgid "Please take these precautionary measures before you upgrade:"
 msgstr "업그레이드하기 전에 다음 예방 조치를 취하십시오:"
 
-#: upgrade.php:1553
+#: upgrade.php:1554
 msgid "<strong>Backup your database before proceeding!</strong>"
 msgstr "<strong>진행하기 전에 데이터베이스를 백업하세요.</strong>"
 
-#: upgrade.php:1554
+#: upgrade.php:1555
 msgid "Tell your users that your site is offline for maintenance."
 msgstr "유지 관리를 위해 사이트가 오프라인 상태임을 사용자에게 알립니다."
 
-#: upgrade.php:1558
+#: upgrade.php:1559
 msgid "Administrator Password"
 msgstr "관리자 비밀번호"
 
-#: upgrade.php:1561
+#: upgrade.php:1562
 msgid "Upgrade me!"
 msgstr "새로운 버전이 있습니다."
 
-#: upgrade.php:1564
+#: upgrade.php:1565
 msgid "Upgrade Complete"
 msgstr "업그레이드가 완료되었습니다"
 
-#: upgrade.php:1567
+#: upgrade.php:1568
 msgid "Take action to resolve any errors reported on this page."
 msgstr "이 페이지에 보고된 오류를 해결하기 위한 조치를 취하십시오."
 
-#: upgrade.php:1568
+#: upgrade.php:1569
 msgid "Run this upgrader again if you need to."
 msgstr "필요한 경우 업그레이드를 다시 실행하십시오."
 
-#: upgrade.php:1569
+#: upgrade.php:1570
 msgid "Delete <em>upgrade.php</em> once you are finished upgrading."
 msgstr "업그레이드가 완료되면 <em>upgrade.php</em>를 삭제해야 합니다."
