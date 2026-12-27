@@ -146,13 +146,12 @@
 
                 # Log out the user if the account is not activated.
                 if ($config->user_activation != User::ACTIVATION_NONE) {
-                    if (logged_in() and !$visitor->approved) {
-                        redirect(
-                            url(
-                                "logout",
-                                MainController::current()
-                            )
-                        );
+                    if (
+                        logged_in() and
+                        !$visitor->approved
+                    ) {
+                        Visitor::log_out();
+                        redirect("/");
                     }
                 }
 
