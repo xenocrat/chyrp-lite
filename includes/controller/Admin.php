@@ -2504,7 +2504,7 @@
                 );
 
             $name = str_replace(
-                array(DIR, "/", "<", ">"),
+                array(DIR, "/", "<", ">", "."),
                 "",
                 $_GET['name']
             );
@@ -2562,7 +2562,7 @@
                 );
 
             $name = str_replace(
-                array(DIR, "/", "<", ">"),
+                array(DIR, "/", "<", ">", "."),
                 "",
                 $_POST['name']
             );
