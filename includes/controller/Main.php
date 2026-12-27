@@ -306,7 +306,14 @@
                     "/"
                 );
 
-            $user = new User($_GET['id']);
+            $user = new User(
+                $_GET['id'],
+                array(
+                    "where" => array(
+                        "approved" => true
+                    )
+                )
+            );
 
             if ($user->no_results)
                 show_404(
@@ -315,11 +322,14 @@
                 );
 
             $author = (object) array(
-                "id"      => $user->id,
-                "name"    => oneof($user->full_name, $user->login),
-                "website" => $user->website,
-                "email"   => $user->email,
-                "joined"  => $user->joined_at
+                "id"        => $user->id,
+                "name"      => oneof(
+                                $user->full_name,
+                                $user->login
+                ),
+                "website"   => $user->website,
+                "email"     => $user->email,
+                "joined"    => $user->joined_at
             );
 
             $this->display(
