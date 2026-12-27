@@ -538,7 +538,7 @@ msgstr ""
 
 #: admin/pages/delete_cache.twig:9
 #, php-format
-msgid "The cache directory &#8220;%s&#8221; will be permanently deleted."
+msgid "The contents of cache directory &#8220;%s&#8221; will be permanently deleted."
 msgstr ""
 
 #: admin/pages/delete_cache.twig:13

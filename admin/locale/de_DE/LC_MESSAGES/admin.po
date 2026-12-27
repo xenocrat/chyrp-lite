@@ -562,8 +562,10 @@ msgstr "Cache löschen?"
 
 #: admin/pages/delete_cache.twig:9
 #, php-format
-msgid "The cache directory &#8220;%s&#8221; will be permanently deleted."
-msgstr "Das Cache-Verzeichnis &#8220;%s&#8221; wird dauerhaft gelöscht."
+msgid ""
+"The contents of cache directory &#8220;%s&#8221; will be permanently deleted."
+msgstr ""
+"Der Inhalt des Cache-Verzeichnis &#8220;%s&#8221; wird dauerhaft gelöscht."
 
 #: admin/pages/delete_cache.twig:13 admin/pages/delete_group.twig:52
 #: admin/pages/delete_page.twig:20 admin/pages/delete_post.twig:13

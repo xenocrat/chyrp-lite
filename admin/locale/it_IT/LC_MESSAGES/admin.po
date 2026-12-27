@@ -558,8 +558,11 @@ msgstr "Eliminare la cache?"
 
 #: admin/pages/delete_cache.twig:9
 #, php-format
-msgid "The cache directory &#8220;%s&#8221; will be permanently deleted."
-msgstr "La cartella cache &#8220;%s&#8221; verrà cancellata permanentemente."
+msgid ""
+"The contents of cache directory &#8220;%s&#8221; will be permanently deleted."
+msgstr ""
+"Il contenuto della directory cache &#8220;%s&#8221; verrà cancellata "
+"permanentemente."
 
 #: admin/pages/delete_cache.twig:13 admin/pages/delete_group.twig:52
 #: admin/pages/delete_page.twig:20 admin/pages/delete_post.twig:13

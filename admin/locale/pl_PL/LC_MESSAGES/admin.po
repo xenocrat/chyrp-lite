@@ -550,8 +550,10 @@ msgstr "Usunąć pamięć podręczną?"
 
 #: admin/pages/delete_cache.twig:9
 #, php-format
-msgid "The cache directory &#8220;%s&#8221; will be permanently deleted."
-msgstr "Katalog pamięci podręcznej &#8220;%s&#8221; zostanie trwale usunięty."
+msgid ""
+"The contents of cache directory &#8220;%s&#8221; will be permanently deleted."
+msgstr ""
+"Zawartość katalogu podręcznej &#8220;%s&#8221; zostanie trwale usunięty."
 
 #: admin/pages/delete_cache.twig:13 admin/pages/delete_group.twig:52
 #: admin/pages/delete_page.twig:20 admin/pages/delete_post.twig:13
