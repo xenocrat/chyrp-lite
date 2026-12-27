@@ -1466,7 +1466,8 @@
                 if (
                     password_verify(
                         $_POST['password'],
-                        $result["password"])
+                        $result["password"]
+                    )
                 ) {
                     $authorized = true;
                 }
