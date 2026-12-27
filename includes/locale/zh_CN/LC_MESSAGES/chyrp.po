@@ -97,7 +97,7 @@ msgstr "路由启动了一个无效的控制器。"
 #: includes/controller/Admin.php:3800 includes/controller/Admin.php:4188
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
-#: includes/controller/Ajax.php:298 includes/controller/Main.php:1397
+#: includes/controller/Ajax.php:298 includes/controller/Main.php:1407
 #: includes/download.php:14 includes/error.php:210 includes/helpers.php:2546
 #: includes/helpers.php:2553 includes/helpers.php:2560
 #: includes/helpers.php:2575 includes/helpers.php:2584
@@ -178,7 +178,7 @@ msgstr "无效动作。"
 #: includes/controller/Ajax.php:236 includes/controller/Ajax.php:242
 #: includes/controller/Ajax.php:286 includes/controller/Ajax.php:292
 #: includes/controller/Ajax.php:382 includes/controller/Ajax.php:388
-#: includes/controller/Main.php:614 includes/helpers.php:3044
+#: includes/controller/Main.php:624 includes/helpers.php:3044
 msgid "Access Denied"
 msgstr "访问被拒绝"
 
@@ -246,7 +246,7 @@ msgstr "您必须启用至少一个羽毛才能撰写帖子。"
 #: includes/controller/Admin.php:3529 includes/controller/Admin.php:3551
 #: includes/controller/Admin.php:3622 includes/controller/Admin.php:3645
 #: includes/controller/Ajax.php:81 includes/controller/Ajax.php:124
-#: includes/controller/Ajax.php:193 includes/controller/Main.php:313
+#: includes/controller/Ajax.php:193 includes/controller/Main.php:320
 #: includes/download.php:27 includes/download.php:35 includes/helpers.php:253
 #: includes/thumbnail.php:28 includes/thumbnail.php:39
 msgid "Not Found"
@@ -272,9 +272,9 @@ msgstr "羽毛未找到。"
 #: includes/controller/Admin.php:4076 includes/controller/Ajax.php:65
 #: includes/controller/Ajax.php:110 includes/controller/Ajax.php:141
 #: includes/controller/Ajax.php:237 includes/controller/Ajax.php:287
-#: includes/controller/Ajax.php:383 includes/controller/Main.php:840
-#: includes/controller/Main.php:1051 includes/controller/Main.php:1149
-#: includes/controller/Main.php:1251 includes/controller/Main.php:1342
+#: includes/controller/Ajax.php:383 includes/controller/Main.php:850
+#: includes/controller/Main.php:1061 includes/controller/Main.php:1159
+#: includes/controller/Main.php:1261 includes/controller/Main.php:1352
 msgid "Invalid authentication token."
 msgstr "无效的认证令牌。"
 
@@ -420,23 +420,23 @@ msgid "Please enter a username for the account."
 msgstr "请输入账户的用户名。"
 
 #: includes/controller/Admin.php:1086 includes/controller/Admin.php:1292
-#: includes/controller/Main.php:857 install.php:894
+#: includes/controller/Main.php:867 install.php:894
 msgid "Invalid username."
 msgstr "无效的用户名。"
 
 #: includes/controller/Admin.php:1095 includes/controller/Admin.php:1306
-#: includes/controller/Main.php:866
+#: includes/controller/Main.php:876
 msgid "That username is already in use."
 msgstr "用户名已被使用。"
 
-#: includes/controller/Admin.php:1102 includes/controller/Main.php:871
-#: includes/controller/Main.php:1347 install.php:897
+#: includes/controller/Admin.php:1102 includes/controller/Main.php:881
+#: includes/controller/Main.php:1357 install.php:897
 msgid "Passwords cannot be blank."
 msgstr "密码不能为空。"
 
 #: includes/controller/Admin.php:1109 includes/controller/Admin.php:1343
-#: includes/controller/Main.php:875 includes/controller/Main.php:1167
-#: includes/controller/Main.php:1351 install.php:811 install.php:899
+#: includes/controller/Main.php:885 includes/controller/Main.php:1177
+#: includes/controller/Main.php:1361 install.php:811 install.php:899
 msgid "Passwords do not match."
 msgstr "密码不匹配。"
 
@@ -445,19 +445,19 @@ msgid "Please consider setting a stronger password for this user."
 msgstr "请考虑为这个用户设置一个更强的密码。"
 
 #: includes/controller/Admin.php:1121 includes/controller/Admin.php:1358
-#: includes/controller/Admin.php:3787 includes/controller/Main.php:881
-#: includes/controller/Main.php:1174 install.php:902
+#: includes/controller/Admin.php:3787 includes/controller/Main.php:891
+#: includes/controller/Main.php:1184 install.php:902
 msgid "Email address cannot be blank."
 msgstr "邮件地址不能为空。"
 
 #: includes/controller/Admin.php:1128 includes/controller/Admin.php:1365
-#: includes/controller/Admin.php:3794 includes/controller/Main.php:885
-#: includes/controller/Main.php:1178 install.php:904
+#: includes/controller/Admin.php:3794 includes/controller/Main.php:895
+#: includes/controller/Main.php:1188 install.php:904
 msgid "Invalid email address."
 msgstr "无效的邮件地址。"
 
 #: includes/controller/Admin.php:1135 includes/controller/Admin.php:1372
-#: includes/controller/Main.php:892 includes/controller/Main.php:1185
+#: includes/controller/Main.php:902 includes/controller/Main.php:1195
 msgid "Invalid website URL."
 msgstr "无效的网站URL。"
 
@@ -489,7 +489,7 @@ msgstr "编辑用户需要ID。"
 
 #: includes/controller/Admin.php:1226 includes/controller/Admin.php:1315
 #: includes/controller/Admin.php:1466 includes/controller/Admin.php:1546
-#: includes/controller/Main.php:314
+#: includes/controller/Main.php:321
 msgid "User not found."
 msgstr "用户未找到。"
 
@@ -497,7 +497,7 @@ msgstr "用户未找到。"
 msgid "You do not have sufficient privileges to edit this user."
 msgstr "你没有足够的权限编辑这个用户。"
 
-#: includes/controller/Admin.php:1335 includes/controller/Main.php:1161
+#: includes/controller/Admin.php:1335 includes/controller/Main.php:1171
 msgid "Password not confirmed."
 msgstr "密码未确认。"
 
@@ -967,169 +967,169 @@ msgstr "更新后的帖子"
 msgid "You did not specify a user ID."
 msgstr "您没有指定用户 ID。"
 
-#: includes/controller/Main.php:344
+#: includes/controller/Main.php:354
 #, php-format
 msgid "Posts created by &#8220;%s&#8221;"
 msgstr "由&#8220;%s&#8221;创建的帖子"
 
-#: includes/controller/Main.php:403 includes/controller/Main.php:422
-#: includes/controller/Main.php:441
+#: includes/controller/Main.php:413 includes/controller/Main.php:432
+#: includes/controller/Main.php:451
 #, php-format
 msgid "Archive of %s"
 msgstr "%s的档案"
 
-#: includes/controller/Main.php:542
+#: includes/controller/Main.php:552
 msgid "Please enter a search term."
 msgstr "请输入搜索项。"
 
-#: includes/controller/Main.php:600
+#: includes/controller/Main.php:610
 #, php-format
 msgid "Search results for &#8220;%s&#8221;"
 msgstr "&#8220;%s&#8221; 的搜索结果"
 
-#: includes/controller/Main.php:615
+#: includes/controller/Main.php:625
 msgid "You do not have sufficient privileges to view drafts."
 msgstr "您没有足够的权限查看草稿。"
 
-#: includes/controller/Main.php:638
+#: includes/controller/Main.php:648
 msgid "Drafts"
 msgstr "草稿"
 
-#: includes/controller/Main.php:661
+#: includes/controller/Main.php:671
 msgid "This post is not published."
 msgstr "帖子没有被发布。"
 
-#: includes/controller/Main.php:666
+#: includes/controller/Main.php:676
 msgid "This post is scheduled to be published."
 msgstr "此帖子预定将发布。"
 
-#: includes/controller/Main.php:777
+#: includes/controller/Main.php:787
 msgid "There aren't enough posts for random selection."
 msgstr "没有足够的帖子来随机选择。"
 
-#: includes/controller/Main.php:827
+#: includes/controller/Main.php:837
 msgid "This site does not allow registration."
 msgstr "站点不允许注册。"
 
-#: includes/controller/Main.php:833
+#: includes/controller/Main.php:843
 msgid "You cannot register an account because you are already logged in."
 msgstr "您不能注册账户，因为您已登陆。"
 
-#: includes/controller/Main.php:845 includes/controller/Main.php:1056
+#: includes/controller/Main.php:855 includes/controller/Main.php:1066
 msgid "Incorrect captcha response."
 msgstr "错误的验证码。"
 
-#: includes/controller/Main.php:850 install.php:889
+#: includes/controller/Main.php:860 install.php:889
 msgid "Please enter a username for your account."
 msgstr "请输入账户的用户名。"
 
-#: includes/controller/Main.php:918 includes/controller/Main.php:1369
+#: includes/controller/Main.php:928 includes/controller/Main.php:1379
 msgid "Please consider setting a stronger password for your account."
 msgstr "请考虑为您的账户设置个更强大的密码。"
 
-#: includes/controller/Main.php:927
+#: includes/controller/Main.php:937
 msgid "We have emailed you an activation link."
 msgstr "我们已经通过电子邮件发送您的激活链接。"
 
-#: includes/controller/Main.php:937 includes/controller/Main.php:1087
+#: includes/controller/Main.php:947 includes/controller/Main.php:1097
 msgid "The blog administrator must activate your account."
 msgstr "博客管理员必须激活你的账号。"
 
-#: includes/controller/Main.php:945
+#: includes/controller/Main.php:955
 msgid "Your account has been created."
 msgstr "您的帐户已被创建。"
 
-#: includes/controller/Main.php:957 includes/controller/Main.php:1026
+#: includes/controller/Main.php:967 includes/controller/Main.php:1036
 msgid "Your account is now active."
 msgstr "您的账户现已激活。"
 
-#: includes/controller/Main.php:966
+#: includes/controller/Main.php:976
 msgid "Register"
 msgstr "注册"
 
-#: includes/controller/Main.php:980 includes/controller/Main.php:999
-#: includes/controller/Main.php:1013 includes/controller/Main.php:1244
-#: includes/controller/Main.php:1320 includes/controller/Main.php:1335
+#: includes/controller/Main.php:990 includes/controller/Main.php:1009
+#: includes/controller/Main.php:1023 includes/controller/Main.php:1254
+#: includes/controller/Main.php:1330 includes/controller/Main.php:1345
 msgid "Please contact the blog administrator for help with your account."
 msgstr "请联系博客管理员以获取有关您帐户的帮助。"
 
-#: includes/controller/Main.php:986
+#: includes/controller/Main.php:996
 msgid "You cannot activate an account because you are already logged in."
 msgstr "您不能激活账户，因为您已登陆。"
 
-#: includes/controller/Main.php:1019
+#: includes/controller/Main.php:1029
 msgid "Your account has already been activated."
 msgstr "您的账户已经被激活过。"
 
-#: includes/controller/Main.php:1044
+#: includes/controller/Main.php:1054
 msgid "You are already logged in."
 msgstr "您已登陆。"
 
-#: includes/controller/Main.php:1067
+#: includes/controller/Main.php:1077
 msgid "Incorrect username and/or password."
 msgstr "不正确的用户名或者密码。"
 
-#: includes/controller/Main.php:1079
+#: includes/controller/Main.php:1089
 msgid "You must activate your account before you log in."
 msgstr "在登陆前必须激活您的账户。"
 
-#: includes/controller/Main.php:1098
+#: includes/controller/Main.php:1108
 msgid "Logged in."
 msgstr "已登陆。"
 
-#: includes/controller/Main.php:1107 includes/error.php:286
+#: includes/controller/Main.php:1117 includes/error.php:286
 msgid "Log in"
 msgstr "登陆"
 
-#: includes/controller/Main.php:1119
+#: includes/controller/Main.php:1129
 msgid "You aren't logged in."
 msgstr "您没有登陆。"
 
-#: includes/controller/Main.php:1126
+#: includes/controller/Main.php:1136
 msgid "Logged out."
 msgstr "退出登陆。"
 
-#: includes/controller/Main.php:1142
+#: includes/controller/Main.php:1152
 msgid "You must be logged in to access user controls."
 msgstr "您必须登陆才能访问用户操作。"
 
-#: includes/controller/Main.php:1201
+#: includes/controller/Main.php:1211
 msgid "Incorrect password."
 msgstr "密码错误。"
 
-#: includes/controller/Main.php:1215 includes/controller/Main.php:1373
+#: includes/controller/Main.php:1225 includes/controller/Main.php:1383
 msgid "Your profile has been updated."
 msgstr "您的配置文件已经更新。"
 
-#: includes/controller/Main.php:1224
+#: includes/controller/Main.php:1234
 msgid "Controls"
 msgstr "操作"
 
-#: includes/controller/Main.php:1238 includes/controller/Main.php:1292
+#: includes/controller/Main.php:1248 includes/controller/Main.php:1302
 msgid "You cannot reset your password because you are already logged in."
 msgstr "您不能重设密码，因为您已登陆。"
 
-#: includes/controller/Main.php:1256
+#: includes/controller/Main.php:1266
 msgid "Please enter your username."
 msgstr "请在下面输入您的用户名，我们会通过电子邮件向您发送新帐户的密码。"
 
-#: includes/controller/Main.php:1268
+#: includes/controller/Main.php:1278
 msgid "We have emailed you a password reset link."
 msgstr "我们已通过电子邮件向您发送密码重置链接。"
 
-#: includes/controller/Main.php:1277
+#: includes/controller/Main.php:1287
 msgid "Lost password"
 msgstr "忘记密码"
 
-#: includes/controller/Main.php:1309
+#: includes/controller/Main.php:1319
 msgid "The link has expired. Please try again."
 msgstr "链接已过期。请重试。"
 
-#: includes/controller/Main.php:1385
+#: includes/controller/Main.php:1395
 msgid "Reset password"
 msgstr "重置密码"
 
-#: includes/controller/Main.php:1398 includes/helpers.php:2547
+#: includes/controller/Main.php:1408 includes/helpers.php:2547
 msgid "Webmention support is disabled for this site."
 msgstr "此站点禁用Webmention支持。"
 

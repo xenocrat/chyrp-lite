@@ -373,31 +373,31 @@ Arguments:
 user_registering
 ----------------
 Called from:
-	includes/controller/Main.php on line 903
+	includes/controller/Main.php on line 913
 
 
 user_authenticating
 -------------------
 Called from:
-	includes/controller/Main.php on line 1063
+	includes/controller/Main.php on line 1073
 
 
 user_updating
 -------------
 Called from:
-	includes/controller/Main.php on line 1197
+	includes/controller/Main.php on line 1207
 
 
 user_resetting_password
 -----------------------
 Called from:
-	includes/controller/Main.php on line 1356
+	includes/controller/Main.php on line 1366
 
 
 feed_item
 ---------
 Called from:
-	includes/controller/Main.php on line 1507
+	includes/controller/Main.php on line 1517
 
 Arguments:
 	$post
@@ -1199,7 +1199,7 @@ Target:
 twig_context_main
 -----------------
 Called from:
-	includes/controller/Main.php on line 1630
+	includes/controller/Main.php on line 1640
 
 Target:
 	$this->context

@@ -97,7 +97,7 @@ msgstr "Route wurde mit einem ungültigen Controller initiiert."
 #: includes/controller/Admin.php:3800 includes/controller/Admin.php:4188
 #: includes/controller/Ajax.php:38 includes/controller/Ajax.php:165
 #: includes/controller/Ajax.php:186 includes/controller/Ajax.php:251
-#: includes/controller/Ajax.php:298 includes/controller/Main.php:1397
+#: includes/controller/Ajax.php:298 includes/controller/Main.php:1407
 #: includes/download.php:14 includes/error.php:210 includes/helpers.php:2546
 #: includes/helpers.php:2553 includes/helpers.php:2560
 #: includes/helpers.php:2575 includes/helpers.php:2584
@@ -178,7 +178,7 @@ msgstr "Aktion nicht gültig."
 #: includes/controller/Ajax.php:236 includes/controller/Ajax.php:242
 #: includes/controller/Ajax.php:286 includes/controller/Ajax.php:292
 #: includes/controller/Ajax.php:382 includes/controller/Ajax.php:388
-#: includes/controller/Main.php:614 includes/helpers.php:3044
+#: includes/controller/Main.php:624 includes/helpers.php:3044
 msgid "Access Denied"
 msgstr "Zugriff verweigert"
 
@@ -248,7 +248,7 @@ msgstr ""
 #: includes/controller/Admin.php:3529 includes/controller/Admin.php:3551
 #: includes/controller/Admin.php:3622 includes/controller/Admin.php:3645
 #: includes/controller/Ajax.php:81 includes/controller/Ajax.php:124
-#: includes/controller/Ajax.php:193 includes/controller/Main.php:313
+#: includes/controller/Ajax.php:193 includes/controller/Main.php:320
 #: includes/download.php:27 includes/download.php:35 includes/helpers.php:253
 #: includes/thumbnail.php:28 includes/thumbnail.php:39
 msgid "Not Found"
@@ -274,9 +274,9 @@ msgstr "Feather nicht gefunden."
 #: includes/controller/Admin.php:4076 includes/controller/Ajax.php:65
 #: includes/controller/Ajax.php:110 includes/controller/Ajax.php:141
 #: includes/controller/Ajax.php:237 includes/controller/Ajax.php:287
-#: includes/controller/Ajax.php:383 includes/controller/Main.php:840
-#: includes/controller/Main.php:1051 includes/controller/Main.php:1149
-#: includes/controller/Main.php:1251 includes/controller/Main.php:1342
+#: includes/controller/Ajax.php:383 includes/controller/Main.php:850
+#: includes/controller/Main.php:1061 includes/controller/Main.php:1159
+#: includes/controller/Main.php:1261 includes/controller/Main.php:1352
 msgid "Invalid authentication token."
 msgstr "Authentifizierungstoken ungültig."
 
@@ -422,23 +422,23 @@ msgid "Please enter a username for the account."
 msgstr "Gib bitte einen Benutzernamen für den Account ein."
 
 #: includes/controller/Admin.php:1086 includes/controller/Admin.php:1292
-#: includes/controller/Main.php:857 install.php:894
+#: includes/controller/Main.php:867 install.php:894
 msgid "Invalid username."
 msgstr "Ungültiger Benutzername."
 
 #: includes/controller/Admin.php:1095 includes/controller/Admin.php:1306
-#: includes/controller/Main.php:866
+#: includes/controller/Main.php:876
 msgid "That username is already in use."
 msgstr "Dieser Benutzername ist schon belegt."
 
-#: includes/controller/Admin.php:1102 includes/controller/Main.php:871
-#: includes/controller/Main.php:1347 install.php:897
+#: includes/controller/Admin.php:1102 includes/controller/Main.php:881
+#: includes/controller/Main.php:1357 install.php:897
 msgid "Passwords cannot be blank."
 msgstr "Passwörter kann nicht leer sein."
 
 #: includes/controller/Admin.php:1109 includes/controller/Admin.php:1343
-#: includes/controller/Main.php:875 includes/controller/Main.php:1167
-#: includes/controller/Main.php:1351 install.php:811 install.php:899
+#: includes/controller/Main.php:885 includes/controller/Main.php:1177
+#: includes/controller/Main.php:1361 install.php:811 install.php:899
 msgid "Passwords do not match."
 msgstr "Passwörter stimmen nicht überein."
 
@@ -447,19 +447,19 @@ msgid "Please consider setting a stronger password for this user."
 msgstr "Wähle bitte ein stärkeres Passwort für diesen Benutzer."
 
 #: includes/controller/Admin.php:1121 includes/controller/Admin.php:1358
-#: includes/controller/Admin.php:3787 includes/controller/Main.php:881
-#: includes/controller/Main.php:1174 install.php:902
+#: includes/controller/Admin.php:3787 includes/controller/Main.php:891
+#: includes/controller/Main.php:1184 install.php:902
 msgid "Email address cannot be blank."
 msgstr "E-Mail Addresse kann nicht leer sein."
 
 #: includes/controller/Admin.php:1128 includes/controller/Admin.php:1365
-#: includes/controller/Admin.php:3794 includes/controller/Main.php:885
-#: includes/controller/Main.php:1178 install.php:904
+#: includes/controller/Admin.php:3794 includes/controller/Main.php:895
+#: includes/controller/Main.php:1188 install.php:904
 msgid "Invalid email address."
 msgstr "E-Mail Adresse ungültig."
 
 #: includes/controller/Admin.php:1135 includes/controller/Admin.php:1372
-#: includes/controller/Main.php:892 includes/controller/Main.php:1185
+#: includes/controller/Main.php:902 includes/controller/Main.php:1195
 msgid "Invalid website URL."
 msgstr "Ungültige Website URL."
 
@@ -491,7 +491,7 @@ msgstr "Zum Bearbeiten eines Benutzers wird eine ID benötigt."
 
 #: includes/controller/Admin.php:1226 includes/controller/Admin.php:1315
 #: includes/controller/Admin.php:1466 includes/controller/Admin.php:1546
-#: includes/controller/Main.php:314
+#: includes/controller/Main.php:321
 msgid "User not found."
 msgstr "Benutzer nicht gefunden."
 
@@ -499,7 +499,7 @@ msgstr "Benutzer nicht gefunden."
 msgid "You do not have sufficient privileges to edit this user."
 msgstr "Du verfügst nicht über die Berechtigung diesen Benutzer zu bearbeiten."
 
-#: includes/controller/Admin.php:1335 includes/controller/Main.php:1161
+#: includes/controller/Admin.php:1335 includes/controller/Main.php:1171
 msgid "Password not confirmed."
 msgstr "Passwort nicht bestätigt."
 
@@ -981,175 +981,175 @@ msgstr "Aktualisierte Posts"
 msgid "You did not specify a user ID."
 msgstr "Sie haben keine Benutzer-ID angegeben."
 
-#: includes/controller/Main.php:344
+#: includes/controller/Main.php:354
 #, php-format
 msgid "Posts created by &#8220;%s&#8221;"
 msgstr "Posts erstellt von &#8220;%s&#8221;"
 
-#: includes/controller/Main.php:403 includes/controller/Main.php:422
-#: includes/controller/Main.php:441
+#: includes/controller/Main.php:413 includes/controller/Main.php:432
+#: includes/controller/Main.php:451
 #, php-format
 msgid "Archive of %s"
 msgstr "Archiv von %s"
 
-#: includes/controller/Main.php:542
+#: includes/controller/Main.php:552
 msgid "Please enter a search term."
 msgstr "Itte gib einen Suchbegriff ein."
 
-#: includes/controller/Main.php:600
+#: includes/controller/Main.php:610
 #, php-format
 msgid "Search results for &#8220;%s&#8221;"
 msgstr "Suchergebnisse für &#8220;%s&#8221;"
 
-#: includes/controller/Main.php:615
+#: includes/controller/Main.php:625
 msgid "You do not have sufficient privileges to view drafts."
 msgstr "Du verfügst nicht über die Berechtigung Entwürfe anzusehen."
 
-#: includes/controller/Main.php:638
+#: includes/controller/Main.php:648
 msgid "Drafts"
 msgstr "Entwürfe"
 
-#: includes/controller/Main.php:661
+#: includes/controller/Main.php:671
 msgid "This post is not published."
 msgstr "Dieser Post ist nicht veröffentlicht."
 
-#: includes/controller/Main.php:666
+#: includes/controller/Main.php:676
 msgid "This post is scheduled to be published."
 msgstr "Dieser Post ist vorgemerkt zur Veröffentlichung."
 
-#: includes/controller/Main.php:777
+#: includes/controller/Main.php:787
 msgid "There aren't enough posts for random selection."
 msgstr "Es gibt nicht genug Posts für eine zufällige Auswahl."
 
-#: includes/controller/Main.php:827
+#: includes/controller/Main.php:837
 msgid "This site does not allow registration."
 msgstr "Diese Seite erlaubt keine Registrierung."
 
-#: includes/controller/Main.php:833
+#: includes/controller/Main.php:843
 msgid "You cannot register an account because you are already logged in."
 msgstr ""
 "Du kannst keinen Account registrieren, weil Du zur Zeit eingeloggt bist."
 
-#: includes/controller/Main.php:845 includes/controller/Main.php:1056
+#: includes/controller/Main.php:855 includes/controller/Main.php:1066
 msgid "Incorrect captcha response."
 msgstr "Falscher Captchacode."
 
-#: includes/controller/Main.php:850 install.php:889
+#: includes/controller/Main.php:860 install.php:889
 msgid "Please enter a username for your account."
 msgstr "Bitte gib einen Benutzernamen für Deinen Account ein."
 
-#: includes/controller/Main.php:918 includes/controller/Main.php:1369
+#: includes/controller/Main.php:928 includes/controller/Main.php:1379
 msgid "Please consider setting a stronger password for your account."
 msgstr "Bitte ziehe ein stärkeres Passwort in Betracht."
 
-#: includes/controller/Main.php:927
+#: includes/controller/Main.php:937
 msgid "We have emailed you an activation link."
 msgstr "Wir haben Dir einen Aktivierungslink geschickt."
 
-#: includes/controller/Main.php:937 includes/controller/Main.php:1087
+#: includes/controller/Main.php:947 includes/controller/Main.php:1097
 msgid "The blog administrator must activate your account."
 msgstr "Der Blog-Administrator muss Ihr Konto aktivieren."
 
-#: includes/controller/Main.php:945
+#: includes/controller/Main.php:955
 msgid "Your account has been created."
 msgstr "Ihr Account wurde erstellt."
 
-#: includes/controller/Main.php:957 includes/controller/Main.php:1026
+#: includes/controller/Main.php:967 includes/controller/Main.php:1036
 msgid "Your account is now active."
 msgstr "Dein Account ist nun aktiviert."
 
-#: includes/controller/Main.php:966
+#: includes/controller/Main.php:976
 msgid "Register"
 msgstr "Registrieren"
 
-#: includes/controller/Main.php:980 includes/controller/Main.php:999
-#: includes/controller/Main.php:1013 includes/controller/Main.php:1244
-#: includes/controller/Main.php:1320 includes/controller/Main.php:1335
+#: includes/controller/Main.php:990 includes/controller/Main.php:1009
+#: includes/controller/Main.php:1023 includes/controller/Main.php:1254
+#: includes/controller/Main.php:1330 includes/controller/Main.php:1345
 msgid "Please contact the blog administrator for help with your account."
 msgstr ""
 "Bitte kontaktiere den Blogadministrator, wenn Du Hilfe mit deinem Account "
 "benötigst."
 
-#: includes/controller/Main.php:986
+#: includes/controller/Main.php:996
 msgid "You cannot activate an account because you are already logged in."
 msgstr "Du kannst keinen Account aktivieren, weil Du bereits eingeloggt bist."
 
-#: includes/controller/Main.php:1019
+#: includes/controller/Main.php:1029
 msgid "Your account has already been activated."
 msgstr "Dein Account wurde bereits aktiviert."
 
-#: includes/controller/Main.php:1044
+#: includes/controller/Main.php:1054
 msgid "You are already logged in."
 msgstr "Du bist bereits eingeloggt."
 
-#: includes/controller/Main.php:1067
+#: includes/controller/Main.php:1077
 msgid "Incorrect username and/or password."
 msgstr "Benutzername und/oder Passwort nicht korrekt."
 
-#: includes/controller/Main.php:1079
+#: includes/controller/Main.php:1089
 msgid "You must activate your account before you log in."
 msgstr "Du musst Deinen Account aktivieren bevor Du Dich einloggen kannst."
 
-#: includes/controller/Main.php:1098
+#: includes/controller/Main.php:1108
 msgid "Logged in."
 msgstr "Eingeloggt."
 
-#: includes/controller/Main.php:1107 includes/error.php:286
+#: includes/controller/Main.php:1117 includes/error.php:286
 msgid "Log in"
 msgstr "Einloggen"
 
-#: includes/controller/Main.php:1119
+#: includes/controller/Main.php:1129
 msgid "You aren't logged in."
 msgstr "Du bist nicht eingeloggt."
 
-#: includes/controller/Main.php:1126
+#: includes/controller/Main.php:1136
 msgid "Logged out."
 msgstr "Ausgeloggt."
 
-#: includes/controller/Main.php:1142
+#: includes/controller/Main.php:1152
 msgid "You must be logged in to access user controls."
 msgstr "Du musst eingeloggt sein, um auf die Controls zugreifen zu können."
 
-#: includes/controller/Main.php:1201
+#: includes/controller/Main.php:1211
 msgid "Incorrect password."
 msgstr "Falsches passwort."
 
-#: includes/controller/Main.php:1215 includes/controller/Main.php:1373
+#: includes/controller/Main.php:1225 includes/controller/Main.php:1383
 msgid "Your profile has been updated."
 msgstr "Dein Profil wurde aktualisiert."
 
-#: includes/controller/Main.php:1224
+#: includes/controller/Main.php:1234
 msgid "Controls"
 msgstr "Controls"
 
-#: includes/controller/Main.php:1238 includes/controller/Main.php:1292
+#: includes/controller/Main.php:1248 includes/controller/Main.php:1302
 msgid "You cannot reset your password because you are already logged in."
 msgstr ""
 "Du kannst dein Passwort nicht zurücksetzen, weil Du bereits eingeloggt bist."
 
-#: includes/controller/Main.php:1256
+#: includes/controller/Main.php:1266
 msgid "Please enter your username."
 msgstr "Gib bitte deinen Benutzernamen ein."
 
-#: includes/controller/Main.php:1268
+#: includes/controller/Main.php:1278
 msgid "We have emailed you a password reset link."
 msgstr ""
 "Wir haben Ihnen per E-Mail einen Link zum Zurücksetzen des Passworts per E-"
 "Mail geschickt."
 
-#: includes/controller/Main.php:1277
+#: includes/controller/Main.php:1287
 msgid "Lost password"
 msgstr "Passwort vergessen"
 
-#: includes/controller/Main.php:1309
+#: includes/controller/Main.php:1319
 msgid "The link has expired. Please try again."
 msgstr "Der Link ist abgelaufen. Bitte versuchen Sie es erneut."
 
-#: includes/controller/Main.php:1385
+#: includes/controller/Main.php:1395
 msgid "Reset password"
 msgstr "Passwort zurücksetzen"
 
-#: includes/controller/Main.php:1398 includes/helpers.php:2547
+#: includes/controller/Main.php:1408 includes/helpers.php:2547
 msgid "Webmention support is disabled for this site."
 msgstr "Webmention Unterstützung ist auf dieser Seite deaktiviert."
 
