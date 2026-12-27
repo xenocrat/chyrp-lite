@@ -343,7 +343,7 @@
             usort($posts, "reverse");
 
             foreach ($posts as $key => $post) {
-                switch($post->attributes()->type) {
+                switch(strtolower($post->attributes()->type)) {
                     case "regular":
                         $feather = "text";
                         $title = fallback($post->{'regular-title'});
